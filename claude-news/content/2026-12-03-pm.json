@@ -1,0 +1,173 @@
+{
+ "date": "2026-12-03",
+ "run": "pm",
+ "items": [
+  {
+   "id": "2026-12-03-pm-01",
+   "kind": "reel",
+   "category": "AI THREAT",
+   "slot": "2026-12-03T17:00:00",
+   "story_key": "microsoft-ai-assisted-isp-13-minutes-2026-12",
+   "send_to": "your SOC lead",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+     "date": "2026-12-02"
+    }
+   ],
+   "take": "13 minutes means your detection-to-containment loop has to be automated for the first steps. I'd check how fast an alert on a new web shell actually reaches someone who can isolate the server.",
+   "reel": {
+    "series": "AI Attack Explained",
+    "hook": "13 minutes. Three servers. AI-assisted.",
+    "segments": [
+     {
+      "say": "Thirteen minutes. Three servers. A I assisted.",
+      "show": "Microsoft: an AI-assisted intrusion at an ISP placed PHP web shells on three peer servers within 13 minutes (The Hacker News, 2 Dec).",
+      "card": "13 minutes · 3 servers",
+      "card_style": "stat"
+     },
+     {
+      "say": "About seven minutes in, it was querying subscriber records.",
+      "show": "Microsoft says the attack queried subscriber records about seven minutes after the first recovered command. The tool: CyberStrikeAI, an AI security testing platform.",
+      "card": "Subscriber data in ~7 min",
+      "card_style": "alert"
+     },
+     {
+      "say": "Microsoft says the techniques were familiar. The speed wasn't.",
+      "show": "Microsoft: \"The techniques were largely familiar\". It found no evidence the attack was fully autonomous, and saw seven other intrusions with similar AI-driven tempo.",
+      "card": "Old tricks. New speed.",
+      "card_style": "fact"
+     },
+     {
+      "say": "Time how fast you can isolate a server.",
+      "show": "My take: check how fast a web shell alert reaches someone who can isolate the server. Automate the first containment steps.",
+      "card": "Measure alert → isolation",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to your S O C lead.",
+      "show": "Send this to your SOC lead.",
+      "card": "↗ Send this to your SOC lead"
+     }
+    ]
+   },
+   "x_text": "Microsoft: an AI-assisted intrusion at an ISP put PHP web shells on 3 peer servers within 13 minutes and queried subscriber records ~7 minutes in, using CyberStrikeAI. \"Techniques were largely familiar.\" The speed is the change.\n\n#AISecurity #CyberSecurity",
+   "ig_caption": "13 minutes. Three servers. AI-assisted. ⏱️\n\nWhat The Hacker News reported (2 Dec), from Microsoft Threat Intelligence:\n→ An intrusion at an unnamed ISP placed PHP web shells on three peer servers within 13 minutes\n→ It queried subscriber records about seven minutes after the first recovered command\n→ The tooling was CyberStrikeAI, an AI security testing platform, per Microsoft's analysis\n→ Microsoft found \"no evidence it was completely autonomous\"\n→ It saw seven other intrusions with a similar AI-driven tempo, but says that shows a pattern, not one campaign\n\nMy take: 13 minutes means your detection-to-containment loop has to be automated for the first steps. I'd check how fast an alert on a new web shell actually reaches someone who can isolate the server.\n\nWhat to do: time your alert-to-isolation path, pre-approve automatic isolation for web shells on internet-facing servers, and watch for unusual queries on customer databases.\n\nSend this to your SOC lead 👇\n\nHow long does it take your team to isolate a server after an alert?\n\nSource: The Hacker News, 2 Dec 2026\n\n#AISecurity #AIAgents #ThreatIntel #SOC #IncidentResponse #CyberSecurity"
+  },
+  {
+   "id": "2026-12-03-pm-02",
+   "kind": "carousel",
+   "category": "BREACH",
+   "slot": "2026-12-03T20:00:00",
+   "story_key": "canada-export-permit-system-breach-2026-12",
+   "send_to": "whoever owns your public portals",
+   "sources": [
+    {
+     "name": "SecurityWeek (AP)",
+     "url": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
+     "date": "2026-12-02"
+    }
+   ],
+   "take": "'AI-enabled' is the headline, but the lesson is old: a public permit portal held 125,000 documents. I'd ask which of our public portals store more history than they need to.",
+   "cover": {
+    "hook": "125,000 government documents. Canada says attackers used AI tools.",
+    "sub": "A breach of Canada's online export permit system. About 4,600 people and organisations notified."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "What happened",
+     "body": "Foreign Affairs Minister Anita Anand said about 125,000 documents were affected in a breach of the foreign ministry's online export permit system. It was discovered on 25 November, shut down, and restored on Saturday."
+    },
+    {
+     "type": "stat",
+     "big": "4,600",
+     "label": "people and organisations notified",
+     "note": "Those the ministry identified as affected (AP via SecurityWeek, 2 Dec)"
+    },
+    {
+     "type": "point",
+     "title": "The AI angle",
+     "body": "Anand said the activity \"appeared to involve attackers using AI-enabled tools.\" PM Mark Carney said this kind of threat is \"only going to increase because of the developments in AI.\" The attackers have not been identified."
+    },
+    {
+     "type": "point",
+     "title": "Wider disruption",
+     "body": "Several websites were temporarily shut down, including a military recruitment site. The government said it detected unauthorized activity over several weeks, and warned some services could go offline while patches are installed."
+    },
+    {
+     "type": "actions",
+     "title": "Do this week",
+     "items": [
+      "List every public portal that stores documents",
+      "Cut retention to what the process needs",
+      "Alert on bulk document downloads",
+      "Rehearse taking a portal offline fast"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "'AI-enabled' is the headline, but the lesson is old: a public permit portal held 125,000 documents. I'd ask which of our public portals store more history than they need to."
+    }
+   ],
+   "question": "Which public-facing system in your org holds the most old documents?",
+   "x_text": "Canada: about 125,000 documents affected in a breach of the foreign ministry's export permit system; ~4,600 people and organisations notified. Minister Anand says it appeared to involve AI-enabled tools. Attackers not identified.\n\n#DataBreach #CyberSecurity",
+   "ig_caption": "125,000 government documents. Canada says the attackers appeared to use AI tools. 🇨🇦\n\nWhat AP reported (via SecurityWeek, 2 Dec):\n→ About 125,000 documents were affected in a breach of the foreign ministry's online export permit system, Foreign Affairs Minister Anita Anand said\n→ The ministry notified about 4,600 people and organisations it identified as affected\n→ The breach was discovered on 25 November; the system was shut down and restored on Saturday\n→ Anand said the activity \"appeared to involve attackers using AI-enabled tools\"\n→ Several websites, including a military recruitment site, were temporarily shut down. The attackers haven't been identified\n\nMy take: \"AI-enabled\" is the headline, but the lesson is old: a public permit portal held 125,000 documents. I'd ask which of our public portals store more history than they need to.\n\nWhat to do: list your public portals that store documents, cut retention, and alert on bulk downloads.\n\nSend this to whoever owns your public portals 👇\n\nWhich public-facing system in your org holds the most old documents?\n\nSource: AP via SecurityWeek, 2 Dec 2026\n\n#DataBreach #Canada #AISecurity #GovernmentSecurity #DataRetention #CyberSecurity"
+  },
+  {
+   "id": "2026-12-03-pm-03",
+   "kind": "reel",
+   "category": "PATCH NOW",
+   "slot": "2026-12-03T21:00:00",
+   "story_key": "cve-2026-137285",
+   "send_to": "whoever runs your network management",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+     "date": "2026-12-02"
+    }
+   ],
+   "take": "Hard-coded credentials at 10.0 mean the password is effectively public once someone reads the code. I'd patch, and keep the management interface off any network users can reach.",
+   "reel": {
+    "series": "Patch Now in 15s",
+    "hook": "Two 10.0 flaws. Built-in passwords.",
+    "segments": [
+     {
+      "say": "Two perfect ten flaws. Built-in passwords.",
+      "show": "HPE Networking Central On-Premises: CVE-2026-137285 and CVE-2026-137286, both CVSS 10.0, are hard-coded credentials (The Hacker News, 2 Dec).",
+      "card": "CVSS 10.0 × 2",
+      "card_style": "stat"
+     },
+     {
+      "say": "One gives unauthenticated S S H login as full admin.",
+      "show": "CVE-2026-137285: unauthenticated SSH login to full admin. 13 CVEs in total, affecting versions 2.5.8.12 and below.",
+      "card": "No login → full admin",
+      "card_style": "alert"
+     },
+     {
+      "say": "H P E says it's not aware of attacks yet.",
+      "show": "HPE is \"not aware of any of the flaws being exploited in the wild.\" All were found internally. Fixed in 2.5.8.13.",
+      "card": "Fixed in 2.5.8.13",
+      "card_style": "fact"
+     },
+     {
+      "say": "Patch, and lock the admin interface away.",
+      "show": "My take: patch to 2.5.8.13 and keep the CLI and web management interfaces on a dedicated VLAN behind firewall rules, as HPE recommends.",
+      "card": "Patch · isolate management",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever runs your network management.",
+      "show": "Send this to whoever runs your network management.",
+      "card": "↗ Send this to whoever runs your network management"
+     }
+    ]
+   },
+   "x_text": "HPE Networking Central On-Premises: 13 CVEs, two rated CVSS 10.0 (CVE-2026-137285, CVE-2026-137286), hard-coded credentials incl. unauthenticated SSH admin login. Fixed in 2.5.8.13. HPE: no known exploitation.\n\n#PatchNow #CyberSecurity",
+   "ig_caption": "Two 10.0 flaws. Built-in passwords. 🔑\n\nWhat The Hacker News reported (2 Dec):\n→ HPE patched 13 flaws in Networking Central On-Premises, versions 2.5.8.12 and below\n→ CVE-2026-137285 and CVE-2026-137286 are both CVSS 10.0, hard-coded credentials\n→ One allows unauthenticated SSH login with full admin rights\n→ Others include command injection, insecure deserialization and API authentication bypasses (9.0 to 9.9)\n→ HPE found them internally and is \"not aware of any of the flaws being exploited in the wild\"\n\nMy take: hard-coded credentials at 10.0 mean the password is effectively public once someone reads the code. I'd patch, and keep the management interface off any network users can reach.\n\nWhat to do: update to 2.5.8.13, restrict the CLI and web management interfaces to a dedicated VLAN behind firewall rules, and turn on accounting for admin access.\n\nSend this to whoever runs your network management 👇\n\nCan anyone on your user network reach your network-management consoles?\n\nSource: The Hacker News, 2 Dec 2026\n\n#PatchNow #HPE #NetworkSecurity #Vulnerability #CVE #CyberSecurity"
+  }
+ ]
+}
