@@ -138,7 +138,7 @@
    "take": "No panic, but no more waiting either. I'd start with a crypto inventory: where RSA and elliptic-curve keys protect data, firmware and certificates, and which systems can't switch algorithms.",
    "reel": {
     "series": "Myth vs Reality",
-    "hook": "Myth: A I just broke your encryption.",
+    "hook": "Myth: AI just broke your encryption.",
     "segments": [
      {
       "say": "Myth: A I just broke your encryption.",
