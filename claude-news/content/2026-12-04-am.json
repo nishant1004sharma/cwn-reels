@@ -1,0 +1,178 @@
+{
+ "date": "2026-12-04",
+ "run": "am",
+ "items": [
+  {
+   "id": "2026-12-04-am-01",
+   "kind": "reel",
+   "category": "PATCH NOW",
+   "slot": "2026-12-04T08:30:00",
+   "story_key": "CVE-2025-55182",
+   "send_to": "whoever deploys your Next.js apps",
+   "sources": [
+    {
+     "name": "The Hacker News (ThreatsDay, citing CloudSEK)",
+     "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+     "date": "2026-12-03"
+    }
+   ],
+   "take": "An old, patched bug still paid out because the secrets sat in environment variables. I'd patch, then rotate every key those hosts could read, AI provider keys included.",
+   "reel": {
+    "series": "Patch Now in 15s",
+    "hook": "50,000 secrets. 19,000 Next.js hosts.",
+    "segments": [
+     {
+      "say": "Fifty thousand secrets. Nineteen thousand Next J S hosts.",
+      "show": "CloudSEK, via The Hacker News (3 Dec): the React2Keys campaign exploited React2Shell (CVE-2025-55182) to steal 50,000+ credentials from 19,000 Next.js hosts at 400 organisations.",
+      "card": "50,000+ credentials",
+      "card_style": "stat"
+     },
+     {
+      "say": "New domains get scanned minutes after their certificate is issued.",
+      "show": "Its pipeline watches six public Certificate Transparency logs every three minutes and queues newly certified domains for scanning.",
+      "card": "New cert → scanned",
+      "card_style": "alert"
+     },
+     {
+      "say": "It took cloud keys, database logins and A I keys, then planted an S S H key.",
+      "show": "Targets: environment variables, cloud keys (AWS, Azure, GCP), databases, payment credentials and AI provider keys. It plants an SSH key to stay in.",
+      "card": "Env vars → stolen",
+      "card_style": "fact"
+     },
+     {
+      "say": "Patch, then rotate every key that server could read.",
+      "show": "My take: patch React2Shell, then rotate every secret the host could read, and check for SSH keys you didn't add.",
+      "card": "Patch · rotate · check SSH keys",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever deploys your Next J S apps.",
+      "show": "Send this to whoever deploys your Next.js apps.",
+      "card": "↗ Send this to whoever deploys your Next.js apps"
+     }
+    ]
+   },
+   "x_text": "React2Shell (CVE-2025-55182) is still paying out: CloudSEK says the React2Keys campaign stole 50,000+ credentials from 19,000 Next.js hosts at 400 orgs, scanning new domains straight off Certificate Transparency logs. Patch, rotate.\n\n#PatchNow #CyberSecurity",
+   "ig_caption": "50,000 secrets. 19,000 Next.js hosts. One old bug. 🔑\n\nWhat The Hacker News reported (3 Dec), citing CloudSEK:\n→ A campaign called React2Keys exploited React2Shell (CVE-2025-55182) in Next.js apps\n→ It stole over 50,000 credentials from 19,000 hosts at 400 organisations\n→ It watches six public Certificate Transparency logs every three minutes, so new domains get scanned almost as soon as they get a certificate\n→ It went after environment variables: cloud keys, database logins, payment credentials and AI provider keys\n→ It plants an SSH key to keep access. Activity ran from 9 to 19 November\n\nMy take: an old, patched bug still paid out because the secrets sat in environment variables. I'd patch, then rotate every key those hosts could read, AI provider keys included.\n\nWhat to do: patch React2Shell everywhere, rotate secrets on any host that was exposed, look for SSH keys you didn't add, and move secrets out of plain environment variables where you can.\n\nSend this to whoever deploys your Next.js apps 👇\n\nIf a web server leaked its environment variables today, how many keys would you have to rotate?\n\nSource: The Hacker News (CloudSEK research), 3 Dec 2026\n\n#React2Shell #NextJS #CVE #SecretsManagement #PatchNow #CyberSecurity"
+  },
+  {
+   "id": "2026-12-04-am-02",
+   "kind": "carousel",
+   "category": "THREAT INTEL",
+   "slot": "2026-12-04T10:00:00",
+   "story_key": "tgr-sta-1128-us-uk-water-energy-ics-2026-12",
+   "send_to": "whoever owns your OT network",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+     "date": "2026-12-03"
+    }
+   ],
+   "take": "This campaign works because PLCs answer on the internet. I'd start with an external scan of our own ranges for industrial protocols before buying any new OT tool.",
+   "cover": {
+    "hook": "Iran-linked hackers are probing US and UK water and energy controllers.",
+    "sub": "Unit 42: 18 months of growth from one vendor's devices to many. The way in is PLCs exposed to the internet."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "Who",
+     "body": "Unit 42 (Palo Alto Networks) tracks the activity as TGR-STA-1128, also known as Cyber Av3ngers and UNC5691. DomainTools says the group behind it operates under Iran's IRGC. This is the researchers' attribution."
+    },
+    {
+     "type": "stat",
+     "big": "18 months",
+     "label": "from single-vendor to multi-vendor ICS tooling",
+     "note": "February 2025 to August 2026, per Unit 42 (The Hacker News, 3 Dec)"
+    },
+    {
+     "type": "point",
+     "title": "What it does",
+     "body": "It connects to internet-exposed PLCs over legitimate industrial protocols. Unit 42 says the actor can pull project files, change or delete logic and manipulate HMI displays. The report describes targeting, not confirmed disruption, in the US and UK."
+    },
+    {
+     "type": "point",
+     "title": "The AI angle",
+     "body": "Recorded Future says the group, which it calls GreenJuliett, has started using AI in its OT attack chain: \"AI shortens the time it takes to identify vulnerable device types and write targeting scripts.\""
+    },
+    {
+     "type": "actions",
+     "title": "Do this week",
+     "items": [
+      "Scan your own IP ranges for exposed PLCs",
+      "Put remote OT access behind a VPN with MFA",
+      "Back up PLC project files and logic offline",
+      "Alert on project downloads and logic changes"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "This campaign works because PLCs answer on the internet. I'd start with an external scan of our own ranges for industrial protocols before buying any new OT tool."
+    }
+   ],
+   "question": "Do you know how many of your controllers can be reached from the internet?",
+   "x_text": "Unit 42: Iran-linked TGR-STA-1128 (Cyber Av3ngers) is targeting internet-exposed PLCs at US and UK water and energy organisations, now across multiple ICS vendors. Recorded Future says it uses AI to speed up targeting. Get PLCs off the internet.\n\n#ICS #CyberSecurity",
+   "ig_caption": "Iran-linked hackers are probing US and UK water and energy controllers. 💧⚡\n\nWhat The Hacker News reported (3 Dec):\n→ Unit 42 tracks a sustained campaign, TGR-STA-1128 (also known as Cyber Av3ngers), against internet-exposed industrial controls\n→ Over 18 months it moved from one vendor's devices to tooling for many\n→ It connects to exposed PLCs over normal industrial protocols; Unit 42 says it can pull project files, change logic and manipulate HMI screens\n→ DomainTools says the group operates under Iran's IRGC; Recorded Future says it now uses AI to find device types and write targeting scripts faster\n→ The report describes targeting and scanning in the US and UK, not confirmed disruption there\n\nMy take: this campaign works because PLCs answer on the internet. I'd start with an external scan of our own ranges for industrial protocols before buying any new OT tool.\n\nWhat to do: find and remove internet exposure of PLCs and HMIs, put remote access behind a VPN with MFA, keep offline backups of PLC logic, and alert on project downloads.\n\nSend this to whoever owns your OT network 👇\n\nDo you know how many of your controllers can be reached from the internet?\n\nSource: The Hacker News, 3 Dec 2026\n\n#ICS #OTSecurity #CriticalInfrastructure #ThreatIntel #SCADA #CyberSecurity"
+  },
+  {
+   "id": "2026-12-04-am-03",
+   "kind": "reel",
+   "category": "AI SECURITY",
+   "slot": "2026-12-04T12:00:00",
+   "story_key": "nsa-pqc-accelerate-ai-crypto-discoveries-2026-12",
+   "send_to": "whoever owns your certificates and TLS",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+     "date": "2026-12-03"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/12/03/big-tech-nsa-post-quantum-encryption-warning-ai-anthropic-cloudflare/",
+     "date": "2026-12-03"
+    }
+   ],
+   "take": "No panic, but no more waiting either. I'd start with a crypto inventory: where RSA and elliptic-curve keys protect data, firmware and certificates, and which systems can't switch algorithms.",
+   "reel": {
+    "series": "Myth vs Reality",
+    "hook": "Myth: A I just broke your encryption.",
+    "segments": [
+     {
+      "say": "Myth: A I just broke your encryption.",
+      "show": "After AI companies disclosed cryptography discoveries, the NSA told National Security System owners to move to post-quantum crypto immediately (The Hacker News, 3 Dec).",
+      "card": "Myth: AI broke encryption",
+      "card_style": "alert"
+     },
+     {
+      "say": "Reality: U S agencies say it's not an immediate, widespread threat.",
+      "show": "NSA, CISA and ONCD: the advances \"do not present an immediate and widespread threat\" to today's cryptography.",
+      "card": "Not immediate. Not widespread.",
+      "card_style": "fact"
+     },
+     {
+      "say": "But eight tech giants say migrate as soon as possible.",
+      "show": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle urged organisations to \"accelerate the migration as soon as possible.\"",
+      "card": "8 companies: move now",
+      "card_style": "stat"
+     },
+     {
+      "say": "Start with an inventory of where you use R S A.",
+      "show": "My take: inventory where RSA and elliptic-curve keys protect data, firmware and certificates, then move TLS to 1.3 with post-quantum options on.",
+      "card": "Inventory your crypto",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever owns your certificates.",
+      "show": "Send this to whoever owns your certificates and TLS.",
+      "card": "↗ Send this to whoever owns your certificates and TLS"
+     }
+    ]
+   },
+   "x_text": "NSA tells National Security System owners to move to post-quantum crypto now, after AI firms disclosed crypto discoveries. NSA, CISA, ONCD: not an immediate, widespread threat. Amazon, Anthropic, Google, Microsoft and others: migrate ASAP.\n\n#PostQuantum #CyberSecurity",
+   "ig_caption": "Myth: AI just broke your encryption. Reality: it didn't. But the clock just moved. 🔐\n\nWhat The Hacker News and Fortune reported (3 Dec):\n→ The NSA told owners, operators and vendors of National Security Systems to accelerate their move to post-quantum cryptography immediately\n→ NSA, CISA and the National Cyber Director's office said US AI companies had disclosed discoveries affecting cryptography, but that they \"do not present an immediate and widespread threat\"\n→ Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle urged organisations to \"accelerate the migration as soon as possible\"\n→ Anthropic published research this week on module-lattice problems behind ML-KEM and ML-DSA; Anthropic, Cloudflare and the UK NCSC say it has no practical effect on deployed systems, and the statements don't confirm it is what the warning refers to\n→ NSA notes adversaries are already collecting encrypted data to decrypt later\n\nMy take: no panic, but no more waiting either. I'd start with a crypto inventory: where RSA and elliptic-curve keys protect data, firmware and certificates, and which systems can't switch algorithms.\n\nWhat to do: inventory public-key crypto and signatures, move TLS to 1.3 with post-quantum options where available, ask vendors for their post-quantum roadmap, and make quantum-resistant support a buying requirement.\n\nSend this to whoever owns your certificates and TLS 👇\n\nCould your team list every place you rely on RSA today?\n\nSource: The Hacker News and Fortune, 3 Dec 2026\n\n#PostQuantum #PQC #Encryption #AISecurity #NSA #CyberSecurity"
+  }
+ ]
+}
