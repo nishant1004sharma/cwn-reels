@@ -2133,6 +2133,49 @@
    "voice": "edge-tts:en-US-AndrewMultilingualNeural",
    "title": "Myth: AI just broke your encryption.",
    "typefully_draft_id": null
+  },
+  {
+   "story_key": "perplexity-autonomous-ai-attacker-aws-creds-2026-12",
+   "id": "2026-12-04-pm-01",
+   "date": "2026-12-04",
+   "slot": "2026-12-04T17:00:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "48,000 requests in 13 minutes. One AI agent.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "explainer-fake-mcp-server-miou",
+   "id": "2026-12-04-pm-02",
+   "date": "2026-12-04",
+   "slot": "2026-12-04T20:00:00",
+   "kind": "diagram",
+   "networks": [
+    "instagram",
+    "youtube",
+    "x"
+   ],
+   "voice": null,
+   "title": "Fake MCP Server Attack",
+   "typefully_draft_id": 12401387
+  },
+  {
+   "story_key": "CVE-2026-87887",
+   "id": "2026-12-04-pm-03",
+   "date": "2026-12-04",
+   "slot": "2026-12-04T21:00:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "Your backup plugin. Exploited in the wild.",
+   "typefully_draft_id": null
   }
  ]
 }
