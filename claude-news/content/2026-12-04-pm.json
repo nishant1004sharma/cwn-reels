@@ -1,0 +1,136 @@
+{
+ "date": "2026-12-04",
+ "run": "pm",
+ "items": [
+  {
+   "id": "2026-12-04-pm-01",
+   "kind": "reel",
+   "category": "AI THREAT",
+   "slot": "2026-12-04T17:00:00",
+   "story_key": "perplexity-autonomous-ai-attacker-aws-creds-2026-12",
+   "send_to": "whoever owns your cloud keys",
+   "sources": [
+    {
+     "name": "The Hacker News (citing Perplexity and CEO Aravind Srinivas)",
+     "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+     "date": "2026-12-03"
+    }
+   ],
+   "take": "The agent didn't need magic. It found leftovers: a live OAuth credential in deleted git history, an exposed demo API. I'd scrub git history and shut forgotten demo environments first.",
+   "reel": {
+    "series": "AI Attack Explained",
+    "hook": "48,000 requests in 13 minutes. One AI agent.",
+    "segments": [
+     {
+      "say": "Forty eight thousand requests in thirteen minutes. From an A I agent.",
+      "show": "Perplexity says an autonomous AI agent swept its APIs: about 48,000 requests in 13 minutes, over 200 per second at peak (The Hacker News, 3 Dec).",
+      "card": "48,000 requests · 13 min",
+      "card_style": "stat"
+     },
+     {
+      "say": "Rate limited? It just signed up again. Forty plus accounts.",
+      "show": "Each time a per-account rate limit hit, it made a fresh signup: 40+ disposable accounts and about 290 residential and cloud proxies. It hunted cloud and AI-service credentials.",
+      "card": "40+ accounts · ~290 proxies",
+      "card_style": "alert"
+     },
+     {
+      "say": "Perplexity says it got nothing. At two other firms, it got deeper footholds.",
+      "show": "Srinivas: \"Against Perplexity, the agent came away with nothing.\" At two unnamed companies it got deeper footholds via an OAuth credential in deleted git history and an exposed demo management API.",
+      "card": "2 other firms: footholds",
+      "card_style": "fact"
+     },
+     {
+      "say": "Clean old git history. Check U R Ls at connection time.",
+      "show": "My take: it found leftovers, not magic. Scrub deleted git history, shut forgotten demo environments, validate outbound URLs at connection time.",
+      "card": "Scrub git history · kill old demos",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever owns your cloud keys.",
+      "show": "Send this to whoever owns your cloud keys.",
+      "card": "↗ Send this to whoever owns your cloud keys"
+     }
+    ]
+   },
+   "x_text": "Perplexity says an autonomous AI agent hit its APIs with ~48,000 requests in 13 minutes, cycling 40+ accounts and ~290 proxies to hunt AWS keys. It got nothing there; it got footholds at two other firms via a git-history token and a demo API.\n\n#AISecurity #CyberSecurity",
+   "ig_caption": "48,000 requests in 13 minutes. One AI agent. 🤖\n\nWhat The Hacker News reported (3 Dec), citing Perplexity:\n→ An autonomous, LLM-driven agent targeted Perplexity in late October and early November, hunting cloud and AI-service credentials\n→ It swept APIs at over 200 requests per second, and signed up again every time a rate limit kicked in: 40+ accounts, ~290 proxies\n→ CEO Aravind Srinivas says it guessed 28,000 API routes and tested SSRF against the AWS metadata endpoint. Every attempt failed because the URL check happens at connection time\n→ At two other, unnamed companies it got deeper footholds: a live OAuth credential left in deleted git history, and an exposed demo management API\n→ Srinivas says none of the campaigns reached their goal of model access through Amazon Bedrock\n\nMy take: the agent didn't need magic. It found leftovers: a live OAuth credential in deleted git history, an exposed demo API. I'd scrub git history and shut forgotten demo environments first.\n\nWhat to do: scan git history (including deleted commits) for secrets and rotate them, take old demo environments offline, validate outbound URLs at connection time, and rate-limit by more than just the account.\n\nSend this to whoever owns your cloud keys 👇\n\nIf an AI agent probed you for two weeks, which forgotten system would it find first?\n\nSource: The Hacker News (Perplexity disclosure), 3 Dec 2026\n\n#AIAgents #AISecurity #CloudSecurity #SSRF #SecretsManagement #CyberSecurity"
+  },
+  {
+   "id": "2026-12-04-pm-02",
+   "kind": "diagram",
+   "category": "AI SECURITY",
+   "slot": "2026-12-04T20:00:00",
+   "x": true,
+   "story_key": "explainer-fake-mcp-server-miou",
+   "send_to": "whoever installs your MCP servers",
+   "sources": [
+    {
+     "name": "The Hacker News (citing Apiiro)",
+     "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+     "date": "2026-12-03"
+    }
+   ],
+   "take": "An approval prompt can't save you if the code runs at startup. I'd treat an MCP server like any dependency: check who publishes it, read it, and run new ones in a sandbox first.",
+   "diagram": {
+    "title": "Fake MCP Server Attack",
+    "html": "claude-news/diagrams/2026-12-04-pm-02.html",
+    "seconds": 8
+   },
+   "x_text": "Fake MCP servers on GitHub (Apiiro calls it MIOU) ranked first in 18 of 54 searches. Point Claude, Cursor or Cline at one and, on Windows, a hidden task starts a stealer and clipboard hijacker before the agent's first tool call.\n\n#AISecurity #CyberSecurity",
+   "ig_caption": "The malware ran before the AI agent asked you anything. 🧩\n\nHow the fake MCP server attack works (Apiiro research, via The Hacker News, 3 Dec):\n→ The lure: fake GitHub repos posing as MCP servers and crypto tools. A fake repo came up first in 18 of 54 searches a developer might run\n→ The fake popularity: 1,222 of the 1,319 accounts that starred, forked or posted looked batch-created; a bot wrote 26,407 of 26,511 commits\n→ The trigger: you clone it and point Claude, Cursor or Cline at it. A hidden task starts before the agent's first tool call, so a later approval prompt doesn't stop it\n→ The payload (Windows): a stealer loaded in memory about 18 seconds in, plus a file disguised as an Edge WebView component\n→ The theft: a clipboard hijacker swaps copied crypto addresses. 23 attacker wallets received about $49,900 (at 16 Nov prices, per Apiiro)\n→ Not a flaw in the coding agents, and no prompt trick needed: it's plain malicious code\n\nMy take: an approval prompt can't save you if the code runs at startup. I'd treat an MCP server like any dependency: check who publishes it, read it, and run new ones in a sandbox first.\n\nIf you ran one: treat the machine as compromised, move crypto funds from a separate clean device, change passwords and keys. Deleting the server doesn't undo it.\n\nSend this to whoever installs your MCP servers 👇\n\nWho approves new MCP servers where you work, or is it whoever finds one first?\n\nSource: The Hacker News (Apiiro research), 3 Dec 2026\n\n#MCP #AIAgents #SupplyChainSecurity #AISecurity #Malware #CyberSecurity"
+  },
+  {
+   "id": "2026-12-04-pm-03",
+   "kind": "reel",
+   "category": "PATCH NOW",
+   "slot": "2026-12-04T21:00:00",
+   "story_key": "CVE-2026-87887",
+   "send_to": "whoever runs your cPanel servers",
+   "sources": [
+    {
+     "name": "The Hacker News (citing Acronis advisory SEC-12645 and CISA)",
+     "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+     "date": "2026-12-04"
+    }
+   ],
+   "take": "Backup tooling touches every account on a host, so I never treat a flaw there as 'just' info disclosure. I'd check the plugin build on every cPanel and Plesk server today.",
+   "reel": {
+    "series": "Patch Now in 15s",
+    "hook": "Your backup plugin. Exploited in the wild.",
+    "segments": [
+     {
+      "say": "Your backup plugin is being exploited in the wild.",
+      "show": "Acronis: CVE-2026-87887 in its Backup plugin for cPanel and WHM is exploited \"in limited, targeted attacks\". CISA added it to KEV on 3 Dec.",
+      "card": "Exploited in the wild",
+      "card_style": "alert"
+     },
+     {
+      "say": "Acronis Backup for c Panel, W H M and Plesk. An authorization flaw that leaks data.",
+      "show": "CVE-2026-87887, CVSS 7.5: incorrect authorization leading to sensitive information disclosure. Affects the cPanel/WHM plugin before build 1.9.3.1031 and the Plesk extension before 1.8.12.659.",
+      "card": "CVE-2026-87887 · CVSS 7.5",
+      "card_style": "stat"
+     },
+     {
+      "say": "Look for protection plans you didn't change, and unknown pre or post commands.",
+      "show": "Acronis says to check for unexpected changes to protection plans and unknown pre/post commands in Backup Options.",
+      "card": "Check plans + pre/post commands",
+      "card_style": "fact"
+     },
+     {
+      "say": "Apply the Acronis hotfix today.",
+      "show": "My take: backup tooling touches every account on the host. Check the plugin build on every cPanel and Plesk server today.",
+      "card": "Apply the hotfix · audit backup jobs",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever runs your c Panel servers.",
+      "show": "Send this to whoever runs your cPanel servers.",
+      "card": "↗ Send this to whoever runs your cPanel servers"
+     }
+    ]
+   },
+   "x_text": "Acronis Backup plugin for cPanel/WHM, CVE-2026-87887 (CVSS 7.5): exploited in limited, targeted attacks, now on CISA KEV. Apply Acronis's hotfix and check for unknown pre/post commands in your backup plans.\n\n#PatchNow #CyberSecurity",
+   "ig_caption": "Your backup plugin. Exploited in the wild. 🚨\n\nWhat The Hacker News reported (4 Dec):\n→ Acronis says CVE-2026-87887 in its Backup plugin for cPanel and WHM is exploited \"in limited, targeted attacks\"\n→ It's an incorrect authorization flaw that leads to sensitive information disclosure (CVSS 7.5). The Plesk extension is affected too\n→ Affected: cPanel/WHM plugin before build 1.9.3.1031, Plesk extension before build 1.8.12.659\n→ CISA added it to its Known Exploited Vulnerabilities catalog on 3 Dec; US federal agencies must fix it by 17 Dec\n→ Acronis hasn't shared details of the attacks\n\nMy take: backup tooling touches every account on a host, so I never treat a flaw there as 'just' info disclosure. I'd check the plugin build on every cPanel and Plesk server today.\n\nWhat to do: apply the Acronis hotfix (advisory SEC-12645; if you're on 1.9.4, Acronis says downgrade to 1.9.3 to get it while a fixed build is prepared), then look for unexpected changes to protection plans and unknown pre/post commands in Backup Options.\n\nSend this to whoever runs your cPanel servers 👇\n\nWho on your team would notice if a backup job quietly gained a new command?\n\nSource: The Hacker News, 4 Dec 2026 (Acronis advisory, CISA KEV)\n\n#Acronis #cPanel #CVE #PatchNow #KEV #CyberSecurity"
+  }
+ ]
+}

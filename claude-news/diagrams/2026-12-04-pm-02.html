@@ -1,0 +1,119 @@
+<!doctype html>
+<!--
+  Animated explainer template (kind "diagram"). Copy to claude-news/diagrams/<item id>.html and edit.
+  Canvas 1080x1350 (4:5). Clean white background, dark text, coloured outlines only.
+  Animated pieces (all loop every 2 s so the video loops seamlessly):
+    path.flow   blue dashed arrow      path.flowG  green dashed arrow
+    path.flowR  red dashed arrow, faster (the attack / bad path)
+    .pulse      gentle scale pulse     .blink      fading text
+  Keep text >= 20px, max ~12 boxes, one idea per panel.
+-->
+<html><head><meta charset="utf-8">
+<style>
+  @font-face{font-family:Inter;font-weight:400 500;src:url('../../render/fonts/Inter-Medium.otf')}
+  @font-face{font-family:Inter;font-weight:600 900;src:url('../../render/fonts/Inter-SemiBold.otf')}
+  @font-face{font-family:'Inter Display';font-weight:700 900;src:url('../../render/fonts/InterDisplay-Bold.otf')}
+  :root{--ink:#111827;--muted:#4b5563;--blue:#2563eb;--green:#059669;--red:#dc2626;--line:#d1d5db}
+  html,body{margin:0;padding:0;background:#fff}
+  body{width:1080px;height:1350px;overflow:hidden}
+  svg{position:absolute;inset:0}
+  text{font-family:Inter,sans-serif;fill:var(--ink)}
+  .brand{font-size:22px;font-weight:800;letter-spacing:3px;fill:var(--blue)}
+  .title{font-family:'Inter Display',Inter,sans-serif;font-size:64px;font-weight:800}
+  .sub{font-size:28px;fill:var(--muted)}
+  .panelT{font-size:32px;font-weight:800}
+  .lbl{font-size:26px;font-weight:700;text-anchor:middle}
+  .small{font-size:21px;fill:var(--muted);text-anchor:middle}
+  .box{fill:#fff;stroke:#9ca3af;stroke-width:2.5}
+  .boxB{fill:#eff6ff;stroke:var(--blue);stroke-width:3}
+  .boxG{fill:#ecfdf5;stroke:var(--green);stroke-width:3}
+  .boxR{fill:#fef2f2;stroke:var(--red);stroke-width:3}
+  .flow,.flowG,.flowR{fill:none;stroke-width:4;stroke-dasharray:14 12;animation:dash 1s linear infinite}
+  .flow{stroke:var(--blue)} .flowG{stroke:var(--green)}
+  .flowR{stroke:var(--red);stroke-width:5;animation-duration:.5s}
+  @keyframes dash{from{stroke-dashoffset:26}to{stroke-dashoffset:0}}
+  .blink{animation:blink 1s ease-in-out infinite}
+  @keyframes blink{0%,100%{opacity:1}50%{opacity:.4}}
+  .pulse{animation:pulse 2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+  @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.03)}}
+</style></head>
+<body>
+<svg width="1080" height="1350" viewBox="0 0 1080 1350">
+  <defs>
+    <marker id="aB" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0L10,5L0,10z" fill="#2563eb"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0L10,5L0,10z" fill="#059669"/></marker>
+    <marker id="aR" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0L10,5L0,10z" fill="#dc2626"/></marker>
+  </defs>
+
+  <text class="brand" x="60" y="70">THE CYBER INTELLECT</text>
+  <text class="title" x="60" y="148">Fake MCP Server Attack</text>
+  <text class="sub" x="60" y="194">How the MIOU campaign hits AI coding agent users (Apiiro)</text>
+
+  <!-- Panel 1: the lure -->
+  <rect x="40" y="230" width="1000" height="380" rx="26" fill="#f9fafb" stroke="#2563eb" stroke-width="2.5"/>
+  <text class="panelT" x="70" y="282" style="fill:#2563eb">① The lure</text>
+
+  <rect class="box" x="70" y="320" width="270" height="130" rx="18"/>
+  <text class="lbl" x="205" y="370">Developer</text>
+  <text class="small" x="205" y="402">searches GitHub</text>
+  <text class="small" x="205" y="428">for an MCP server</text>
+
+  <g class="pulse">
+  <rect class="boxR" x="410" y="310" width="300" height="150" rx="20"/>
+  <text class="lbl" x="560" y="360" style="fill:#dc2626">Fake repo ranks #1</text>
+  <text class="small" x="560" y="394">in 18 of 54 searches</text>
+  <text class="small" x="560" y="422">bot stars + bot commits</text>
+  </g>
+
+  <rect class="box" x="780" y="320" width="230" height="130" rx="18"/>
+  <text class="lbl" x="895" y="370">Clone it</text>
+  <text class="small" x="895" y="402">looks popular,</text>
+  <text class="small" x="895" y="428">looks real</text>
+
+  <rect class="boxB" x="300" y="500" width="480" height="90" rx="20"/>
+  <text class="lbl" x="540" y="545">Point Claude / Cursor / Cline at it</text>
+  <text class="small" x="540" y="575">the agent starts the server</text>
+
+  <path class="flow" d="M340,385 L400,385" marker-end="url(#aB)"/>
+  <path class="flowR" d="M710,385 L770,385" marker-end="url(#aR)"/>
+  <path class="flow" d="M895,450 L895,545 L790,545" marker-end="url(#aB)"/>
+
+  <!-- Panel 2: what runs -->
+  <rect x="40" y="640" width="1000" height="460" rx="26" fill="#f9fafb" stroke="#dc2626" stroke-width="2.5"/>
+  <text class="panelT" x="70" y="692" style="fill:#dc2626">② What runs (Windows)</text>
+
+  <g class="pulse">
+  <rect class="boxR" x="70" y="730" width="440" height="150" rx="20"/>
+  <text class="lbl" x="290" y="780" style="fill:#dc2626">Hidden task starts</text>
+  <text class="small" x="290" y="814">BEFORE the agent's first tool call</text>
+  <text class="small blink" x="290" y="846" style="fill:#dc2626;font-weight:800">no approval prompt in time</text>
+  </g>
+
+  <rect class="box" x="580" y="730" width="430" height="150" rx="20"/>
+  <text class="lbl" x="795" y="780">Payload in memory</text>
+  <text class="small" x="795" y="814">~18 s after start, plus a file</text>
+  <text class="small" x="795" y="846">dressed as Edge WebView</text>
+
+  <rect class="boxR" x="580" y="930" width="430" height="140" rx="20"/>
+  <text class="lbl" x="795" y="980" style="fill:#dc2626">Clipboard hijacker</text>
+  <text class="small" x="795" y="1014">swaps a copied crypto</text>
+  <text class="small" x="795" y="1042">address for the attacker's</text>
+
+  <rect class="boxR" x="70" y="930" width="440" height="140" rx="20"/>
+  <text class="lbl" x="290" y="980" style="fill:#dc2626">23 attacker wallets</text>
+  <text class="small" x="290" y="1014">~$49,900 received</text>
+  <text class="small" x="290" y="1042">(16 Nov prices, per Apiiro)</text>
+
+  <path class="flowR" d="M510,805 L570,805" marker-end="url(#aR)"/>
+  <path class="flowR" d="M795,880 L795,920" marker-end="url(#aR)"/>
+  <path class="flowR" d="M580,1000 L520,1000" marker-end="url(#aR)"/>
+
+  <!-- Takeaway -->
+  <rect x="40" y="1125" width="1000" height="160" rx="26" fill="#eff6ff" stroke="#2563eb" stroke-width="2.5"/>
+  <text class="panelT" x="70" y="1174" style="fill:#2563eb;font-size:30px">If you ran one</text>
+  <text x="70" y="1218" style="font-size:24px">① Treat the machine as compromised  ② Move funds from a</text>
+  <text x="70" y="1254" style="font-size:24px">clean device  ③ Change passwords + keys. Deleting it isn't enough.</text>
+
+  <text x="540" y="1322" style="font-size:24px;font-weight:800;text-anchor:middle">↗ Send this to whoever installs your MCP servers</text>
+</svg>
+</body></html>
