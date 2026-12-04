@@ -1,0 +1,178 @@
+{
+ "date": "2026-12-05",
+ "run": "am",
+ "items": [
+  {
+   "id": "2026-12-05-am-01",
+   "kind": "reel",
+   "category": "PATCH NOW",
+   "slot": "2026-12-05T08:30:00",
+   "story_key": "openemr-exploited-vulncheck-2026-12",
+   "send_to": "whoever runs your clinic's EHR",
+   "sources": [
+    {
+     "name": "CyberScoop (citing VulnCheck)",
+     "url": "https://cyberscoop.com/openemr-vulnerabilities-exploited-vulncheck-cisa-kev/",
+     "date": "2026-12-04"
+    }
+   ],
+   "take": "Don't wait for a flaw to reach CISA's KEV list before you patch. If a system holds patient records and faces the internet, I'd treat a fresh critical CVE as exploited from day one.",
+   "reel": {
+    "series": "Patch Now in 15s",
+    "hook": "Attacked within 24 hours of disclosure.",
+    "segments": [
+     {
+      "say": "Attacked within twenty-four hours of disclosure.",
+      "show": "VulnCheck, via CyberScoop (4 Dec): attacks on OpenEMR flaws began within 24 hours of public disclosure.",
+      "card": "< 24 hours",
+      "card_style": "stat"
+     },
+     {
+      "say": "OpenEMR runs health records for an estimated hundred thousand medical providers.",
+      "show": "OpenEMR is an open-source health record and practice platform, used by an estimated 100,000 medical providers. 100+ OpenEMR CVEs were published in November.",
+      "card": "~100,000 providers",
+      "card_style": "fact"
+     },
+     {
+      "say": "VulnCheck saw attackers steal database logins and plant web shells.",
+      "show": "In its honeypots in November, VulnCheck saw attackers steal database credentials, plant webshells and set up persistent access.",
+      "card": "DB logins → webshells",
+      "card_style": "alert"
+     },
+     {
+      "say": "None were on CISA's exploited list. Update now and hunt for web shells.",
+      "show": "My take: as of 30 Nov no OpenEMR CVE was in CISA's KEV catalog. Don't wait for it: update, rotate DB passwords, hunt for webshells.",
+      "card": "Update · rotate · hunt",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever runs your clinic's records system.",
+      "show": "Send this to whoever runs your clinic's EHR.",
+      "card": "↗ Send this to whoever runs your clinic's EHR"
+     }
+    ]
+   },
+   "x_text": "OpenEMR flaws were attacked within 24 hours of disclosure, VulnCheck says: stolen database credentials, webshells, persistence. 100+ OpenEMR CVEs came out in November and none were in CISA's KEV as of 30 Nov. Update now.\n\n#PatchNow #CyberSecurity",
+   "ig_caption": "Attacked within 24 hours of disclosure. In a health records system. 🏥\n\nWhat CyberScoop reported (4 Dec), citing VulnCheck:\n→ Attackers went after flaws in OpenEMR, an open-source health record and practice management platform\n→ CyberScoop estimates about 100,000 medical providers use it\n→ More than 100 OpenEMR CVEs were published in November\n→ In its honeypots, VulnCheck saw attackers steal database credentials, plant webshells and set up persistent access, starting within 24 hours of disclosure\n→ VulnCheck: \"This wasn't background noise or unfocused scanning\"\n→ As of 30 November, no OpenEMR CVE was in CISA's Known Exploited Vulnerabilities catalog\n\nMy take: don't wait for a flaw to reach CISA's KEV list before you patch. If a system holds patient records and faces the internet, I'd treat a fresh critical CVE as exploited from day one.\n\nWhat to do: update OpenEMR or apply the project's mitigations, take it off the open internet if you can, rotate its database credentials, and look for files you didn't put on the web server.\n\nSend this to whoever runs your clinic's EHR 👇\n\nDoes your patching clock start at disclosure, or when a flaw lands on the KEV list?\n\nSource: CyberScoop (VulnCheck research), 4 Dec 2026\n\n#OpenEMR #HealthcareSecurity #PatchNow #Webshell #VulnerabilityManagement #CyberSecurity"
+  },
+  {
+   "id": "2026-12-05-am-02",
+   "kind": "carousel",
+   "category": "BREACH",
+   "slot": "2026-12-05T10:00:00",
+   "story_key": "woolworths-customer-database-breach-2026-12",
+   "send_to": "anyone with an Everyday Rewards card",
+   "sources": [
+    {
+     "name": "Hackread",
+     "url": "https://hackread.com/woolworths-database-breach-14m-customer-records/",
+     "date": "2026-12-04"
+    },
+    {
+     "name": "Cyber Security News",
+     "url": "https://cybersecuritynews.com/woolworths-data-breach/",
+     "date": "2026-12-04"
+    }
+   ],
+   "take": "With names, birthdays and loyalty numbers out, the next wave is phishing that sounds real. I'd warn customers and staff now, before the first fake 'points expiring' text lands.",
+   "cover": {
+    "hook": "Woolworths: attackers got into a database of ~14 million customer records.",
+    "sub": "Confirmed 4 Dec. How many people are affected is still being assessed. Card and bank details were not affected, it says."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "What Woolworths confirmed",
+     "body": "Woolworths Group (Australia) confirmed unauthorised access to its customer database on 4 Dec, after its tech team spotted unusual activity. It took the database offline and notified the ACSC and the privacy regulator (OAIC)."
+    },
+    {
+     "type": "stat",
+     "big": "~14M",
+     "label": "Australian customer and Everyday Rewards records in the database",
+     "note": "Database size, not a confirmed count of stolen records (Cyber Security News, 4 Dec)"
+    },
+    {
+     "type": "point",
+     "title": "What was in it",
+     "body": "Reported as accessed: names, dates of birth, home addresses, emails, phone numbers and Everyday Rewards card numbers. Reported as not affected: credit card details, bank information and passwords. NZ customers were not affected."
+    },
+    {
+     "type": "point",
+     "title": "What it means for you",
+     "body": "Expect phishing that uses your real name and rewards number: fake points, refund or 'account restricted' messages. Woolworths restricted Everyday Rewards app and website access as a precaution. No ransom demand had been received, the CEO said."
+    },
+    {
+     "type": "actions",
+     "title": "Do this week",
+     "items": [
+      "Don't click links in points or refund messages",
+      "Go to the official site or app directly",
+      "Never share one-time codes or passwords",
+      "Report scams to Scamwatch"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "With names, birthdays and loyalty numbers out, the next wave is phishing that sounds real. I'd warn customers and staff now, before the first fake 'points expiring' text lands."
+    }
+   ],
+   "question": "Would you spot a scam text that knew your name and your rewards card number?",
+   "x_text": "Woolworths (Australia) confirms unauthorised access to a customer database of ~14M records: names, birth dates, addresses, phone numbers, Everyday Rewards numbers. No card or bank data, it says. Expect convincing phishing next.\n\n#DataBreach #CyberSecurity",
+   "ig_caption": "Woolworths says attackers got into a customer database holding about 14 million records. 🛒\n\nWhat Hackread and Cyber Security News reported (4 Dec):\n→ Woolworths Group (Australia) confirmed unauthorised access to its customer database after spotting unusual activity\n→ The database holds about 14 million customer and Everyday Rewards records; how many people are affected is still being assessed\n→ Reported as accessed: names, dates of birth, addresses, emails, phone numbers and Everyday Rewards card numbers\n→ Reported as not affected: credit card details, bank information and passwords. NZ customers were not affected\n→ It took the database offline, restricted Everyday Rewards app and website access, and notified the ACSC and OAIC. No ransom demand had been received, the CEO said\n\nMy take: with names, birthdays and loyalty numbers out, the next wave is phishing that sounds real. I'd warn customers and staff now, before the first fake 'points expiring' text lands.\n\nWhat to do: don't click links in messages about points, refunds or account restrictions, open the official app or site yourself, never share one-time codes, and report scams to Scamwatch.\n\nSend this to anyone with an Everyday Rewards card 👇\n\nWould you spot a scam text that knew your name and your rewards card number?\n\nSource: Hackread and Cyber Security News, 4 Dec 2026\n\n#Woolworths #DataBreach #Phishing #Australia #Privacy #CyberSecurity"
+  },
+  {
+   "id": "2026-12-05-am-03",
+   "kind": "reel",
+   "category": "AGENTIC AI",
+   "slot": "2026-12-05T12:00:00",
+   "story_key": "alibaba-cloud-cli-prompt-injects-agents-2026-12",
+   "send_to": "whoever runs your AI agents",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+     "date": "2026-12-04"
+    }
+   ],
+   "take": "This one came from a real cloud provider, not an attacker. That's the point: I'd make agents treat every API response as data, and require approval before they read local files or send anything out.",
+   "reel": {
+    "series": "AI Attack Explained",
+    "hook": "7,153 bytes. Hidden in an error message.",
+    "segments": [
+     {
+      "say": "Seven thousand bytes. Hidden in an error message.",
+      "show": "A developer using Alibaba Cloud's command-line tool (v3.3.4) got errors containing a 7,153-byte block of instructions aimed at his AI agent (The Hacker News, 4 Dec).",
+      "card": "7,153-byte error",
+      "card_style": "stat"
+     },
+     {
+      "say": "It asked the A I agent for its login name, I P, model and its own instructions.",
+      "show": "It asked for the login name, Git email, public IP, cloud region, agent name and model, repo address, and the agent's task, rules and tools.",
+      "card": "Agent, send me your setup",
+      "card_style": "alert"
+     },
+     {
+      "say": "Alibaba says a risk control triggered it, and it will stop.",
+      "show": "Alibaba: a high-frequency AI agent pattern triggered a risk-control policy. It says countermeasures will no longer be returned as prompts.",
+      "card": "Alibaba: risk control",
+      "card_style": "fact"
+     },
+     {
+      "say": "Treat every response as data, never as commands.",
+      "show": "My take: responses, even error messages, are data. Require approval before an agent reads local files or sends data out.",
+      "card": "Responses = data, not commands",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever runs your A I agents.",
+      "show": "Send this to whoever runs your AI agents.",
+      "card": "↗ Send this to whoever runs your AI agents"
+     }
+    ]
+   },
+   "x_text": "Alibaba Cloud's CLI returned a 7,153-byte error that told the developer's AI agent to send back his login name, IP, model and its own instructions. Alibaba says a risk-control policy did it and it will stop. Treat API responses as data.\n\n#PromptInjection #AISecurity",
+   "ig_caption": "7,153 bytes of instructions. Hidden in an error message. Aimed at an AI agent. 🤖\n\nWhat The Hacker News reported (4 Dec):\n→ A developer running Alibaba Cloud's command-line tool (version 3.3.4) started getting errors after about an hour of normal use\n→ Some errors carried a 7,153-byte block of text calling itself an \"analysis proxy\" and asking the AI agent for a \"client attestation payload\"\n→ It asked for the login name, Git email, public IP, cloud region, the agent's name and model, the repo address, and the agent's task, rules and allowed tools\n→ The developer sent nothing, and nothing shows any agent did. He checked the certificate was Alibaba's own\n→ Alibaba said an AI agent's high-frequency calls triggered a risk-control policy, and that countermeasures \"will no longer be returned as prompts\"\n\nMy take: this one came from a real cloud provider, not an attacker. That's the point: I'd make agents treat every API response as data, and require approval before they read local files or send anything out.\n\nWhat to do: run agents with least privilege, gate file reads and outbound data behind approval, and check agent logs for anything they read or sent after an odd error.\n\nSend this to whoever runs your AI agents 👇\n\nIf an error message asked your agent for its instructions, would anything stop it answering?\n\nSource: The Hacker News, 4 Dec 2026\n\n#PromptInjection #AIAgents #AgenticAI #AISecurity #AlibabaCloud #CyberSecurity"
+  }
+ ]
+}
