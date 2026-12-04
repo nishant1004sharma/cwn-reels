@@ -24,13 +24,13 @@
      {
       "say": "Forty eight thousand requests in thirteen minutes. From an A I agent.",
       "show": "Perplexity says an autonomous AI agent swept its APIs: about 48,000 requests in 13 minutes, over 200 per second at peak (The Hacker News, 3 Dec).",
-      "card": "48,000 requests · 13 min",
+      "card": "48,000 requests",
       "card_style": "stat"
      },
      {
       "say": "Rate limited? It just signed up again. Forty plus accounts.",
       "show": "Each time a per-account rate limit hit, it made a fresh signup: 40+ disposable accounts and about 290 residential and cloud proxies. It hunted cloud and AI-service credentials.",
-      "card": "40+ accounts · ~290 proxies",
+      "card": "40+ accounts, ~290 proxies",
       "card_style": "alert"
      },
      {
@@ -42,7 +42,7 @@
      {
       "say": "Clean old git history. Check U R Ls at connection time.",
       "show": "My take: it found leftovers, not magic. Scrub deleted git history, shut forgotten demo environments, validate outbound URLs at connection time.",
-      "card": "Scrub git history · kill old demos",
+      "card": "Scrub your git history",
       "card_style": "answer"
      },
      {
@@ -107,7 +107,7 @@
      {
       "say": "Acronis Backup for c Panel, W H M and Plesk. An authorization flaw that leaks data.",
       "show": "CVE-2026-87887, CVSS 7.5: incorrect authorization leading to sensitive information disclosure. Affects the cPanel/WHM plugin before build 1.9.3.1031 and the Plesk extension before 1.8.12.659.",
-      "card": "CVE-2026-87887 · CVSS 7.5",
+      "card": "CVSS 7.5",
       "card_style": "stat"
      },
      {
@@ -119,7 +119,7 @@
      {
       "say": "Apply the Acronis hotfix today.",
       "show": "My take: backup tooling touches every account on the host. Check the plugin build on every cPanel and Plesk server today.",
-      "card": "Apply the hotfix · audit backup jobs",
+      "card": "Apply the hotfix today",
       "card_style": "answer"
      },
      {
