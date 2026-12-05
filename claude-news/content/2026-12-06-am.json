@@ -1,0 +1,168 @@
+{
+ "date": "2026-12-06",
+ "run": "am",
+ "items": [
+  {
+   "id": "2026-12-06-am-01",
+   "kind": "reel",
+   "category": "AI THREAT",
+   "slot": "2026-12-06T08:30:00",
+   "story_key": "aba-website-ai-malicious-activity-2026-12",
+   "send_to": "whoever keeps your website online",
+   "sources": [
+    {
+     "name": "The Record (Recorded Future News)",
+     "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+     "date": "2026-12-04"
+    }
+   ],
+   "take": "An outage with no answer on data is still an incident. I'd decide now which public services can run degraded, and how members hear about it, before bots force the choice.",
+   "reel": {
+    "series": "AI Attack Explained",
+    "hook": "10 days offline. Blamed on AI.",
+    "segments": [
+     {
+      "say": "Ten days offline. Blamed on A I.",
+      "show": "The American Bar Association's website has been down since 24 November (The Record, 4 Dec).",
+      "card": "10 days offline",
+      "card_style": "stat"
+     },
+     {
+      "say": "The American Bar Association says A I powered malicious activity took its website down.",
+      "show": "ABA landing page: \"The ABA website is currently unavailable as we experience a high volume of AI-powered malicious activity.\"",
+      "card": "\"AI-powered malicious activity\"",
+      "card_style": "fact"
+     },
+     {
+      "say": "Members can't renew online. And the A B A won't say whether any data was taken.",
+      "show": "No definitive date for the site's return. A spokesperson declined to address whether data was breached or a ransom demanded.",
+      "card": "Data taken? No answer",
+      "card_style": "alert"
+     },
+     {
+      "say": "Plan now which services can run without your website.",
+      "show": "My take: decide now which public services can run degraded, and how people hear about it, before bots force the choice.",
+      "card": "Plan to run degraded",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever keeps your website online.",
+      "show": "Send this to whoever keeps your website online.",
+      "card": "↗ Send this to whoever keeps your website online"
+     }
+    ]
+   },
+   "x_text": "American Bar Association website down since 24 Nov. Its notice blames \"a high volume of AI-powered malicious activity\". No return date, and the ABA won't say whether data was breached.\n\n#AISecurity #CyberSecurity",
+   "ig_caption": "Ten days offline. The American Bar Association blames AI. ⚖️\n\nWhat The Record reported (4 Dec):\n→ The ABA's website has been disabled since 24 November\n→ Its landing page: \"The ABA website is currently unavailable as we experience a high volume of AI-powered malicious activity.\"\n→ There is no definitive time frame for the site to come back, and members can't renew online meanwhile\n→ A spokesperson declined to say whether sensitive information was breached or a ransom demanded\n→ The Texas Bar also took its website down on 1 December to probe \"suspicious activity\"\n\nMy take: An outage with no answer on data is still an incident. I'd decide now which public services can run degraded, and how members hear about it, before bots force the choice.\n\nWhat to do: put rate limiting and bot protection in front of public sites, know which services depend on the website, and have an offline way to serve members and tell them what's happening.\n\nSend this to whoever keeps your website online 👇\n\nIf your public website went dark for 10 days, what would stop working?\n\nSource: The Record (Recorded Future News), 4 Dec 2026\n\n#AISecurity #AIAttacks #WebSecurity #IncidentResponse #BotProtection #CyberSecurity"
+  },
+  {
+   "id": "2026-12-06-am-02",
+   "kind": "carousel",
+   "category": "IDENTITY",
+   "slot": "2026-12-06T10:00:00",
+   "story_key": "huntress-device-code-rogue-devices-305-entra-2026-12",
+   "send_to": "whoever runs your Entra ID",
+   "sources": [
+    {
+     "name": "BleepingComputer (citing Huntress)",
+     "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+     "date": "2026-12-03"
+    }
+   ],
+   "take": "A password reset is not the cleanup any more. I'd delete the rogue device and revoke sessions first, then block device-code sign-in for everyone who doesn't need it.",
+   "cover": {
+    "hook": "305 organisations. Rogue devices in their Entra ID. A password reset won't remove them.",
+    "sub": "Huntress on a November device-code phishing campaign (BleepingComputer, 3 Dec)."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "How it works",
+     "body": "The victim types an attacker's device code on Microsoft's real sign-in page. The attacker gets tokens, registers a rogue Windows device in Entra ID and obtains a Primary Refresh Token."
+    },
+    {
+     "type": "stat",
+     "big": "468",
+     "label": "rogue device registrations across 326 identities in 305 organisations",
+     "note": "Huntress, November 2026"
+    },
+    {
+     "type": "point",
+     "title": "Why resets don't fix it",
+     "body": "Huntress: \"the attacker's Primary Refresh Token can survive a password reset.\" The goal appears to be data theft from OneDrive, SharePoint and Exchange. Huntress suspects the open-source ROADtools was abused."
+    },
+    {
+     "type": "actions",
+     "title": "Do this week",
+     "items": [
+      "Delete rogue devices from Entra ID first",
+      "Revoke the user's sessions, then reset credentials",
+      "Block device-code flow with Conditional Access",
+      "Only enter a device code you asked for"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "A password reset is not the cleanup any more. I'd delete the rogue device and revoke sessions first, then block device-code sign-in for everyone who doesn't need it."
+    }
+   ],
+   "question": "Is device-code sign-in still allowed for everyone in your tenant?",
+   "x_text": "Device-code phishing: Huntress counted 468 rogue device registrations across 326 Entra ID identities in 305 orgs in November. The Primary Refresh Token can survive a password reset. Delete the device first.\n\n#Phishing #CyberSecurity",
+   "ig_caption": "305 organisations. Rogue devices in their Entra ID. A password reset won't remove them. 🔑\n\nWhat BleepingComputer reported (3 Dec), citing Huntress:\n→ Victims typed an attacker-generated device code on Microsoft's real sign-in page\n→ The attacker got tokens, registered a rogue Windows device and obtained a Primary Refresh Token\n→ Huntress: 468 registrations across 326 identities in 305 organisations in November 2026\n→ \"The attacker's Primary Refresh Token can survive a password reset\"\n→ The goal appears to be data theft from OneDrive, SharePoint and Exchange, Huntress says\n\nMy take: A password reset is not the cleanup any more. I'd delete the rogue device and revoke sessions first, then block device-code sign-in for everyone who doesn't need it.\n\nWhat to do: delete rogue devices from Entra ID, revoke sessions, reset credentials, and block device-code authentication with Conditional Access wherever it isn't needed.\n\nSend this to whoever runs your Entra ID 👇\n\nIs device-code sign-in still allowed for everyone in your tenant?\n\nSource: BleepingComputer (Huntress research), 3 Dec 2026\n\n#DeviceCodePhishing #EntraID #Microsoft365 #Phishing #IdentitySecurity #CyberSecurity"
+  },
+  {
+   "id": "2026-12-06-am-03",
+   "kind": "reel",
+   "category": "PATCH NOW",
+   "slot": "2026-12-06T12:00:00",
+   "story_key": "CVE-2026-136858",
+   "send_to": "whoever owns your build server",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
+     "date": "2026-12-04"
+    }
+   ],
+   "take": "Your CI server holds the keys to everything you ship. I'd treat it like a domain controller: off the open internet, patched first, and its secrets rotated if in doubt.",
+   "reel": {
+    "series": "Patch Now in 15s",
+    "hook": "Disclosed. Exploited a day later.",
+    "segments": [
+     {
+      "say": "One day after disclosure, the attacks started.",
+      "show": "JetBrains disclosed CVE-2026-136858 in TeamCity On-Premises on 2 Dec. watchTowr saw exploitation about a day later (SecurityWeek, 4 Dec).",
+      "card": "~1 day",
+      "card_style": "stat"
+     },
+     {
+      "say": "A TeamCity flaw lets attackers pose as a build agent, with no login.",
+      "show": "CVE-2026-136858, CVSS 9.1: authentication bypass to impersonate an existing build agent. All On-Premises versions affected.",
+      "card": "No login needed",
+      "card_style": "alert"
+     },
+     {
+      "say": "That means your build secrets, and the code you ship.",
+      "show": "Attackers can intercept builds, access their secrets and modify build results and artifacts.",
+      "card": "Secrets + artifacts",
+      "card_style": "fact"
+     },
+     {
+      "say": "Update now, or apply the patch plugin. Limit agent endpoints to trusted I Ps.",
+      "show": "Fixed in 2026.1.7, 2026.2.3 and 2026.3; patch plugin for 2021.2+. Restrict /app/agents to trusted IPs. Cloud is updated.",
+      "card": "Patch · restrict · rotate",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever owns your build server.",
+      "show": "Send this to whoever owns your build server.",
+      "card": "↗ Send this to whoever owns your build server"
+     }
+    ]
+   },
+   "x_text": "JetBrains TeamCity CVE-2026-136858 (CVSS 9.1): auth bypass to impersonate a build agent and reach build secrets. watchTowr saw exploitation about a day after disclosure. Fixed in 2026.1.7, 2026.2.3, 2026.3.\n\n#PatchNow #CyberSecurity",
+   "ig_caption": "Disclosed 2 December. Exploited about a day later. 🛠️\n\nWhat SecurityWeek reported (4 Dec):\n→ CVE-2026-136858 in JetBrains TeamCity On-Premises, CVSS 9.1, affects all On-Premises versions\n→ An unauthenticated attacker can impersonate an existing build agent\n→ From there: intercept builds, read their secrets, and modify build results and artifacts\n→ JetBrains disclosed it on 2 December; watchTowr says attackers began exploiting it about a day later\n→ Fixed in 2026.1.7, 2026.2.3 and 2026.3; a patch plugin covers 2021.2 and later. TeamCity Cloud was updated automatically\n\nMy take: Your CI server holds the keys to everything you ship. I'd treat it like a domain controller: off the open internet, patched first, and its secrets rotated if in doubt.\n\nWhat to do: update or apply the plugin, starting with internet-facing servers; restrict /app/agents to trusted IPs; check JetBrains' IOCs and rotate secrets your builds use.\n\nSend this to whoever owns your build server 👇\n\nIs your CI server reachable from the internet right now?\n\nSource: SecurityWeek, 4 Dec 2026\n\n#TeamCity #JetBrains #CVE #PatchNow #DevSecOps #SupplyChainSecurity #CyberSecurity"
+  }
+ ]
+}
