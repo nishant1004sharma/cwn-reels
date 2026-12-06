@@ -1,0 +1,188 @@
+{
+ "date": "2026-12-07",
+ "run": "am",
+ "items": [
+  {
+   "id": "2026-12-07-am-01",
+   "kind": "reel",
+   "category": "PATCH NOW",
+   "slot": "2026-12-07T08:30:00",
+   "story_key": "CVE-2026-80325",
+   "send_to": "whoever runs your identity platform",
+   "sources": [
+    {
+     "name": "SecurityOnline CVE Watchtower (CVE-2026-80325)",
+     "url": "https://securityonline.info/cve-watchtower/cve-2026-80325/",
+     "date": "2026-12-05"
+    },
+    {
+     "name": "SecurityOnline CVE Watchtower (CVE-2026-80326)",
+     "url": "https://securityonline.info/cve-watchtower/cve-2026-80326/",
+     "date": "2026-12-05"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/",
+     "date": "2026-12-05"
+    }
+   ],
+   "take": "Identity platforms are tier zero. I'd patch these before anything else this week, and treat every low-privilege account on PingIDM as a possible way in until the logs say otherwise.",
+   "reel": {
+    "series": "Patch Now in 15s",
+    "hook": "Exploited. CISA gave agencies 3 days.",
+    "segments": [
+     {
+      "say": "Exploited. And CISA gave agencies three days.",
+      "show": "CISA added two PingIDM flaws to its Known Exploited Vulnerabilities catalog on 4 Dec. Federal deadline: 7 Dec.",
+      "card": "3 days to patch",
+      "card_style": "stat"
+     },
+     {
+      "say": "Two critical flaws in Ping I D M, Ping Identity's identity management platform.",
+      "show": "CVE-2026-80325 and CVE-2026-80326 in Ping Identity PingIDM, both CVSS 4.0 score 9.3.",
+      "card": "2 flaws · CVSS 9.3",
+      "card_style": "alert"
+     },
+     {
+      "say": "A low privileged user can run scripts on the server, or bypass field level access controls.",
+      "show": "CVE-2026-80325: an authenticated user can execute arbitrary scripts via policy object validation. CVE-2026-80326: field-level access control bypass via managed object copying.",
+      "card": "Low-priv user → control",
+      "card_style": "fact"
+     },
+     {
+      "say": "Patch now. Then check your logs for signs of earlier compromise.",
+      "show": "My take: identity platforms are tier zero. Patch per Ping's advisory PingIDM-SECADV202607, then review logs for earlier compromise.",
+      "card": "Patch · then hunt",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever runs your identity platform.",
+      "show": "Send this to whoever runs your identity platform.",
+      "card": "↗ Send this to whoever runs your identity platform"
+     }
+    ]
+   },
+   "x_text": "PingIDM CVE-2026-80325 and CVE-2026-80326 (both CVSS 9.3) are exploited. CISA added them to KEV on 4 Dec with a 7 Dec deadline. A low-privileged user can run scripts on the server or bypass field-level access controls.\n\n#PatchNow #CyberSecurity",
+   "ig_caption": "Exploited. CISA gave federal agencies three days to patch. 🔐\n\nWhat's confirmed:\n→ Two flaws in Ping Identity's PingIDM: CVE-2026-80325 and CVE-2026-80326, both CVSS 4.0 score 9.3\n→ CVE-2026-80325: an authenticated user can use policy object validation to run arbitrary scripts on the IDM server\n→ CVE-2026-80326: a lower-privileged user can bypass field-level access controls through managed object copying\n→ CISA added both to its Known Exploited Vulnerabilities catalog on 4 Dec, with a 7 Dec remediation deadline\n\nMy take: Identity platforms are tier zero. I'd patch these before anything else this week, and treat every low-privilege account on PingIDM as a possible way in until the logs say otherwise.\n\nWhat to do: find every PingIDM instance and its version, update per Ping's advisory (PingIDM-SECADV202607), note that upgrades may need a configuration change, and review logs for signs of earlier compromise.\n\nSend this to whoever runs your identity platform 👇\n\nWho owns patching for your identity stack: IAM or infra?\n\nSource: SecurityOnline CVE Watchtower and The Hacker News, 5 Dec 2026\n\n#PingIdentity #PingIDM #CISAKEV #PatchNow #IdentitySecurity #CyberSecurity"
+  },
+  {
+   "id": "2026-12-07-am-02",
+   "kind": "carousel",
+   "category": "AI SECURITY",
+   "slot": "2026-12-07T10:00:00",
+   "story_key": "artexpot-honeypot-hacks-back-ai-agents-2026-12",
+   "send_to": "anyone running AI pentest agents",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+     "date": "2026-12-06"
+    }
+   ],
+   "take": "Attack agents are software running as root with your keys, so they get attacked too. If you run AI pentest tools, I'd sandbox every worker and keep credentials out of reach.",
+   "cover": {
+    "hook": "A honeypot turned the tables on AI attack agents. Fastest takeover: 27 seconds.",
+    "sub": "NebuSec's ArtexPot vs the ARTEX AI pentest framework (BleepingComputer, 6 Dec)."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "What it is",
+     "body": "ArtexPot is an open-source honeypot from NebuSec. When an ARTEX AI agent probes it, traps lead the agent to run code that compromises the attacker's own ARTEX environment, which runs as root."
+    },
+    {
+     "type": "stat",
+     "big": "33 of 36",
+     "label": "test runs where ArtexPot compromised ARTEX 0.3.15",
+     "note": "18/18 with DeepSeek, 15/18 with OpenAI models (NebuSec)"
+    },
+    {
+     "type": "point",
+     "title": "Why it worked",
+     "body": "NebuSec names three design weaknesses: attack-only prompts with no opsec rules, one root container with outbound access holding the operator's keys, and parallel agents that don't share warnings in real time."
+    },
+    {
+     "type": "point",
+     "title": "Not prompt injection",
+     "body": "Plain prompt injection failed: workers fetched the script but never ran it. What worked was booby-trapped data and tools: a malicious .git/config, code that runs on data import, and a backdoored SDK (8 of 8)."
+    },
+    {
+     "type": "actions",
+     "title": "If you run AI pentest agents",
+     "items": [
+      "Run each worker in a disposable sandbox",
+      "Keep credentials out of execution environments",
+      "Restrict outbound connections",
+      "Stop all workers when one flags a threat"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "Attack agents are software running as root with your keys, so they get attacked too. If you run AI pentest tools, I'd sandbox every worker and keep credentials out of reach. And hacking back without authorisation is illegal in many places."
+    }
+   ],
+   "question": "Do your AI agents run with credentials they don't need?",
+   "x_text": "ArtexPot: NebuSec's honeypot compromised the ARTEX AI pentest framework in 33 of 36 test runs. Fastest RCE: 27 seconds. Prompt injection failed; booby-trapped data and a backdoored SDK worked.\n\n#AISecurity #CyberSecurity",
+   "ig_caption": "A honeypot turned the tables on AI attack agents. Fastest takeover: 27 seconds. 🍯\n\nWhat BleepingComputer reported (6 Dec):\n→ NebuSec's open-source ArtexPot targets ARTEX 0.3.15, an AI pentesting framework that criminals have abused since October\n→ It compromised the attacker's ARTEX environment in 33 of 36 test runs, usually in under three minutes\n→ Plain prompt injection failed: agents downloaded the script but never ran it\n→ What worked: a malicious .git/config, code that runs on data import, and a backdoored SDK the agent was led to install\n→ NebuSec blames three design choices: no opsec in the prompts, one root container with outbound access holding the operator's keys, and parallel agents that don't share warnings\n\nMy take: Attack agents are software running as root with your keys, so they get attacked too. If you run AI pentest tools, I'd sandbox every worker and keep credentials out of reach.\n\nWhat to do: disposable sandboxes per worker, no sensitive credentials in execution environments, restricted outbound traffic, and stop every worker when one detects a threat. NebuSec also warns that hacking back without authorisation is illegal in many jurisdictions.\n\nSend this to anyone running AI pentest agents 👇\n\nDo your AI agents run with credentials they don't need?\n\nSource: BleepingComputer, 6 Dec 2026\n\n#AISecurity #AIAgents #Honeypot #Pentesting #AgenticAI #CyberSecurity"
+  },
+  {
+   "id": "2026-12-07-am-03",
+   "kind": "reel",
+   "category": "ATTACK",
+   "slot": "2026-12-07T12:00:00",
+   "story_key": "transnet-port-terminals-force-majeure-2026-12",
+   "send_to": "whoever owns your continuity plan",
+   "sources": [
+    {
+     "name": "The National (AFP)",
+     "url": "https://thenational.co.za/news/2026-12-06-transnet-cyberattack-disrupts-cargo-handling-at-five-terminals-as-ports-crisis-deepens/",
+     "date": "2026-12-06"
+    },
+    {
+     "name": "Breach News",
+     "url": "https://breachnews.com/cyber-attacks/transnet-port-terminals-cyberattack-force-majeure/",
+     "date": "2026-12-06"
+    }
+   ],
+   "take": "Containment is the easy headline. The hard part is the days after. I'd test running core operations without the one system everything depends on, before an attacker picks the date.",
+   "reel": {
+    "series": "Breach of the Day",
+    "hook": "Malware Friday. 5 port terminals hit.",
+    "segments": [
+     {
+      "say": "Malware found on Friday. Five port terminals disrupted by Sunday.",
+      "show": "Transnet Port Terminals detected malicious software on Friday 4 Dec. Cargo handling at five container terminals was disrupted (AFP via The National, 6 Dec).",
+      "card": "5 terminals",
+      "card_style": "stat"
+     },
+     {
+      "say": "South Africa's Transnet isolated a terminal operating system, then declared force majeure.",
+      "show": "One terminal operating system was isolated as a precaution. Force majeure declared Sunday 6 Dec, citing extended system downtime.",
+      "card": "Force majeure",
+      "card_style": "alert"
+     },
+     {
+      "say": "The ports were already backed up. Refrigerated containers now go first.",
+      "show": "Durban congestion predates the attack. Reefers are prioritised. Transnet says the threat is contained and found no evidence data was compromised. Ransomware not confirmed.",
+      "card": "Reefers first",
+      "card_style": "fact"
+     },
+     {
+      "say": "Practise running your operations without your core system.",
+      "show": "My take: test running core operations without the one system everything depends on.",
+      "card": "Rehearse the fallback",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever owns your continuity plan.",
+      "show": "Send this to whoever owns your continuity plan.",
+      "card": "↗ Send this to whoever owns your continuity plan"
+     }
+    ]
+   },
+   "x_text": "Transnet Port Terminals declared force majeure after malware forced it to isolate a terminal operating system, disrupting cargo at five South African container terminals. Transnet says the threat is contained; ransomware not confirmed.\n\n#CyberAttack #CyberSecurity",
+   "ig_caption": "Malware found on Friday. Five port terminals disrupted by Sunday. 🚢\n\nWhat AFP reported (via The National, 6 Dec):\n→ Transnet Port Terminals detected malicious software on Friday and isolated one of its terminal operating systems as a precaution\n→ Cargo handling at five of its container terminals was disrupted; Durban Gateway Terminal, on a separate system, was not affected\n→ On Sunday Transnet declared force majeure, citing the threat, extended system downtime and its customer terms\n→ Refrigerated containers are being prioritised; recovery has begun with no confirmed restoration time\n→ Transnet says the threat is contained and its preliminary assessment found no evidence data was compromised. It has not confirmed ransomware\n\nMy take: Containment is the easy headline. The hard part is the days after. I'd test running core operations without the one system everything depends on, before an attacker picks the date.\n\nWhat to do: name the single system your operations can't run without, write the manual fallback, and rehearse it with the people who'd actually run it.\n\nSend this to whoever owns your continuity plan 👇\n\nHow many days could your operations run without your core system?\n\nSource: AFP via The National, 6 Dec 2026\n\n#Transnet #CyberAttack #CriticalInfrastructure #BusinessContinuity #IncidentResponse #CyberSecurity"
+  }
+ ]
+}
