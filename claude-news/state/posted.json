@@ -1990,6 +1990,49 @@
    "voice": "edge-tts:en-US-AndrewMultilingualNeural",
    "title": "Disclosed. Exploited a day later.",
    "typefully_draft_id": null
+  },
+  {
+   "story_key": "gskill-website-download-links-backdoor-2026-12",
+   "id": "2026-12-06-pm-01",
+   "date": "2026-12-06",
+   "slot": "2026-12-06T17:00:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "Official site. Official button. Backdoor.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "fbi-cisa-agentic-offensive-frameworks-psa-2026-12",
+   "id": "2026-12-06-pm-02",
+   "date": "2026-12-06",
+   "slot": "2026-12-06T20:00:00",
+   "kind": "carousel",
+   "networks": [
+    "instagram",
+    "youtube",
+    "x"
+   ],
+   "voice": null,
+   "title": "FBI + CISA: hackers are running AI agents against government and infrastructure.",
+   "typefully_draft_id": 12445425
+  },
+  {
+   "story_key": "CVE-2026-58073",
+   "id": "2026-12-06-pm-03",
+   "date": "2026-12-06",
+   "slot": "2026-12-06T21:00:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "Patched in August. Exploited in December.",
+   "typefully_draft_id": null
   }
  ]
 }
