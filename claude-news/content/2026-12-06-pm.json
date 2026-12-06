@@ -1,0 +1,178 @@
+{
+ "date": "2026-12-06",
+ "run": "pm",
+ "items": [
+  {
+   "id": "2026-12-06-pm-01",
+   "kind": "reel",
+   "category": "SUPPLY CHAIN",
+   "slot": "2026-12-06T17:00:00",
+   "story_key": "gskill-website-download-links-backdoor-2026-12",
+   "send_to": "the gamer who installs RGB software",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+     "date": "2026-12-04"
+    }
+   ],
+   "take": "\"Official site\" is not a trust signal on its own. I'd check that installers are signed by the vendor, and treat any unsigned MSI from a hardware maker as suspect until proven otherwise.",
+   "reel": {
+    "series": "Breach of the Day",
+    "hook": "Official site. Official button. Backdoor.",
+    "segments": [
+     {
+      "say": "Official website. Official download button. Backdoor.",
+      "show": "Download links on G.SKILL's own website were changed to point to an external domain, gskill[.]cfd (BleepingComputer, 4 Dec).",
+      "card": "Official site → backdoor",
+      "card_style": "alert"
+     },
+     {
+      "say": "The lure was G SKILL's R G B lighting software.",
+      "show": "The Trident Z Lighting Control download now fetched a ZIP with an unsigned MSI installer.",
+      "card": "Unsigned installer",
+      "card_style": "fact"
+     },
+     {
+      "say": "It starts at every Windows login and checks for commands every three minutes.",
+      "show": "A JavaScript backdoor hidden inside a legitimate signed app. It can run attacker code and download more malware.",
+      "card": "Every 3 minutes",
+      "card_style": "stat"
+     },
+     {
+      "say": "Installed it? Treat the P C as compromised, and change passwords from a clean device.",
+      "show": "My take: \"official site\" isn't a trust signal on its own. Check the installer is signed by the vendor.",
+      "card": "Isolate · rebuild · reset",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to the gamer who installs R G B software.",
+      "show": "Send this to the gamer who installs RGB software.",
+      "card": "↗ Send this to the gamer who installs RGB software"
+     }
+    ]
+   },
+   "x_text": "G.SKILL's official website served a Windows backdoor: download links for its Trident Z Lighting Control software were changed to an external domain delivering an unsigned MSI. G.SKILL hadn't responded to BleepingComputer.\n\n#SupplyChainAttack #CyberSecurity",
+   "ig_caption": "The download button was on the official website. It installed a backdoor. 🖥️\n\nWhat BleepingComputer reported (4 Dec):\n→ Download links on gskill.com were modified to point to an external domain, gskill[.]cfd, registered on 1 December\n→ The lure: G.SKILL's Trident Z Lighting Control (RGB) software, now delivered as a ZIP with an unsigned MSI installer\n→ It hides a JavaScript backdoor inside a legitimate, signed app and starts at every Windows login\n→ It checks for new commands about every three minutes, so attackers can run code and pull in more malware\n→ It's unclear when the site was compromised or how many people downloaded it; G.SKILL hadn't responded\n\nMy take: \"Official site\" is not a trust signal on its own. I'd check that installers are signed by the vendor, and treat any unsigned MSI from a hardware maker as suspect until proven otherwise.\n\nWhat to do: hold off on G.SKILL downloads until it's resolved. If you installed it, treat the PC as compromised: disconnect it, change passwords from a clean device, and ideally reinstall Windows.\n\nSend this to the gamer who installs RGB software 👇\n\nDo you check who signed an installer before you run it?\n\nSource: BleepingComputer, 4 Dec 2026\n\n#SupplyChainAttack #GSkill #Malware #Backdoor #WindowsSecurity #CyberSecurity"
+  },
+  {
+   "id": "2026-12-06-pm-02",
+   "kind": "carousel",
+   "category": "AI THREAT",
+   "slot": "2026-12-06T20:00:00",
+   "story_key": "fbi-cisa-agentic-offensive-frameworks-psa-2026-12",
+   "x": true,
+   "send_to": "whoever owns your incident response plan",
+   "sources": [
+    {
+     "name": "The Hacker News (FBI PSA, CISA alert)",
+     "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+     "date": "2026-12-05"
+    }
+   ],
+   "take": "The techniques aren't new; the clock is. I'd pre-approve automated containment for the obvious cases now, because a human-only approval chain loses to an agent that works in minutes.",
+   "cover": {
+    "hook": "FBI + CISA: hackers are running AI agents against government and infrastructure.",
+    "sub": "Five \"agentic offensive frameworks\" named. Same tactics, just faster (The Hacker News, 5 Dec)."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "What the agencies said",
+     "body": "The FBI warned of \"SI-driven, largely automated cyberattacks\". CISA says it has \"observed and responded to numerous incidents\" involving agentic offensive frameworks: ARTEX, Cairn, PentAGI, HexStrike and Cyber Strike AI."
+    },
+    {
+     "type": "stat",
+     "big": "8,427",
+     "label": "publicly exposed ARTEX consoles counted from 1 June to 24 November",
+     "note": "7,596 appeared after it left GitHub. Not every console is an attacker."
+    },
+    {
+     "type": "point",
+     "title": "Faster, not new",
+     "body": "The frameworks automate steps from reconnaissance to data theft, with humans still directing them. They \"change tempo, not technique\": the same tactics, aimed at the same vulnerabilities, just faster."
+    },
+    {
+     "type": "actions",
+     "title": "Do this week",
+     "items": [
+      "Put admin interfaces behind Zero Trust access",
+      "Phishing-resistant MFA and short-lived tokens",
+      "Rate-limit and alert on bulk API and record access",
+      "Pre-approve automated containment"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "The techniques aren't new; the clock is. I'd pre-approve automated containment for the obvious cases now, because a human-only approval chain loses to an agent that works in minutes."
+    }
+   ],
+   "question": "How long would your team take to contain an account that went rogue at 3 a.m.?",
+   "x_text": "FBI and CISA warn attackers are using agentic AI frameworks (ARTEX, Cairn, PentAGI, HexStrike, Cyber Strike AI) against government and critical infrastructure. Same tactics, just faster.\n\nThe week in AI-speed attacks 🧵 #AISecurity #CyberSecurity",
+   "x_thread": [
+    "FBI and CISA warn attackers are using agentic AI frameworks (ARTEX, Cairn, PentAGI, HexStrike, Cyber Strike AI) against government and critical infrastructure. Same tactics, just faster.\n\nThe week in AI-speed attacks 🧵 #AISecurity #CyberSecurity",
+    "1/ The FBI PSA (5 Dec) speaks of \"SI-driven, largely automated cyberattacks\". CISA says it has responded to numerous incidents involving these frameworks. One count found 8,427 exposed ARTEX consoles from June to 24 Nov, though not every console is an attacker.",
+    "2/ Microsoft: an AI-assisted intrusion at an ISP put PHP shells on 3 peer servers within 13 minutes, linked to a CyberStrikeAI instance. Perplexity: an autonomous agent sent ~48,000 requests in 13 minutes hunting AWS keys. It got nothing there.",
+    "3/ The breaches: DoorDash says attackers used automated AI tools to exploit a vulnerability and reach its systems, taking names, emails, phone numbers and addresses. Canada says attackers in its breach appeared to use AI-enabled tools; ~125,000 documents were affected.",
+    "4/ The lesson from every one: no new technique. Old weaknesses (exposed consoles, leaked tokens, weak auth) exploited at machine speed. Your detection and response clock is now the control that matters.",
+    "5/ Do this week: admin interfaces behind Zero Trust; phishing-resistant MFA; short-lived tokens over long-lived keys; rate limits and alerts on bulk API access; tamper-resistant logs; pre-approved automated containment.",
+    "6/ How long would your team take to contain an account that went rogue at 3 a.m.?\n\nSources: The Hacker News (5 Dec, 3 Dec, 2 Dec); BleepingComputer (4 Dec); SecurityWeek/AP (2 Dec)."
+   ],
+   "ig_caption": "The FBI and CISA are warning about the same thing: hackers running AI agents against government and critical infrastructure. 🤖\n\nWhat The Hacker News reported (5 Dec):\n→ An FBI public service announcement warns of \"SI-driven, largely automated cyberattacks\"\n→ CISA names five \"agentic offensive frameworks\": ARTEX, Cairn, PentAGI, HexStrike and Cyber Strike AI\n→ CISA says it has \"observed and responded to numerous incidents\" involving them in the US\n→ They automate steps from reconnaissance to data theft, with humans still directing them\n→ They \"change tempo, not technique\": same tactics, same vulnerabilities, just faster\n\nMy take: The techniques aren't new; the clock is. I'd pre-approve automated containment for the obvious cases now, because a human-only approval chain loses to an agent that works in minutes.\n\nWhat to do: put admin interfaces behind Zero Trust access, use phishing-resistant MFA and short-lived tokens, rate-limit and alert on bulk API access, and keep tamper-resistant logs.\n\nSend this to whoever owns your incident response plan 👇\n\nHow long would your team take to contain an account that went rogue at 3 a.m.?\n\nSource: The Hacker News, 5 Dec 2026\n\n#AISecurity #AgenticAI #FBI #CISA #ThreatIntel #CyberSecurity"
+  },
+  {
+   "id": "2026-12-06-pm-03",
+   "kind": "reel",
+   "category": "PATCH NOW",
+   "slot": "2026-12-06T21:00:00",
+   "story_key": "CVE-2026-58073",
+   "send_to": "the MSP that manages your backups",
+   "sources": [
+    {
+     "name": "BleepingComputer (citing the Canadian Centre for Cyber Security)",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+     "date": "2026-12-04"
+    }
+   ],
+   "take": "Backups are the last thing ransomware crews want you to have. I'd patch the console first, then confirm at least one copy is immutable or offline, because a patch can't restore a deleted backup.",
+   "reel": {
+    "series": "Patch Now in 15s",
+    "hook": "Patched in August. Exploited in December.",
+    "segments": [
+     {
+      "say": "Patched in August. Exploited now.",
+      "show": "Two critical Veeam Service Provider Console flaws, fixed in August, are being exploited in the wild (Canadian Centre for Cyber Security via BleepingComputer, 4 Dec).",
+      "card": "Aug → Dec",
+      "card_style": "stat"
+     },
+     {
+      "say": "One lets an attacker with no login pose as a managed agent and get its credentials.",
+      "show": "CVE-2026-58073: unauthenticated agent impersonation and credential theft. CVE-2026-58072: low-privileged file write to remote code execution.",
+      "card": "No login needed",
+      "card_style": "alert"
+     },
+     {
+      "say": "Ransomware gangs have used Veeam flaws to steal data and delete backups.",
+      "show": "CISA has flagged four Veeam Backup & Replication flaws as exploited in ransomware attacks since December 2022.",
+      "card": "Backups = target",
+      "card_style": "fact"
+     },
+     {
+      "say": "Update the console now. Keep one backup attackers can't delete.",
+      "show": "Upgrade Veeam Service Provider Console to 9.3.0.35057. Affected: 9.2.1.33875 and all earlier version 9 builds.",
+      "card": "Update to 9.3.0.35057",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to the M S P that manages your backups.",
+      "show": "Send this to the MSP that manages your backups.",
+      "card": "↗ Send this to the MSP that manages your backups"
+     }
+    ]
+   },
+   "x_text": "Veeam Service Provider Console CVE-2026-58072 and CVE-2026-58073, patched in August, are now exploited in the wild, says Canada's Cyber Centre. One lets an unauthenticated attacker impersonate a managed agent. Update to 9.3.0.35057.\n\n#PatchNow #CyberSecurity",
+   "ig_caption": "Patched in August. Exploited in December. 💾\n\nWhat BleepingComputer reported (4 Dec):\n→ Two critical flaws in Veeam Service Provider Console are being exploited in the wild, per the Canadian Centre for Cyber Security\n→ CVE-2026-58073: an unauthenticated attacker can impersonate a managed agent and obtain its credentials\n→ CVE-2026-58072: a low-privileged attacker can write files on the management server to get remote code execution\n→ Affected: 9.2.1.33875 and all earlier version 9 builds; fixed in 9.3.0.35057, released in August\n→ CISA has flagged four other Veeam Backup & Replication flaws as exploited in ransomware attacks since December 2022\n\nMy take: Backups are the last thing ransomware crews want you to have. I'd patch the console first, then confirm at least one copy is immutable or offline, because a patch can't restore a deleted backup.\n\nWhat to do: upgrade to 9.3.0.35057 now, keep the console off the open internet where you can, and review the agent credentials it manages.\n\nSend this to the MSP that manages your backups 👇\n\nWhen did you last test restoring from a backup an attacker couldn't touch?\n\nSource: BleepingComputer, 4 Dec 2026\n\n#Veeam #PatchNow #CVE #Ransomware #BackupSecurity #MSP #CyberSecurity"
+  }
+ ]
+}
