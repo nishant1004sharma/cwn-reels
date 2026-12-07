@@ -1920,6 +1920,48 @@
    "voice": "edge-tts:en-US-AndrewMultilingualNeural",
    "title": "Malware Friday. 5 port terminals hit.",
    "typefully_draft_id": null
+  },
+  {
+   "story_key": "lg-energy-solution-global-production-halt-2026-12",
+   "id": "2026-12-07-pm-01",
+   "date": "2026-12-07",
+   "slot": "2026-12-07T17:00:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "Every plant. Worldwide. Stopped.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "explainer-agent-key-injection-approve-vs-bind",
+   "id": "2026-12-07-pm-02",
+   "date": "2026-12-07",
+   "slot": "2026-12-07T20:00:00",
+   "kind": "diagram",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "AI Agent Keys: Approve vs Bind",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "CVE-2026-145693",
+   "id": "2026-12-07-pm-03",
+   "date": "2026-12-07",
+   "slot": "2026-12-07T21:00:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "One email in webmail. No patch yet.",
+   "typefully_draft_id": null
   }
  ]
 }
