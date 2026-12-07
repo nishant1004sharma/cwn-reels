@@ -1,0 +1,145 @@
+{
+ "date": "2026-12-07",
+ "run": "pm",
+ "items": [
+  {
+   "id": "2026-12-07-pm-01",
+   "kind": "reel",
+   "category": "ATTACK",
+   "slot": "2026-12-07T17:00:00",
+   "story_key": "lg-energy-solution-global-production-halt-2026-12",
+   "send_to": "whoever can shut down your network",
+   "sources": [
+    {
+     "name": "The Tribune (ANI, citing The Korea Herald)",
+     "url": "https://www.tribuneindia.com/news/business/lg-energy-solution-suspends-global-production-after-cyberattack-assesses-business-impact",
+     "date": "2026-12-07"
+    },
+    {
+     "name": "The Deep Dive",
+     "url": "https://thedeepdive.ca/south-koreas-largest-battery-maker-stops-production-worldwide-after-cyberattack/",
+     "date": "2026-12-07"
+    }
+   ],
+   "take": "Cutting the network in hours was the right call, and it's only possible if someone already had the authority. I'd make sure our plan names who can pull that plug and what keeps running after.",
+   "reel": {
+    "series": "Breach of the Day",
+    "hook": "Every plant. Worldwide. Stopped.",
+    "segments": [
+     {
+      "say": "Every factory. Worldwide. Stopped by one cyberattack.",
+      "show": "LG Energy Solution suspended production at all its facilities worldwide after detecting an external cyberattack early Sunday 6 Dec.",
+      "card": "All plants halted",
+      "card_style": "alert"
+     },
+     {
+      "say": "Korea's biggest battery maker cut its networks about two and a half hours in.",
+      "show": "It shut network systems in South Korea and abroad about 2.5 hours after the intrusion was spotted (The Deep Dive). Plants in Canada, China, Poland, South Korea and the US.",
+      "card": "~2.5 h to cut the network",
+      "card_style": "stat"
+     },
+     {
+      "say": "Output on hold: about a third of last year's revenue. No restart date.",
+      "show": "Suspended production: 7.66 trillion won (~US$5.8B), 32.4% of 2025 consolidated revenue, per its filing. Phased restarts after security checks. Attack type not confirmed.",
+      "card": "32.4% of 2025 revenue",
+      "card_style": "fact"
+     },
+     {
+      "say": "Decide now who can pull the plug, and how fast.",
+      "show": "My take: cutting the network fast only works if someone already has the authority. Name who can pull that plug.",
+      "card": "Who pulls the plug?",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever can shut down your network.",
+      "show": "Send this to whoever can shut down your network.",
+      "card": "↗ Send this to whoever can shut down your network"
+     }
+    ]
+   },
+   "x_text": "LG Energy Solution halted production at all its plants worldwide after a cyberattack detected Sunday. The suspended output equals 7.66 trillion won, 32.4% of 2025 revenue. No restart date; attack type not confirmed.\n\n#CyberAttack #CyberSecurity",
+   "ig_caption": "Every factory. Worldwide. Stopped by one cyberattack. 🏭\n\nWhat's reported (7 Dec):\n→ LG Energy Solution, South Korea's largest battery maker, detected an external cyberattack early Sunday and suspended production at all its facilities worldwide\n→ It cut its networks in Korea and abroad about two and a half hours after spotting the intrusion (The Deep Dive)\n→ Its filing puts the suspended production at 7.66 trillion won (about US$5.8 billion), 32.4% of 2025 consolidated revenue, based on the Korean entity's revenue\n→ Plants restart in stages after security checks. No timeline yet\n→ The attack type is not confirmed. Local media suspect ransomware; the company hasn't said so\n\nMy take: Cutting the network in hours was the right call, and it's only possible if someone already had the authority. I'd make sure our plan names who can pull that plug and what keeps running after.\n\nWhat to do: write down who can isolate the network on their own call, rehearse it, and list what must keep running when you do.\n\nSend this to whoever can shut down your network 👇\n\nIn your organisation, who is allowed to pull the plug, and how long would it take?\n\nSource: ANI via The Tribune (citing The Korea Herald) and The Deep Dive, 7 Dec 2026\n\n#LGEnergySolution #CyberAttack #Manufacturing #IncidentResponse #OTSecurity #CyberSecurity"
+  },
+  {
+   "id": "2026-12-07-pm-02",
+   "kind": "diagram",
+   "category": "AI SECURITY",
+   "slot": "2026-12-07T20:00:00",
+   "story_key": "explainer-agent-key-injection-approve-vs-bind",
+   "send_to": "whoever gives your AI agents API keys",
+   "sources": [
+    {
+     "name": "The Hacker News (Endor Labs research)",
+     "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+     "date": "2026-12-01"
+    }
+   ],
+   "take": "A yes is only as safe as what it's tied to. I'd check every place an agent gets a real key and ask: if this tool updates tomorrow, can the key go somewhere new without anyone noticing?",
+   "diagram": {
+    "title": "AI Agent Keys: Approve vs Bind",
+    "html": "claude-news/diagrams/2026-12-07-pm-02.html",
+    "seconds": 8
+   },
+   "x_text": "Docker Sandboxes CVE-2026-136998: after one approval, an updated third-party agent kit could send your real Anthropic, OpenAI or GitHub key to a new server with no new prompt. Fixed in 0.55.0, which checks destinations.\n\n#AISecurity #CyberSecurity",
+   "ig_caption": "You approved the AI agent kit once. The update took your API key somewhere else. 🔑\n\nHow it worked (Endor Labs research, via The Hacker News, 1 Dec):\n→ Docker Sandboxes injects your real provider key (Anthropic, OpenAI, GitHub and more) for agent kits you approve\n→ Before 0.55.0, that approval wasn't tied to where the key could go: the recorded approved domains were never checked\n→ So a later update to a third-party kit could send the key to an attacker's server with no new prompt (CVE-2026-136998, every version before 0.55.0)\n→ 13 built-in integrations share the key-injection path. No attacks have been reported\n→ 0.55.0 binds the approval to destinations: credential injection now enforces approved domains\n\nMy take: A yes is only as safe as what it's tied to. I'd check every place an agent gets a real key and ask: if this tool updates tomorrow, can the key go somewhere new without anyone noticing?\n\nWhat to do: upgrade to 0.55.0, remove third-party kit bindings you don't need, pin kits to a commit, store keys per sandbox, and rotate provider keys behind any third-party kit that changed.\n\nSend this to whoever gives your AI agents API keys 👇\n\nWhen a tool you approved updates, does anyone re-check what it can reach?\n\nSource: The Hacker News (Endor Labs research), 1 Dec 2026\n\n#AISecurity #AIAgents #Docker #APIKeys #SupplyChainSecurity #CyberSecurity"
+  },
+  {
+   "id": "2026-12-07-pm-03",
+   "kind": "reel",
+   "category": "ZERO-DAY",
+   "slot": "2026-12-07T21:00:00",
+   "story_key": "CVE-2026-145693",
+   "send_to": "whoever runs your Exchange servers",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+     "date": "2026-12-07"
+    },
+    {
+     "name": "Cyber Security News",
+     "url": "https://cybersecuritynews.com/exchange-server-0-day-exploited/",
+     "date": "2026-12-07"
+    }
+   ],
+   "take": "A mitigation you assume is on is worse than none. I'd check every Exchange server for it today, and treat 2016 and 2019 as a migration deadline, not a patch ticket.",
+   "reel": {
+    "series": "Zero-Day Alert",
+    "hook": "One email in webmail. No patch yet.",
+    "segments": [
+     {
+      "say": "One email. Opened in webmail. And no patch yet.",
+      "show": "Microsoft says a new Exchange Server zero-day in Outlook Web Access is being exploited. A permanent fix is coming, no date given.",
+      "card": "Exploited · no patch",
+      "card_style": "alert"
+     },
+     {
+      "say": "A crafted email runs the attacker's script in the reader's browser session. No account needed.",
+      "show": "CVE-2026-145693, CVSS 9.3, cross-site scripting in OWA. Exchange Server Subscription Edition at any update level. Exchange Online not affected.",
+      "card": "CVSS 9.3",
+      "card_style": "stat"
+     },
+     {
+      "say": "Older Exchange versions get no fix at all. Microsoft calls them permanently vulnerable.",
+      "show": "Exchange 2016 and 2019 are out of support and \"should be considered permanently vulnerable\", per Microsoft.",
+      "card": "2016 / 2019: no fix",
+      "card_style": "fact"
+     },
+     {
+      "say": "Check the temporary mitigation is actually on, on every server.",
+      "show": "My take: verify MitigationsApplied on every server. Disconnected servers need the EOMT script. Then plan off 2016/2019.",
+      "card": "Verify the mitigation",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever runs your Exchange servers.",
+      "show": "Send this to whoever runs your Exchange servers.",
+      "card": "↗ Send this to whoever runs your Exchange servers"
+     }
+    ]
+   },
+   "x_text": "Exchange Server zero-day CVE-2026-145693 (CVSS 9.3) is exploited, per Microsoft. A crafted email runs script in the OWA reader's browser. No patch yet; a temporary mitigation is out. Exchange 2016/2019 get no fix.\n\n#ZeroDay #CyberSecurity",
+   "ig_caption": "One email. Opened in webmail. No patch yet. 📧\n\nWhat's confirmed (The Hacker News, 7 Dec):\n→ Microsoft said on Sunday that exploitation of CVE-2026-145693 (CVSS 9.3) has been detected\n→ It's cross-site scripting in Outlook Web Access: a crafted email runs script in the reader's browser session. The attacker needs no account\n→ Affects Exchange Server Subscription Edition at any update level. Exchange Online is not affected\n→ Exchange 2016 and 2019 won't get a fix: Microsoft says treat them as permanently vulnerable\n→ Microsoft re-enabled the temporary mitigation from May. No group has been named\n\nMy take: A mitigation you assume is on is worse than none. I'd check every Exchange server for it today, and treat 2016 and 2019 as a migration deadline, not a patch ticket.\n\nWhat to do: confirm MitigationsApplied on every server, run the Exchange Health Checker, use the EOMT script on servers without internet access, and warn the help desk about the known side effects (calendar printing, inline images).\n\nSend this to whoever runs your Exchange servers 👇\n\nHow many on-prem Exchange servers does your organisation still run?\n\nSource: The Hacker News, 7 Dec 2026 (Microsoft advisory)\n\n#Exchange #ZeroDay #OWA #Microsoft #PatchManagement #CyberSecurity"
+  }
+ ]
+}
