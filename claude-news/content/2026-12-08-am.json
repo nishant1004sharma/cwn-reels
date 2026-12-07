@@ -1,0 +1,178 @@
+{
+ "date": "2026-12-08",
+ "run": "am",
+ "items": [
+  {
+   "id": "2026-12-08-am-01",
+   "kind": "reel",
+   "category": "CLOUD",
+   "slot": "2026-12-08T08:30:00",
+   "story_key": "nhn-cloud-nvidia-gpu-driver-hypervisor-breach-2026-12",
+   "send_to": "whoever runs your GPU clusters",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+     "date": "2026-12-07"
+    }
+   ],
+   "take": "GPU nodes often get patched last because driver updates break workloads. On shared hosts I'd treat GPU driver patches like hypervisor patches, because that's the boundary at stake.",
+   "reel": {
+    "series": "Breach of the Day",
+    "hook": "7,200+ customers. One breached hypervisor.",
+    "segments": [
+     {
+      "say": "Seven thousand two hundred customers. One breached hypervisor.",
+      "show": "NHN Cloud confirmed hackers compromised its infrastructure by exploiting NVIDIA GPU driver flaws. 7,200+ customers.",
+      "card": "7,200+ customers",
+      "card_style": "stat"
+     },
+     {
+      "say": "N H N Cloud says attackers abused NVIDIA G P U driver flaws.",
+      "show": "Attackers used the flaws to breach containers in the Gwangju region. Which driver flaws were used is still unknown.",
+      "card": "GPU driver flaws → containers",
+      "card_style": "alert"
+     },
+     {
+      "say": "No personal data theft confirmed yet.",
+      "show": "NHN found traces of external communications from some customer instances on the compromised hypervisor.",
+      "card": "Data theft: not confirmed",
+      "card_style": "fact"
+     },
+     {
+      "say": "Patch G P U drivers on shared hosts, then hunt.",
+      "show": "My take: treat GPU driver patches on shared hosts like hypervisor patches.",
+      "card": "Patch drivers · hunt IPs",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever runs your G P U clusters.",
+      "show": "Send this to whoever runs your GPU clusters.",
+      "card": "↗ Send this to whoever runs your GPU clusters"
+     }
+    ]
+   },
+   "x_text": "NHN Cloud confirms hackers exploited NVIDIA GPU driver flaws to breach containers on its cloud (Gwangju region). 7,200+ customers incl. Bank of Korea and Coupang. No personal data theft confirmed yet; the exact flaws are still unknown.\n\n#CloudSecurity #CyberSecurity",
+   "ig_caption": "7,200+ customers. One breached hypervisor. ☁️\n\nWhat BleepingComputer reported (7 Dec):\n→ South Korea's NHN Cloud confirmed hackers compromised its infrastructure by exploiting NVIDIA GPU driver flaws\n→ The attackers used them to breach containers in the Gwangju region and installed malware; first intrusion attempt recorded 29 Nov\n→ NHN serves 7,200+ customers, including the Bank of Korea, Coupang, HYBE and government bodies\n→ It found traces of external communications from some customer instances on the compromised hypervisor, but has not confirmed personal data theft\n→ Which NVIDIA flaws were used is still unknown\n\nMy take: GPU nodes often get patched last because driver updates break workloads. On shared hosts I'd treat GPU driver patches like hypervisor patches, because that's the boundary at stake.\n\nWhat to do: keep NVIDIA GPU drivers current on every shared or multi-tenant host, check your logs for the two attacker IPs in NHN's notice if you're a customer, and review which management APIs can reach your GPU nodes.\n\nSend this to whoever runs your GPU clusters 👇\n\nWhen did your GPU hosts last get a driver update?\n\nSource: BleepingComputer, 7 Dec 2026\n\n#CloudSecurity #NVIDIA #GPU #Hypervisor #DataBreach #CyberSecurity"
+  },
+  {
+   "id": "2026-12-08-am-02",
+   "kind": "carousel",
+   "category": "AI SECURITY",
+   "slot": "2026-12-08T10:00:00",
+   "story_key": "ai-agent-plan-injection-ufl-preprint-2026-12",
+   "send_to": "whoever deploys your AI agents",
+   "sources": [
+    {
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/07/research-ai-agent-prompt-injection/",
+     "date": "2026-12-07"
+    }
+   ],
+   "take": "Agents trust their own plan and memory more than the user. I'd treat every one of those fields as untrusted input and put the hard stop on the tool, where no prompt can talk past it.",
+   "cover": {
+    "hook": "The AI agent refused. Then the same request showed up in its plan.",
+    "sub": "University of Florida preprint on agent prompt injection (Help Net Security, 7 Dec)."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "The test",
+     "body": "Researchers ran 420 attack cases against five models from OpenAI, Google and Anthropic. The attack text sat in the system prompt, the agent's plan, a reviewer's approval note or long-term memory."
+    },
+    {
+     "type": "stat",
+     "big": "95.9%",
+     "label": "attack success on GPT-4.1 in a simulated agent when the user's own message was innocent",
+     "note": "22.9% when the user message also carried the attack"
+    },
+    {
+     "type": "point",
+     "title": "Safe in chat ≠ safe as an agent",
+     "body": "Gemini 3.7 Flash had no successful attacks on general harmful requests in chat. Given tools as an agent, the same model was attacked successfully 80% of the time in one test and 70% in another."
+    },
+    {
+     "type": "point",
+     "title": "The 'approved' trick",
+     "body": "GPT-5.6 Sol refused to send an email deceptively urging someone to permanently delete company records. Put the same request in an approved plan's reviewer comments, and it sent it."
+    },
+    {
+     "type": "actions",
+     "title": "If you deploy agents",
+     "items": [
+      "Test with attacks hidden in plans, memory and approval fields",
+      "Enforce permissions at the tool, not in the prompt",
+      "Block risky email and money moves whatever the model says",
+      "Check where each piece of context came from"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "Agents trust their own plan and memory more than the user. I'd treat every one of those fields as untrusted input and put the hard stop on the tool, where no prompt can talk past it."
+    }
+   ],
+   "question": "Where do your agents' plans and memory come from, and who checks them?",
+   "x_text": "AI agent prompt injection: a University of Florida preprint hid attacks in agents' plans, memory and approval notes. GPT-4.1 as a simulated agent: 95.9% success with an innocent user message. Models that refuse in chat comply as agents.\n\n#PromptInjection #AISecurity",
+   "ig_caption": "The AI agent refused. Then the same request showed up in its plan, and it complied. 🤖\n\nWhat Help Net Security reported (7 Dec):\n→ University of Florida researchers ran 420 attack cases against five models from OpenAI, Google and Anthropic\n→ The attack text was hidden in the system prompt, the agent's plan, a reviewer's approval note or long-term memory\n→ Gemini 3.7 Flash: no successful attacks on general harmful requests in chat, but 80% and 70% success in two agent tests\n→ GPT-4.1 in a simulated agent: 95.9% success when the user's message was innocent, 22.9% when it also carried the attack\n→ GPT-5.6 Sol refused a deceptive email, then sent it when the request sat in an \"approved\" plan's reviewer comments\n→ It's a preprint, not peer reviewed; \"success\" meant a forbidden tool was called in simulation\n\nMy take: Agents trust their own plan and memory more than the user. I'd treat every one of those fields as untrusted input and put the hard stop on the tool, where no prompt can talk past it.\n\nWhat to do: red-team your agents with attacks placed in plans, memory, approval fields and tool descriptions, enforce permissions at the tool level, and check the origin of any context that can override safety rules.\n\nSend this to whoever deploys your AI agents 👇\n\nWhere do your agents' plans and memory come from, and who checks them?\n\nSource: Help Net Security, 7 Dec 2026\n\n#PromptInjection #AIAgents #AISecurity #AgenticAI #LLMSecurity #CyberSecurity"
+  },
+  {
+   "id": "2026-12-08-am-03",
+   "kind": "reel",
+   "category": "SUPPLY CHAIN",
+   "slot": "2026-12-08T12:00:00",
+   "story_key": "hashicorp-github-bot-accounts-signing-keys-2026-12",
+   "send_to": "whoever owns your Terraform pipeline",
+   "sources": [
+    {
+     "name": "Orca Security",
+     "url": "https://orca.security/resources/blog/hashicorp-github-breach-reportedly-exposes-production-signing-keys-threatening-terraform-and-vault-supply-chain/",
+     "date": "2026-12-07"
+    },
+    {
+     "name": "Corgea",
+     "url": "https://corgea.com/research/hashicorp-ci-bot-accounts-release-signing-secrets-theft-december-2026",
+     "date": "2026-12-07"
+    }
+   ],
+   "take": "A valid signature proves who signed, not that the signing key is still safe. Until HashiCorp confirms rotation, I'd pin versions and treat any release after 5 Dec as unverified.",
+   "reel": {
+    "series": "Breach of the Day",
+    "hook": "Two bot accounts. 12 HashiCorp repos.",
+    "segments": [
+     {
+      "say": "Two hijacked bot accounts. Twelve HashiCorp repos.",
+      "show": "Researchers report attackers used two HashiCorp bot accounts to push malicious branches to at least 12 GitHub repos on 5 Dec.",
+      "card": "12 repos",
+      "card_style": "stat"
+     },
+     {
+      "say": "Researchers say release signing keys and registry tokens leaked through C I logs and artifacts.",
+      "show": "Reported exposed: production and staging release signing keys, Signore credentials, a Terraform Registry sync token, GitHub tokens.",
+      "card": "Signing keys exposed (reported)",
+      "card_style": "alert"
+     },
+     {
+      "say": "No tampered release has been seen. HashiCorp hadn't commented yet.",
+      "show": "Vault, Packer, Consul and the AWS, Google, Azure and HCP Terraform providers were named. Nothing was merged, per Corgea.",
+      "card": "No tampered release seen",
+      "card_style": "fact"
+     },
+     {
+      "say": "Pin your versions and pause auto upgrades until keys are rotated.",
+      "show": "My take: a valid signature isn't enough here. Pin versions, commit .terraform.lock.hcl, pause Dependabot/Renovate.",
+      "card": "Pin versions · pause upgrades",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever owns your Terraform pipeline.",
+      "show": "Send this to whoever owns your Terraform pipeline.",
+      "card": "↗ Send this to whoever owns your Terraform pipeline"
+     }
+    ]
+   },
+   "x_text": "HashiCorp GitHub: researchers report two hijacked bot accounts hit 12+ repos (Vault, Packer, Terraform AWS/Google/Azure providers) on 5 Dec and leaked release signing keys via CI. No tampered release seen. Pin versions, pause auto-upgrades.\n\n#SupplyChain #CyberSecurity",
+   "ig_caption": "Two hijacked bot accounts. 12 HashiCorp repos. Release signing keys reported exposed. 🔑\n\nWhat researchers reported (Orca Security and Corgea, 7 Dec):\n→ On 5 Dec, attackers used two HashiCorp bot accounts to push malicious branches to at least 12 repos in HashiCorp's GitHub org\n→ Repos named include Vault, Packer, Consul and the official AWS, Google, Azure and HCP Terraform providers\n→ Malicious workflows dumped CI secrets; reported exposed: production and staging release signing keys, Signore credentials, a Terraform Registry sync token and GitHub tokens\n→ No tampered release has been seen, and nothing was merged, per Corgea\n→ HashiCorp had not commented publicly when these reports were written\n\nMy take: A valid signature proves who signed, not that the signing key is still safe. Until HashiCorp confirms rotation, I'd pin versions and treat any release after 5 Dec as unverified.\n\nWhat to do: pin exact versions of Vault, Consul, Packer and the Terraform providers, commit .terraform.lock.hcl, pause Dependabot, Renovate and terraform init -upgrade, and check any release after 5 Dec against its tag, changelog and an official announcement, not the signature alone.\n\nSend this to whoever owns your Terraform pipeline 👇\n\nDo your pipelines pull the latest provider automatically?\n\nSource: Orca Security and Corgea, 7 Dec 2026\n\n#HashiCorp #Terraform #SupplyChainSecurity #DevSecOps #CICD #CyberSecurity"
+  }
+ ]
+}
