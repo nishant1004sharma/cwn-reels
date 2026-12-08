@@ -1906,6 +1906,48 @@
    "voice": "edge-tts:en-US-AndrewMultilingualNeural",
    "title": "Embassy payroll system. Breached. Shut down.",
    "typefully_draft_id": null
+  },
+  {
+   "story_key": "unit42-531-sites-coding-agent-git-exfil-2026-12",
+   "id": "2026-12-09-am-01",
+   "date": "2026-12-09",
+   "slot": "2026-12-09T08:30:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "531 sites. Built to trick AI coding agents.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "microsoft-patch-tuesday-2026-12",
+   "id": "2026-12-09-am-02",
+   "date": "2026-12-09",
+   "slot": "2026-12-09T10:00:00",
+   "kind": "carousel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "1,329 Microsoft flaws. One Patch Tuesday. Here's what to patch first.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "fortra-cobalt-strike-license-revocation-2026-12",
+   "id": "2026-12-09-am-03",
+   "date": "2026-12-09",
+   "slot": "2026-12-09T12:00:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "Every Cobalt Strike license key. Revoked.",
+   "typefully_draft_id": null
   }
  ]
 }
