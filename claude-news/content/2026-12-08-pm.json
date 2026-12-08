@@ -33,7 +33,7 @@
       "card_style": "stat"
      },
      {
-      "say": "CrowdStrike says an A I agent ran most of the commands. A human stepped in.",
+      "say": "CrowdStrike says an A I agent ran most commands.",
       "show": "Intrusions ran 4 to 9 Oct 2026. Likely entry: a CAS flaw with no CVE, fixed in 7.3.8.3.",
       "card": "AI agent + human operator",
       "card_style": "alert"
@@ -45,7 +45,7 @@
       "card_style": "fact"
      },
      {
-      "say": "Update C A S, then rotate signing keys and re-enrol M F A.",
+      "say": "Update C A S. Rotate keys. Re-enrol M F A.",
       "show": "My take: if you ran a vulnerable version, treat every signing key and TOTP seed on it as burned.",
       "card": "7.3.8.3+ · rotate · re-enrol",
       "card_style": "answer"
