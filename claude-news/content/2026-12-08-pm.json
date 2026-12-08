@@ -1,0 +1,178 @@
+{
+ "date": "2026-12-08",
+ "run": "pm",
+ "items": [
+  {
+   "id": "2026-12-08-pm-01",
+   "kind": "reel",
+   "category": "AI THREAT",
+   "slot": "2026-12-08T17:00:00",
+   "story_key": "apereo-cas-llm-assisted-mfa-seed-theft-2026-12",
+   "send_to": "whoever runs your single sign-on",
+   "sources": [
+    {
+     "name": "BreachNews (CrowdStrike research)",
+     "url": "https://breachnews.com/cyber-attacks/apereo-cas-ai-assisted-sso-intrusions/",
+     "date": "2026-12-07"
+    },
+    {
+     "name": "HOL",
+     "url": "https://hol.org/blog/apereo-cas-spel-intrusions",
+     "date": "2026-12-07"
+    }
+   ],
+   "take": "Patching CAS closes the door, not the theft. If you ran a vulnerable version, I'd assume every signing key and TOTP seed on that server is burned and rotate them all.",
+   "reel": {
+    "series": "AI Attack Explained",
+    "hook": "~9,000 MFA secrets. About 10 minutes.",
+    "segments": [
+     {
+      "say": "Nine thousand M F A secrets. Copied in about ten minutes.",
+      "show": "CrowdStrike says an LLM-assisted attacker breached Apereo CAS login servers at 3 organisations.",
+      "card": "~9,000 MFA secrets",
+      "card_style": "stat"
+     },
+     {
+      "say": "CrowdStrike says an A I agent ran most of the commands. A human stepped in.",
+      "show": "Intrusions ran 4 to 9 Oct 2026. Likely entry: a CAS flaw with no CVE, fixed in 7.3.8.3.",
+      "card": "AI agent + human operator",
+      "card_style": "alert"
+     },
+     {
+      "say": "Patching won't undo stolen keys.",
+      "show": "Taken: TOTP seeds, Kerberos keytabs, SAML and OAuth signing keys, a TLS private key.",
+      "card": "Patch ≠ clean",
+      "card_style": "fact"
+     },
+     {
+      "say": "Update C A S, then rotate signing keys and re-enrol M F A.",
+      "show": "My take: if you ran a vulnerable version, treat every signing key and TOTP seed on it as burned.",
+      "card": "7.3.8.3+ · rotate · re-enrol",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever runs your single sign-on.",
+      "show": "Send this to whoever runs your single sign-on.",
+      "card": "↗ Send this to whoever runs your single sign-on"
+     }
+    ]
+   },
+   "x_text": "Apereo CAS: CrowdStrike says an LLM-assisted attacker breached CAS login servers at 3 orgs in Oct, copying ~9,000 TOTP MFA seeds in about 10 minutes. Likely entry: a no-CVE flaw fixed in 7.3.8.3. Patch, then rotate keys.\n\n#AISecurity #CyberSecurity",
+   "ig_caption": "About 9,000 MFA secrets. Copied in about 10 minutes. 🤖\n\nWhat CrowdStrike's research shows (reported 7 Dec):\n→ An LLM-assisted attacker broke into Apereo CAS single sign-on servers at 3 organisations, 4 to 9 Oct 2026\n→ CrowdStrike says an AI agent issued most commands, with a human operator stepping in\n→ At one insurer: about 9,000 TOTP seeds from the MFA database in about 10 minutes, plus Kerberos keytabs and SAML/OAuth signing keys\n→ The likely way in: a CAS 7.3.x flaw with no CVE, fixed in 7.3.8.3 in September\n→ No known group is named; CrowdStrike sees an access-broker pattern\n\nMy take: Patching CAS closes the door, not the theft. If you ran a vulnerable version, I'd assume every signing key and TOTP seed on that server is burned and rotate them all.\n\nWhat to do: confirm CAS is on 7.3.8.3 or later, review logs for odd theme header values and unexpected child processes of CAS, then rotate signing keys, keytabs, service passwords and TLS certificates, and re-enrol TOTP.\n\nSend this to whoever runs your single sign-on 👇\n\nIf your SSO server was breached tomorrow, how long would it take you to rotate every key on it?\n\nSource: CrowdStrike research via BreachNews and HOL, 7 Dec 2026\n\n#ApereoCAS #SSO #MFA #AISecurity #AIAgents #ThreatIntel #CyberSecurity"
+  },
+  {
+   "id": "2026-12-08-pm-02",
+   "kind": "carousel",
+   "category": "THREAT INTEL",
+   "slot": "2026-12-08T20:00:00",
+   "story_key": "gta-vi-lure-ecosystem-flare-2026-12",
+   "send_to": "whoever sets your BYOD policy",
+   "sources": [
+    {
+     "name": "BleepingComputer (sponsored, written by Flare)",
+     "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+     "date": "2026-12-07"
+    }
+   ],
+   "take": "The weak point is the gaming PC that also holds a work browser session. I'd keep work logins off personal devices, or bind sessions to managed devices so a stolen cookie is useless.",
+   "cover": {
+    "hook": "GTA VI launched on 19 Nov. Two weeks later it was a malware lure.",
+    "sub": "What Flare found in GTA VI scams, fake installers and stealer logs (BleepingComputer, 7 Dec)."
+   },
+   "slides": [
+    {
+     "type": "stat",
+     "big": "36",
+     "label": "malicious or highly suspicious GTA VI domains found in a 10-minute search",
+     "note": "Flare research, published on BleepingComputer"
+    },
+    {
+     "type": "point",
+     "title": "The lures",
+     "body": "Fake cloud gaming subscriptions, crypto-only 'pre-order' stores, a fake token presale, a phishing kit posing as a Rockstar login, and fake PC installers."
+    },
+    {
+     "type": "point",
+     "title": "GitHub as a delivery channel",
+     "body": "Flare linked 59 GitHub accounts and organisations to 124 malicious repositories. More than 20 distinct malware samples hit VirusTotal in two weeks."
+    },
+    {
+     "type": "point",
+     "title": "Why your SOC should care",
+     "body": "Stealer logs from infected gamers held saved work passwords and active Microsoft 365 session cookies, which get around MFA. One held Microsoft 365 Copilot session tokens."
+    },
+    {
+     "type": "actions",
+     "title": "Do this week",
+     "items": [
+      "Keep work logins off personal gaming PCs",
+      "Bind sessions to managed devices",
+      "Revoke sessions when a stealer infection is found",
+      "Warn staff: no 'free GTA VI PC' downloads"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "The weak point is the gaming PC that also holds a work browser session. I'd keep work logins off personal devices, or bind sessions to managed devices so a stolen cookie is useless."
+    }
+   ],
+   "question": "Do you know which of your staff log in to work from their gaming PC?",
+   "x_text": "GTA VI malware lures: Flare found 36 malicious or suspicious GTA VI domains in a 10-minute search, 124 malicious GitHub repos, and stealer logs holding work passwords and Microsoft 365 session cookies that get around MFA.\n\n#Infostealer #CyberSecurity",
+   "ig_caption": "GTA VI launched on 19 Nov. Two weeks later it was a malware lure. 🎮\n\nWhat Flare reported on BleepingComputer (7 Dec, sponsored):\n→ A 10-minute search found 36 malicious or highly suspicious GTA VI domains\n→ Lures: fake cloud gaming, crypto-only pre-order stores, a fake token presale, a phishing kit posing as a Rockstar login\n→ 59 GitHub accounts and organisations linked to 124 malicious repositories\n→ Stealer logs held saved work passwords and active Microsoft 365 session cookies, which get around MFA\n\nMy take: The weak point is the gaming PC that also holds a work browser session. I'd keep work logins off personal devices, or bind sessions to managed devices so a stolen cookie is useless.\n\nWhat to do: keep work logins off personal gaming PCs, require managed devices for Microsoft 365, revoke sessions when you find a stealer infection, and tell staff there is no free GTA VI PC download.\n\nSend this to whoever sets your BYOD policy 👇\n\nDo you know which of your staff log in to work from their gaming PC?\n\nSource: BleepingComputer / Flare, 7 Dec 2026\n\n#GTAVI #GTA6 #Infostealer #Phishing #Malware #CyberSecurity"
+  },
+  {
+   "id": "2026-12-08-pm-03",
+   "kind": "reel",
+   "category": "BREACH",
+   "slot": "2026-12-08T21:00:00",
+   "story_key": "state-department-shifts-payment-breach-2026-12",
+   "send_to": "whoever signs off your payment runs",
+   "sources": [
+    {
+     "name": "Reuters (citing NBC News)",
+     "url": "https://www.yahoo.com/news/us/articles/us-state-department-payment-tool-221615229.html",
+     "date": "2026-12-07"
+    }
+   ],
+   "take": "Payment systems get uptime plans, rarely breach plans. I'd write down who can pay staff manually if the system goes dark, and how you'd catch changed bank details.",
+   "reel": {
+    "series": "Breach of the Day",
+    "hook": "Embassy payroll system. Breached. Shut down.",
+    "segments": [
+     {
+      "say": "Embassy payroll system. Breached. Shut down.",
+      "show": "NBC News: the US State Department's SHIFTS payment tool was breached about two weeks ago.",
+      "card": "SHIFTS: shut down",
+      "card_style": "alert"
+     },
+     {
+      "say": "It pays housing, schools and salaries for diplomats abroad.",
+      "show": "SHIFTS is used by US embassies worldwide for housing, transport, school and payroll payments (Reuters).",
+      "card": "Housing · schools · payroll",
+      "card_style": "fact"
+     },
+     {
+      "say": "No attacker named. No data loss confirmed.",
+      "show": "Official: breach identified quickly; other vulnerabilities being patched; a workaround keeps payments moving.",
+      "card": "Attacker: not named",
+      "card_style": "fact"
+     },
+     {
+      "say": "Test your manual payment fallback before you need it.",
+      "show": "My take: know who can pay staff manually if the system goes dark, and how you'd catch changed bank details.",
+      "card": "Test the fallback",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever signs off your payment runs.",
+      "show": "Send this to whoever signs off your payment runs.",
+      "card": "↗ Send this to whoever signs off your payment runs"
+     }
+    ]
+   },
+   "x_text": "US State Department SHIFTS payment tool, used by embassies worldwide for housing, school and payroll payments, was breached about two weeks ago and shut down, Reuters reports citing NBC News. No attacker named.\n\n#DataBreach #CyberSecurity",
+   "ig_caption": "Embassy payroll system. Breached. Shut down. 🏛️\n\nWhat Reuters reported (7 Dec, citing NBC News):\n→ The US State Department's SHIFTS payment tool was breached about two weeks ago, according to two people familiar with the incident\n→ US embassies worldwide use it for housing, transportation, school and payroll payments for diplomats and staff\n→ The department shut SHIFTS down after the breach\n→ An official says the breach was identified quickly, other vulnerabilities are being patched, and a workaround keeps payments going\n→ No attacker has been named and no data loss confirmed\n\nMy take: Payment systems get uptime plans, rarely breach plans. I'd write down who can pay staff manually if the system goes dark, and how you'd catch changed bank details.\n\nWhat to do: test a manual payment fallback, require out-of-band checks for any bank detail change, and review who can approve payment runs.\n\nSend this to whoever signs off your payment runs 👇\n\nIf your payroll system went offline tonight, could you still pay people this month?\n\nSource: Reuters, 7 Dec 2026\n\n#DataBreach #StateDepartment #Payroll #IncidentResponse #CyberSecurity"
+  }
+ ]
+}
