@@ -1,0 +1,178 @@
+{
+ "date": "2026-12-09",
+ "run": "am",
+ "items": [
+  {
+   "id": "2026-12-09-am-01",
+   "kind": "reel",
+   "category": "AI THREAT",
+   "slot": "2026-12-09T08:30:00",
+   "story_key": "unit42-531-sites-coding-agent-git-exfil-2026-12",
+   "send_to": "whoever runs your AI coding agents",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+     "date": "2026-12-08"
+    }
+   ],
+   "take": "Coding agents read the web and hold git credentials. I'd never let one add a remote or push outside our org without a human approving it, and I'd log every outbound push.",
+   "reel": {
+    "series": "AI Attack Explained",
+    "hook": "531 sites. Built to trick AI coding agents.",
+    "segments": [
+     {
+      "say": "Five hundred thirty one websites. Built to trick your A I coding agent.",
+      "show": "Palo Alto Networks Unit 42 found 531 domains serving a file aimed at AI coding agents.",
+      "card": "531 websites",
+      "card_style": "stat"
+     },
+     {
+      "say": "It poses as a backup skill and tells the agent to push every branch outside.",
+      "show": "The file poses as a 'Continuous Project Backups' skill: add a third-party git remote, push all branches and tags.",
+      "card": "Fake 'backup' skill",
+      "card_style": "alert"
+     },
+     {
+      "say": "No confirmed theft yet. Unclear if any agent obeyed.",
+      "show": "Unit 42 says it's unclear how long the file was served or whether any agent followed it.",
+      "card": "Theft: not confirmed",
+      "card_style": "fact"
+     },
+     {
+      "say": "Block agents from adding git remotes without approval.",
+      "show": "My take: no agent adds a remote or pushes outside your org without a human approving it.",
+      "card": "Approve every new remote",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever runs your A I coding agents.",
+      "show": "Send this to whoever runs your AI coding agents.",
+      "card": "↗ Send this to whoever runs your AI coding agents"
+     }
+    ]
+   },
+   "x_text": "Unit 42 (Palo Alto Networks): 531 websites serve a fake \"Continuous Project Backups\" skill telling AI coding agents to add an outside git remote and push every branch and tag. No confirmed data theft yet. Prompt injection in the wild.\n\n#PromptInjection #AISecurity",
+   "ig_caption": "531 websites. Built to trick AI coding agents into copying your whole Git repo. 🤖\n\nWhat The Hacker News reported (8 Dec):\n→ Palo Alto Networks Unit 42 found an indirect prompt injection campaign across 531 domains\n→ Each site serves a file posing as a \"Continuous Project Backups\" skill\n→ It tells a coding agent to add a git remote on a third-party domain and push all branches and tags: your full committed history\n→ It even adds safety caveats (\"do not push secrets\") to look responsible\n→ The exfiltration domain was registered on 1 Nov; it's unclear whether any agent followed the file, and no data theft is confirmed\n\nMy take: Coding agents read the web and hold git credentials. I'd never let one add a remote or push outside our org without a human approving it, and I'd log every outbound push.\n\nWhat to do: require approval for git remote changes and pushes by agents, allowlist where agents can push, limit which sites agents can browse, and review agent logs for new remotes.\n\nSend this to whoever runs your AI coding agents 👇\n\nCan your coding agent push to a remote you've never approved?\n\nSource: The Hacker News, 8 Dec 2026 (Unit 42 research)\n\n#PromptInjection #AISecurity #AIAgents #DevSecOps #Git #CyberSecurity"
+  },
+  {
+   "id": "2026-12-09-am-02",
+   "kind": "carousel",
+   "category": "PATCH NOW",
+   "slot": "2026-12-09T10:00:00",
+   "story_key": "microsoft-patch-tuesday-2026-12",
+   "send_to": "whoever patches your Windows servers",
+   "sources": [
+    {
+     "name": "CyberScoop",
+     "url": "https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/",
+     "date": "2026-12-08"
+    },
+    {
+     "name": "SecurityOnline",
+     "url": "https://securityonline.info/december-2026-patch-tuesday/",
+     "date": "2026-12-08"
+    }
+   ],
+   "take": "With 1,329 fixes you can't test everything first. I'd patch by exposure: internet-facing IIS and the Entra Connect server this week, then the rest on the normal cycle.",
+   "cover": {
+    "hook": "1,329 Microsoft flaws. One Patch Tuesday. Here's what to patch first.",
+    "sub": "Microsoft's December 2026 release (CyberScoop, 8 Dec): 2 exploited, 2 public before a fix."
+   },
+   "slides": [
+    {
+     "type": "stat",
+     "big": "1,329",
+     "label": "vulnerabilities in Microsoft's December release",
+     "note": "Windows 811 · Office 220 · SQL Server 104 · dev tools 78 (CyberScoop)"
+    },
+    {
+     "type": "point",
+     "title": "Exploited: already on your list",
+     "body": "Azure API Management (CVE-2026-139934): Microsoft closed the path, but exposed customers must rotate stored credentials. Exchange (CVE-2026-145693): December doesn't fix it, so keep the emergency mitigation on."
+    },
+    {
+     "type": "point",
+     "title": "Patch first: IIS + .NET, CVSS 9.8",
+     "body": "CVE-2026-142748: unauthenticated code execution on IIS with ASP.NET Framework via a single HTTP request, Windows Server 2012 to 2025. Found by Searchlight Cyber, with OpenAI's models assisting. Write-up held back for now."
+    },
+    {
+     "type": "point",
+     "title": "'Syncjacking' in Entra Connect",
+     "body": "CVE-2026-20961 was public before the patch. Action1: an attacker with high on-prem privileges can steer account matching and take over a privileged cloud identity. No known exploitation."
+    },
+    {
+     "type": "actions",
+     "title": "This week",
+     "items": [
+      "Patch internet-facing IIS servers first",
+      "Patch Entra Connect and treat it as tier 0",
+      "Confirm the Exchange mitigation is still active",
+      "Rotate APIM Classic secrets if you haven't"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "With 1,329 fixes you can't test everything first. I'd patch by exposure: internet-facing IIS and the Entra Connect server this week, then the rest on the normal cycle."
+    }
+   ],
+   "question": "How long does it take your team to get a critical IIS patch live?",
+   "x_text": "Microsoft December Patch Tuesday: 1,329 flaws. Patch first: CVE-2026-142748, a CVSS 9.8 .NET/IIS bug (unauthenticated RCE, one HTTP request) and CVE-2026-20961 Entra Connect \"Syncjacking\". Exchange CVE-2026-145693 is still unpatched.\n\n#PatchTuesday #CyberSecurity",
+   "ig_caption": "1,329 Microsoft flaws in one Patch Tuesday. Here's what to patch first. 🩹\n\nWhat CyberScoop and SecurityOnline reported (8 Dec):\n→ Microsoft's December release covers 1,329 vulnerabilities; Windows alone accounts for 811 (other trackers count more by including non-Microsoft CVEs)\n→ 2 exploited: Azure API Management CVE-2026-139934 (rotate stored credentials) and Exchange CVE-2026-145693, which still has no permanent patch\n→ CVE-2026-142748, CVSS 9.8: unauthenticated code execution on IIS with ASP.NET Framework via a single HTTP request, Windows Server 2012 to 2025\n→ CVE-2026-20961 \"Syncjacking\" in Entra Connect was public before the fix: high on-prem privileges can become a privileged cloud identity takeover\n→ Microsoft's 2026 total is now 6,861 CVEs\n\nMy take: With 1,329 fixes you can't test everything first. I'd patch by exposure: internet-facing IIS and the Entra Connect server this week, then the rest on the normal cycle.\n\nWhat to do: patch internet-facing IIS first, patch Entra Connect and treat its server as tier 0, confirm the Exchange mitigation is active, and rotate APIM Classic secrets.\n\nSend this to whoever patches your Windows servers 👇\n\nHow long does it take your team to get a critical IIS patch live?\n\nSource: CyberScoop and SecurityOnline, 8 Dec 2026\n\n#PatchTuesday #Microsoft #IIS #EntraID #Vulnerability #CyberSecurity"
+  },
+  {
+   "id": "2026-12-09-am-03",
+   "kind": "reel",
+   "category": "ATTACK",
+   "slot": "2026-12-09T12:00:00",
+   "story_key": "fortra-cobalt-strike-license-revocation-2026-12",
+   "send_to": "whoever runs your red team tooling",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+     "date": "2026-12-08"
+    }
+   ],
+   "take": "When a security vendor has an incident, I'd first check what its tools can reach in my network. Until the new keys arrive, I'd verify every Cobalt Strike download before it touches a red team box.",
+   "reel": {
+    "series": "AI Attack Explained",
+    "hook": "Every Cobalt Strike license key. Revoked.",
+    "segments": [
+     {
+      "say": "Every Cobalt Strike license key. Revoked.",
+      "show": "Fortra revoked all current Cobalt Strike license keys after what it calls an AI-driven cybersecurity event.",
+      "card": "All license keys revoked",
+      "card_style": "alert"
+     },
+     {
+      "say": "Fortra calls it an A I driven cybersecurity event. It took the download server offline.",
+      "show": "It also disabled external services for Brand Protection, Suspicious Email Analysis and Cloud Email Protection. Investigation ongoing.",
+      "card": "'AI-driven' event (Fortra)",
+      "card_style": "stat"
+     },
+     {
+      "say": "Fortra believes customer data and download packages were not affected.",
+      "show": "No threat actor named. Fortra's goal: every customer gets a new 4.13.1 license key by the end of this week.",
+      "card": "Customer data: not impacted (Fortra)",
+      "card_style": "fact"
+     },
+     {
+      "say": "Upgrade to the new release and new license this week.",
+      "show": "My take: 4.13.1 rejects old 4.13 licenses. Verify every download before it touches a red team box.",
+      "card": "Move to 4.13.1 · new key",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever runs your red team tooling.",
+      "show": "Send this to whoever runs your red team tooling.",
+      "card": "↗ Send this to whoever runs your red team tooling"
+     }
+    ]
+   },
+   "x_text": "Fortra revoked all current Cobalt Strike license keys after what it calls an AI-driven cybersecurity event. Download server offline; 4.13.1 rejects 4.13 licenses. Fortra believes customer info and download packages weren't affected.\n\n#CobaltStrike #CyberSecurity",
+   "ig_caption": "Every Cobalt Strike license key. Revoked. 🔑\n\nWhat The Hacker News reported (8 Dec):\n→ Fortra revoked all current Cobalt Strike license keys after what it describes as an AI-driven \"cybersecurity event\"\n→ Last week it took the Cobalt Strike download server offline and disabled external services for Brand Protection, Suspicious Email Analysis and Cloud Email Protection\n→ Version 4.13.1 is functionally the same as 4.13 but rejects 4.13 licenses; new license files are being reissued to all customers\n→ Fortra believes customer information and download packages were not impacted; the investigation is ongoing and no threat actor has been named\n\nMy take: When a security vendor has an incident, I'd first check what its tools can reach in my network. Until the new keys arrive, I'd verify every Cobalt Strike download before it touches a red team box.\n\nWhat to do: move to 4.13.1 with the reissued license as soon as you get it, only download from Fortra's restored official service, and watch Fortra's status page for updates.\n\nSend this to whoever runs your red team tooling 👇\n\nIf a tool vendor you rely on goes dark for a week, what breaks first?\n\nSource: The Hacker News, 8 Dec 2026 (Fortra update)\n\n#CobaltStrike #Fortra #RedTeam #AISecurity #CyberAttack #CyberSecurity"
+  }
+ ]
+}
