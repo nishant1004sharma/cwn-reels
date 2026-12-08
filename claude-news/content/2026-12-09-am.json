@@ -34,13 +34,13 @@
       "card_style": "alert"
      },
      {
-      "say": "No confirmed theft yet. Unclear if any agent obeyed.",
+      "say": "No confirmed theft yet.",
       "show": "Unit 42 says it's unclear how long the file was served or whether any agent followed it.",
       "card": "Theft: not confirmed",
       "card_style": "fact"
      },
      {
-      "say": "Block agents from adding git remotes without approval.",
+      "say": "Approve every new git remote.",
       "show": "My take: no agent adds a remote or pushes outside your org without a human approving it.",
       "card": "Approve every new remote",
       "card_style": "answer"
