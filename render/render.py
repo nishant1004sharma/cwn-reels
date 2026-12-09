@@ -214,7 +214,7 @@ def quiz_rows(q, state, dim=False):
         d.rounded_rectangle([22, 20, 98, 96], radius=20, fill=(border if state == "reveal" and correct else (30, 52, 88)))
         lf = heavy(46)
         d.text((60 - lf.getlength(letter) / 2, 28), letter, font=lf, fill=TEXT)
-        of, ol = fit(opt, semi, 760, 1, 50, 34)
+        of, ol = fit(opt, semi, 720, 1, 50, 34)  # keep clear of the reveal checkmark at x=862
         d.text((126, (116 - of.size) / 2 - 4), ol[0], font=of, fill=tc)
         if state == "reveal" and correct:
             d.line([(862, 60), (884, 82), (918, 38)], fill=GREEN, width=10, joint="curve")
