@@ -1,0 +1,141 @@
+{
+ "date": "2026-12-09",
+ "run": "pm",
+ "items": [
+  {
+   "id": "2026-12-09-pm-01",
+   "kind": "reel",
+   "category": "ATTACK",
+   "slot": "2026-12-09T17:00:00",
+   "story_key": "nestle-emperador-80m-extortion-claim-2026-12",
+   "send_to": "whoever owns your incident response plan",
+   "sources": [
+    {
+     "name": "AFP via BNN Bloomberg",
+     "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/07/nestle-probing-possible-cyberattack-after-hackers-demand-us80m/",
+     "date": "2026-12-07"
+    },
+    {
+     "name": "RTÉ (AFP)",
+     "url": "https://www.rte.ie/news/business/2026/1208/1602087-nestle-probing-possible-cyberattack/",
+     "date": "2026-12-08"
+    }
+   ],
+   "take": "With an extortion claim, I'd verify the sample data before anything else. A countdown is a pressure tactic: the response should follow evidence, not the deadline.",
+   "reel": {
+    "series": "Breach of the Day",
+    "hook": "$80M demand. Nestlé is investigating.",
+    "segments": [
+     {
+      "say": "Eighty million dollars. The ransom demanded from Nestlé.",
+      "show": "Hackers are demanding US$80 million from Nestlé, payable in Bitcoin or Monero (AFP).",
+      "card": "$80M ransom demand",
+      "card_style": "stat"
+     },
+     {
+      "say": "A group called Emperador claims three hundred sixty thousand files. Fifty one gigabytes.",
+      "show": "Per monitoring sites FrenchBreaches and Cyberattaque.org: ~360,000 files (51 GB), possible publication around 26 Dec.",
+      "card": "Claim: 360,000 files · 51 GB",
+      "card_style": "alert"
+     },
+     {
+      "say": "Nestlé says it's investigating, and operations continue as normal. The claim is unverified.",
+      "show": "Nestlé: \"investigating indications of a cybersecurity incident\" with outside experts. No impact on operations so far.",
+      "card": "Nestlé: investigating · ops normal",
+      "card_style": "fact"
+     },
+     {
+      "say": "Verify the stolen data before you react.",
+      "show": "My take: verify the sample data first. A countdown is a pressure tactic, not your timeline.",
+      "card": "Verify the claim first",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever owns your incident response plan.",
+      "show": "Send this to whoever owns your incident response plan.",
+      "card": "↗ Send this to whoever owns your incident response plan"
+     }
+    ]
+   },
+   "x_text": "Nestlé is investigating \"indications of a cybersecurity incident\" after the Emperador group claimed ~360,000 files (51 GB) and demanded $80M. Nestlé says operations continue as normal; the claim is unverified.\n\n#Ransomware #CyberSecurity",
+   "ig_caption": "$80 million ransom demand. Nestlé says it's investigating. 💰\n\nWhat AFP reported (7–8 Dec):\n→ Nestlé is \"currently investigating indications of a cybersecurity incident\" and has brought in third-party experts\n→ The company says it has not identified any impact on operations, which continue as normal\n→ A group called Emperador claims about 360,000 files (51 GB) and is demanding US$80 million in Bitcoin or Monero, per monitoring sites FrenchBreaches and Cyberattaque.org\n→ The claim runs on a 20-day countdown, with possible publication around 26 Dec; monitors say it still needs to be confirmed\n\nMy take: With an extortion claim, I'd verify the sample data before anything else. A countdown is a pressure tactic: the response should follow evidence, not the deadline.\n\nWhat to do: have an extortion playbook that starts with validating samples, know who decides on contact with the group, and pre-agree legal and comms steps before any deadline lands.\n\nSend this to whoever owns your incident response plan 👇\n\nIf a group claimed your data tomorrow, who on your team checks whether it's real?\n\nSource: AFP via BNN Bloomberg and RTÉ, 7–8 Dec 2026\n\n#Ransomware #Extortion #Nestle #IncidentResponse #DataBreach #CyberSecurity"
+  },
+  {
+   "id": "2026-12-09-pm-02",
+   "kind": "diagram",
+   "category": "AGENTIC AI",
+   "slot": "2026-12-09T20:00:00",
+   "x": true,
+   "story_key": "explainer-agent-hijack-vs-tool-misuse",
+   "send_to": "whoever sets your AI agent permissions",
+   "sources": [
+    {
+     "name": "Help Net Security (Pluto Security data)",
+     "url": "https://www.helpnetsecurity.com/2026/12/08/risky-ai-agent-permissions/",
+     "date": "2026-12-08"
+    }
+   ],
+   "take": "Everyone is hunting prompt injection, but the bigger risk in this data is agents doing exactly what their permissions allow. I'd audit who turned approval prompts off before anything else.",
+   "diagram": {
+    "title": "AI Agent Risk: Hijack vs Misuse",
+    "html": "claude-news/diagrams/2026-12-09-pm-02.html",
+    "seconds": 8
+   },
+   "x_text": "Pluto Security, 74,037 risky AI agent findings: 55% were tool misuse, under 1% prompt-injection goal hijacks. 94% of heavy-use orgs had a session with permission prompts off. The risk is the permissions you grant.\n\n#AgenticAI #AISecurity",
+   "ig_caption": "Everyone fears AI agents getting hijacked. The data says the bigger risk needs no attacker. 🤖\n\nHow it breaks down (Pluto Security data via Help Net Security, 8 Dec):\n→ Pluto looked at 74,037 findings rated Medium risk or higher in AI agent conversations from September and October\n→ Path ①, the one we fear: prompt injection hijacking an agent's goal was under 1% of findings\n→ Path ②, the one that happens: tool misuse was 55%: the agent uses permissions it already has, e.g. switching off branch protection to merge a change, then back on\n→ 94% of organisations with heavy agent use (1,000+ sessions a month) had at least one session with permission prompts off\n→ In the median organisation, 55% of people running coding agents are not developers\n\nMy take: Everyone is hunting prompt injection, but the bigger risk in this data is agents doing exactly what their permissions allow. I'd audit who turned approval prompts off before anything else.\n\nWhat to do: keep permission prompts on, scope credentials to the task, and use static rules as the hard stop rather than the model's judgement.\n\nSend this to whoever sets your AI agent permissions 👇\n\nDo you know how many of your agent sessions run with approvals switched off?\n\nSource: Help Net Security (Pluto Security), 8 Dec 2026\n\n#AgenticAI #AISecurity #AIAgents #PromptInjection #DevSecOps #CyberSecurity"
+  },
+  {
+   "id": "2026-12-09-pm-03",
+   "kind": "reel",
+   "category": "BREACH",
+   "slot": "2026-12-09T21:00:00",
+   "story_key": "agco-ptx-unauthorized-access-8k-2026-12",
+   "send_to": "whoever runs your plant networks",
+   "sources": [
+    {
+     "name": "AGCO Form 8-K (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000880266/000110465926135257/agco-20261206x8k.htm",
+     "date": "2026-12-07"
+    }
+   ],
+   "take": "\"Contained within one business unit\" is the line that matters here. I'd check whether our manufacturing systems could be cut off from the rest of the company in an hour, not a week.",
+   "reel": {
+    "series": "Breach of the Day",
+    "hook": "One intrusion. A full-year financial hit.",
+    "segments": [
+     {
+      "say": "One intrusion. A hit to the full year's results.",
+      "show": "AGCO says the incident is reasonably likely to materially impact Q4 and full-year 2026 results (SEC 8-K).",
+      "card": "Material impact: Q4 + FY 2026",
+      "card_style": "stat"
+     },
+     {
+      "say": "Farm machinery maker A G C O found outsiders in its precision farming business.",
+      "show": "Detected 15 Nov 2026: unauthorized third-party access to business and manufacturing systems of PTx, AGCO's precision ag unit.",
+      "card": "Detected: 15 Nov",
+      "card_style": "alert"
+     },
+     {
+      "say": "Some P T x facilities are offline and orders are hit. A G C O says it's contained.",
+      "show": "Certain PTx facilities temporarily unavailable; some PTx orders impacted. AGCO believes the threat is contained within PTx.",
+      "card": "Some PTx sites offline",
+      "card_style": "fact"
+     },
+     {
+      "say": "Segment plants from business networks.",
+      "show": "My take: make sure manufacturing can be cut off from the rest of the company in an hour, not a week.",
+      "card": "Segment OT from IT",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever runs your plant networks.",
+      "show": "Send this to whoever runs your plant networks.",
+      "card": "↗ Send this to whoever runs your plant networks"
+     }
+    ]
+   },
+   "x_text": "AGCO 8-K: unauthorized access to PTx (precision ag) business and manufacturing systems, detected 15 Nov. Some PTx facilities offline, orders hit; material impact expected on Q4 and full-year 2026 results.\n\n#DataBreach #CyberSecurity",
+   "ig_caption": "One intrusion. A material hit to the full year's results. 🚜\n\nWhat AGCO told the SEC (8-K, 7 Dec):\n→ On 15 Nov 2026 AGCO detected unauthorized access by a third party to business and manufacturing systems of PTx, its precision agriculture technology business\n→ Operations at certain PTx facilities are temporarily unavailable and some PTx orders are impacted\n→ AGCO believes the threat is contained within PTx and has found no evidence of a broader compromise or of impact on product quality or safety\n→ It expects a material impact on Q4 and full-year 2026 results, but not on long-term financial condition\n→ Law enforcement and insurers have been notified; AGCO has not said what kind of attack it was\n\nMy take: \"Contained within one business unit\" is the line that matters here. I'd check whether our manufacturing systems could be cut off from the rest of the company in an hour, not a week.\n\nWhat to do: segment manufacturing (OT) networks from corporate IT, rehearse isolating one business unit, and know which revenue stops when a plant goes offline.\n\nSend this to whoever runs your plant networks 👇\n\nCould you isolate one business unit without stopping the rest of the company?\n\nSource: AGCO Form 8-K filed with the SEC, 7 Dec 2026\n\n#Manufacturing #OTSecurity #CyberAttack #AGCO #IncidentResponse #CyberSecurity"
+  }
+ ]
+}

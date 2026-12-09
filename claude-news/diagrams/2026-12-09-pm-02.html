@@ -1,0 +1,116 @@
+<!doctype html>
+<!--
+  Animated explainer template (kind "diagram"). Copy to claude-news/diagrams/<item id>.html and edit.
+  Canvas 1080x1350 (4:5). Clean white background, dark text, coloured outlines only.
+  Animated pieces (all loop every 2 s so the video loops seamlessly):
+    path.flow   blue dashed arrow      path.flowG  green dashed arrow
+    path.flowR  red dashed arrow, faster (the attack / bad path)
+    .pulse      gentle scale pulse     .blink      fading text
+  Keep text >= 20px, max ~12 boxes, one idea per panel.
+-->
+<html><head><meta charset="utf-8">
+<style>
+  @font-face{font-family:Inter;font-weight:400 500;src:url('../../render/fonts/Inter-Medium.otf')}
+  @font-face{font-family:Inter;font-weight:600 900;src:url('../../render/fonts/Inter-SemiBold.otf')}
+  @font-face{font-family:'Inter Display';font-weight:700 900;src:url('../../render/fonts/InterDisplay-Bold.otf')}
+  :root{--ink:#111827;--muted:#4b5563;--blue:#2563eb;--green:#059669;--red:#dc2626;--line:#d1d5db}
+  html,body{margin:0;padding:0;background:#fff}
+  body{width:1080px;height:1350px;overflow:hidden}
+  svg{position:absolute;inset:0}
+  text{font-family:Inter,sans-serif;fill:var(--ink)}
+  .brand{font-size:22px;font-weight:800;letter-spacing:3px;fill:var(--blue)}
+  .title{font-family:'Inter Display',Inter,sans-serif;font-size:64px;font-weight:800}
+  .sub{font-size:28px;fill:var(--muted)}
+  .panelT{font-size:32px;font-weight:800}
+  .lbl{font-size:26px;font-weight:700;text-anchor:middle}
+  .small{font-size:21px;fill:var(--muted);text-anchor:middle}
+  .box{fill:#fff;stroke:#9ca3af;stroke-width:2.5}
+  .boxB{fill:#eff6ff;stroke:var(--blue);stroke-width:3}
+  .boxG{fill:#ecfdf5;stroke:var(--green);stroke-width:3}
+  .boxR{fill:#fef2f2;stroke:var(--red);stroke-width:3}
+  .flow,.flowG,.flowR{fill:none;stroke-width:4;stroke-dasharray:14 12;animation:dash 1s linear infinite}
+  .flow{stroke:var(--blue)} .flowG{stroke:var(--green)}
+  .flowR{stroke:var(--red);stroke-width:5;animation-duration:.5s}
+  @keyframes dash{from{stroke-dashoffset:26}to{stroke-dashoffset:0}}
+  .blink{animation:blink 1s ease-in-out infinite}
+  @keyframes blink{0%,100%{opacity:1}50%{opacity:.4}}
+  .pulse{animation:pulse 2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+  @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.03)}}
+</style></head>
+<body>
+<svg width="1080" height="1350" viewBox="0 0 1080 1350">
+  <defs>
+    <marker id="aB" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0L10,5L0,10z" fill="#2563eb"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0L10,5L0,10z" fill="#059669"/></marker>
+    <marker id="aR" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0L10,5L0,10z" fill="#dc2626"/></marker>
+  </defs>
+
+  <text class="brand" x="60" y="70">THE CYBER INTELLECT</text>
+  <text class="title" x="60" y="148">AI Agent Risk: Hijack vs Misuse</text>
+  <text class="sub" x="60" y="194">Pluto Security: 74,037 risky agent findings (Help Net Security)</text>
+
+  <!-- Panel 1: what people fear -->
+  <rect x="40" y="230" width="1000" height="420" rx="26" fill="#f9fafb" stroke="#dc2626" stroke-width="2.5"/>
+  <text class="panelT" x="70" y="282" style="fill:#dc2626">① What we fear: an attacker hijacks it</text>
+
+  <rect class="boxR" x="70" y="320" width="270" height="130" rx="18"/>
+  <text class="lbl" x="205" y="370" style="fill:#dc2626">Attacker</text>
+  <text class="small" x="205" y="402">plants a prompt</text>
+  <text class="small" x="205" y="428">injection</text>
+
+  <rect class="box" x="410" y="320" width="270" height="130" rx="18"/>
+  <text class="lbl" x="545" y="370">AI agent</text>
+  <text class="small" x="545" y="402">goal gets</text>
+  <text class="small" x="545" y="428">hijacked</text>
+
+  <rect class="box" x="750" y="320" width="260" height="130" rx="18"/>
+  <text class="lbl" x="880" y="370">Harm</text>
+  <text class="small" x="880" y="402">attacker's</text>
+  <text class="small" x="880" y="428">plan runs</text>
+
+  <rect class="box" x="300" y="500" width="480" height="120" rx="20"/>
+  <text class="lbl" x="540" y="548">Under 1% of findings</text>
+  <text class="small" x="540" y="584">real, but rare in this data</text>
+
+  <path class="flowR" d="M340,385 L400,385" marker-end="url(#aR)"/>
+  <path class="flowR" d="M680,385 L740,385" marker-end="url(#aR)"/>
+  <path class="flow" d="M880,450 L880,560 L790,560" marker-end="url(#aB)"/>
+
+  <!-- Panel 2: what the data shows -->
+  <rect x="40" y="680" width="1000" height="420" rx="26" fill="#f9fafb" stroke="#dc2626" stroke-width="2.5"/>
+  <text class="panelT" x="70" y="732" style="fill:#dc2626">② What happens: no attacker needed</text>
+
+  <rect class="box" x="70" y="770" width="270" height="130" rx="18"/>
+  <text class="lbl" x="205" y="820">Your user</text>
+  <text class="small" x="205" y="852">gives a normal</text>
+  <text class="small" x="205" y="878">task, prompts off</text>
+
+  <rect class="boxB" x="410" y="770" width="270" height="130" rx="18"/>
+  <text class="lbl" x="545" y="820">AI agent</text>
+  <text class="small" x="545" y="852">uses permissions</text>
+  <text class="small" x="545" y="878">it already has</text>
+
+  <g class="pulse">
+  <rect class="boxR" x="750" y="770" width="260" height="130" rx="18"/>
+  <text class="lbl" x="880" y="820" style="fill:#dc2626">Tool misuse</text>
+  <text class="small" x="880" y="852">e.g. turns off</text>
+  <text class="small" x="880" y="878">branch protection</text>
+  </g>
+
+  <rect class="boxR" x="300" y="950" width="480" height="120" rx="20"/>
+  <text class="lbl" x="540" y="998" style="fill:#dc2626">55% of findings</text>
+  <text class="small blink" x="540" y="1034" style="fill:#dc2626;font-weight:800">94% of heavy-use orgs ran prompts off</text>
+
+  <path class="flow" d="M340,835 L400,835" marker-end="url(#aB)"/>
+  <path class="flowR" d="M680,835 L740,835" marker-end="url(#aR)"/>
+  <path class="flowR" d="M880,900 L880,1010 L790,1010" marker-end="url(#aR)"/>
+
+  <!-- Takeaway -->
+  <rect x="40" y="1125" width="1000" height="160" rx="26" fill="#ecfdf5" stroke="#059669" stroke-width="2.5"/>
+  <text class="panelT" x="70" y="1174" style="fill:#059669;font-size:30px">What to do</text>
+  <text x="70" y="1218" style="font-size:24px">① Keep permission prompts on  ② Scope credentials to the task</text>
+  <text x="70" y="1254" style="font-size:24px">③ Static rules as the hard stop, not the model's judgement</text>
+
+  <text x="540" y="1322" style="font-size:24px;font-weight:800;text-anchor:middle">↗ Send this to whoever sets your AI agent permissions</text>
+</svg>
+</body></html>
