@@ -1948,6 +1948,49 @@
    "voice": "edge-tts:en-US-AndrewMultilingualNeural",
    "title": "Every Cobalt Strike license key. Revoked.",
    "typefully_draft_id": null
+  },
+  {
+   "story_key": "nestle-emperador-80m-extortion-claim-2026-12",
+   "id": "2026-12-09-pm-01",
+   "date": "2026-12-09",
+   "slot": "2026-12-09T17:00:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "$80M demand. Nestlé is investigating.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "explainer-agent-hijack-vs-tool-misuse",
+   "id": "2026-12-09-pm-02",
+   "date": "2026-12-09",
+   "slot": "2026-12-09T20:00:00",
+   "kind": "diagram",
+   "networks": [
+    "instagram",
+    "youtube",
+    "x"
+   ],
+   "voice": null,
+   "title": "AI Agent Risk: Hijack vs Misuse",
+   "typefully_draft_id": 12525221
+  },
+  {
+   "story_key": "agco-ptx-unauthorized-access-8k-2026-12",
+   "id": "2026-12-09-pm-03",
+   "date": "2026-12-09",
+   "slot": "2026-12-09T21:00:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "One intrusion. A full-year financial hit.",
+   "typefully_draft_id": null
   }
  ]
 }
