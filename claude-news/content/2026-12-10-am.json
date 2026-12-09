@@ -158,7 +158,7 @@
      {
       "say": "Twenty customer servers accessed. Five compromised.",
       "show": "Latitude.sh (owned by Megaport) checked logs for about 13,000 of 16,000+ servers: 20 accessed, 5 compromised.",
-      "card": "20 accessed · 5 compromised",
+      "card": "5 servers compromised",
       "card_style": "stat"
      },
      {
