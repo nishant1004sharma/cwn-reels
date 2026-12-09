@@ -1,0 +1,193 @@
+{
+ "date": "2026-12-10",
+ "run": "am",
+ "items": [
+  {
+   "id": "2026-12-10-am-01",
+   "kind": "reel",
+   "category": "ZERO-DAY",
+   "slot": "2026-12-10T08:30:00",
+   "story_key": "CVE-2026-131530",
+   "send_to": "whoever runs your email gateway",
+   "sources": [
+    {
+     "name": "SecurityOnline",
+     "url": "https://securityonline.info/cisco-secure-email-gateway-cve-2026-131530-exploited/",
+     "date": "2026-12-09"
+    },
+    {
+     "name": "Rescana (Cisco advisory summary)",
+     "url": "https://www.rescana.com/post/cisco-secure-email-gateway-cve-2026-131530-flaw-exploited-for-root-access-update-anti-spam-engine-now",
+     "date": "2026-12-09"
+    }
+   ],
+   "take": "Don't read the 6.5 score and relax: Cisco rates it Critical. I'd check the Anti-Spam engine version on every cluster member today, then grep the logs for 'System Security'.",
+   "reel": {
+    "series": "Zero-Day Alert",
+    "hook": "One email. Root on your mail gateway.",
+    "segments": [
+     {
+      "say": "One email. Root on your mail gateway.",
+      "show": "Cisco Secure Email Gateway, CVE-2026-131530: a crafted email can run commands as root. No account, no clicks.",
+      "card": "1 email → root",
+      "card_style": "alert"
+     },
+     {
+      "say": "Cisco says it's already being exploited. CISA gave agencies three days.",
+      "show": "Cisco PSIRT became aware of active exploitation in December 2026. CISA KEV due date: 12 Dec.",
+      "card": "Exploited · CISA: 3 days",
+      "card_style": "stat"
+     },
+     {
+      "say": "The fix is an anti spam engine update. No reboot.",
+      "show": "Anti-Spam engine 3.13.3-118 or later. No AsyncOS upgrade or restart. No workarounds (Cisco).",
+      "card": "Anti-Spam engine 3.13.3-118+",
+      "card_style": "fact"
+     },
+     {
+      "say": "Update every cluster member, then check the logs.",
+      "show": "My take: CVSS says 6.5, Cisco says Critical. Check every node, then grep logs for 'System Security'.",
+      "card": "Update · then hunt",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever runs your email gateway.",
+      "show": "Send this to whoever runs your email gateway.",
+      "card": "↗ Send this to whoever runs your email gateway"
+     }
+    ]
+   },
+   "x_text": "Cisco Secure Email Gateway CVE-2026-131530: one crafted email can give an unauthenticated attacker root. Cisco confirms active exploitation; CISA's KEV deadline is 12 Dec. Fix: Anti-Spam engine 3.13.3-118+, no reboot.\n\n#ZeroDay #CyberSecurity",
+   "ig_caption": "One email. Root on your mail gateway. 📧\n\nWhat SecurityOnline reported (9 Dec), from Cisco's advisory:\n→ CVE-2026-131530 is a code injection flaw in the Anti-Spam engine of Cisco AsyncOS for Secure Email Gateway (physical and virtual)\n→ An unauthenticated attacker sends a crafted email through the gateway and can run commands as root, regardless of configuration\n→ Cisco: \"in December 2026, the Cisco PSIRT became aware of active exploitation\"\n→ CVSS is 6.5, but Cisco rates it Critical because it's a chain of weaknesses; shared SSH keys could let an attacker reach other cluster members\n→ CISA added it to the KEV catalog on 9 Dec with a 12 Dec deadline\n\nMy take: Don't read the 6.5 score and relax: Cisco rates it Critical. I'd check the Anti-Spam engine version on every cluster member today, then grep the logs for 'System Security'.\n\nWhat to do: make sure every gateway runs Anti-Spam engine 3.13.3-118 or later (no AsyncOS upgrade or restart needed), search system logs on each node for \"Suspected compromise indicator was found\", and keep management interfaces off the internet. There are no workarounds.\n\nSend this to whoever runs your email gateway 👇\n\nDo you know which version of your mail gateway's spam engine is running right now?\n\nSource: SecurityOnline, 9 Dec 2026 (Cisco advisory)\n\n#ZeroDay #Cisco #EmailSecurity #CISAKEV #PatchNow #CyberSecurity"
+  },
+  {
+   "id": "2026-12-10-am-02",
+   "kind": "carousel",
+   "category": "AI SECURITY",
+   "slot": "2026-12-10T10:00:00",
+   "story_key": "chrome-p256-distrust-ai-crypto-flaws-2026-12",
+   "send_to": "whoever owns your TLS certificates",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
+     "date": "2026-12-07"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+     "date": "2026-12-09"
+    }
+   ],
+   "take": "This one has a date on it. I'd list every certificate chain that relies on a P-256 CA key before March, starting with internal PKI that nobody has looked at in years.",
+   "cover": {
+    "hook": "AI found weaknesses in the math behind web crypto. Chrome has set a date.",
+    "sub": "Chrome stops trusting CAs using ECDSA P-256 keys from 15 March 2027 (SecurityWeek, 7 Dec)."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "What the AI labs confirmed",
+     "body": "Anthropic and OpenAI say they independently found mathematical weaknesses in existing cryptography using AI models not available to the public. Both say it's the math, not implementations, and NIST's post-quantum standards are unaffected."
+    },
+    {
+     "type": "stat",
+     "big": "15 Mar 2027",
+     "label": "Chrome and Edge stop trusting CAs using ECDSA P-256 keys",
+     "note": "Microsoft's root program removes P-256 roots on 23 Feb 2027 (SecurityWeek)"
+    },
+    {
+     "type": "point",
+     "title": "How big is P-256?",
+     "body": "Bitsight found 43% of 100 million certificates issued in April-May 2026 used P-256 subscriber keys. Google says 8 CA operators are affected, but over 99% of their certificates expire before the deadline."
+    },
+    {
+     "type": "point",
+     "title": "Anthropic draws a line",
+     "body": "On 9 Dec Anthropic barred using Claude to develop new or improved ways to break widely used cryptography. Finding flaws in crypto implementations and fixing old cipher suites stay allowed (The Hacker News)."
+    },
+    {
+     "type": "actions",
+     "title": "Before March",
+     "items": [
+      "Inventory where P-256 sits in your certificate chains",
+      "Ask your CAs about their P-256 roots and plans",
+      "Check internal PKI and signing systems too",
+      "Bring your post-quantum migration plan forward"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "This one has a date on it. I'd list every certificate chain that relies on a P-256 CA key before March, starting with internal PKI that nobody has looked at in years."
+    }
+   ],
+   "question": "Could your team say today which of your certificates chain to a P-256 key?",
+   "x_text": "Anthropic and OpenAI say AI found mathematical weaknesses in existing cryptography. Chrome and Edge stop trusting CAs using ECDSA P-256 keys from 15 March 2027. Anthropic now bars using Claude to build new crypto breaks.\n\n#PostQuantum #CyberSecurity",
+   "ig_caption": "AI found weaknesses in the math behind web crypto. Now Chrome has set a date. 🔐\n\nWhat SecurityWeek (7 Dec) and The Hacker News (9 Dec) reported:\n→ Anthropic and OpenAI confirmed they independently found mathematical weaknesses in existing cryptography using AI models not available to the public; both say NIST's post-quantum standards are unaffected and there's no immediate public threat\n→ Chrome will stop trusting certificate authorities that use ECDSA P-256 keys from 15 March 2027; Edge follows the same day, and Microsoft's root program removes P-256 roots on 23 Feb 2027\n→ Bitsight found 43% of 100 million certificates issued in April-May 2026 used P-256 subscriber keys\n→ Both labs moved their post-quantum migration deadlines to the first half of 2027\n→ Anthropic now bars using Claude to develop new or improved methods to break widely used cryptography\n\nMy take: This one has a date on it. I'd list every certificate chain that relies on a P-256 CA key before March, starting with internal PKI that nobody has looked at in years.\n\nWhat to do: inventory P-256 in certificate chains and signing systems, ask your CAs about their plans, consider P-384, RSA-4096 or post-quantum options, and bring your PQC migration forward.\n\nSend this to whoever owns your TLS certificates 👇\n\nCould your team say today which of your certificates chain to a P-256 key?\n\nSource: SecurityWeek, 7 Dec 2026 and The Hacker News, 9 Dec 2026\n\n#PostQuantum #PQC #Cryptography #AISecurity #PKI #CyberSecurity"
+  },
+  {
+   "id": "2026-12-10-am-03",
+   "kind": "reel",
+   "category": "BREACH",
+   "slot": "2026-12-10T12:00:00",
+   "story_key": "latitude-sh-megaport-servers-compromised-2026-12",
+   "send_to": "whoever manages your cloud servers",
+   "sources": [
+    {
+     "name": "Latitude.sh status page",
+     "url": "https://status.latitude.sh/",
+     "date": "2026-12-09"
+    },
+    {
+     "name": "Unchained",
+     "url": "https://unchainedcrypto.com/megaport-discloses-latitude-sh-breach-a-day-after-a-user-said-wallets-were-drained/",
+     "date": "2026-12-09"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+     "date": "2026-12-08"
+    }
+   ],
+   "take": "If your provider tells you to rotate secrets, assume anything stored on that server is burned. I'd never keep wallet keys or long-lived API tokens on rented boxes; that's what a vault is for.",
+   "reel": {
+    "series": "Breach of the Day",
+    "hook": "20 servers accessed. 5 compromised.",
+    "segments": [
+     {
+      "say": "Twenty customer servers accessed. Five compromised.",
+      "show": "Latitude.sh (owned by Megaport) checked logs for about 13,000 of 16,000+ servers: 20 accessed, 5 compromised.",
+      "card": "20 accessed · 5 compromised",
+      "card_style": "stat"
+     },
+     {
+      "say": "The cloud provider switched off customer virtual machines and took its A P I offline.",
+      "show": "API, dashboard and CLI went offline on 7 Dec; VMs were turned off. A back-office database with limited customer info appears to have been accessed.",
+      "card": "VMs switched off",
+      "card_style": "alert"
+     },
+     {
+      "say": "Some customers say crypto wallets were drained. Megaport hasn't confirmed that.",
+      "show": "Users on X claim wallets with keys on those servers were drained. Megaport hasn't confirmed any stolen funds.",
+      "card": "Wallet theft: claimed, not confirmed",
+      "card_style": "fact"
+     },
+     {
+      "say": "Rotate every secret on those servers.",
+      "show": "My take: assume anything stored on that server is burned. Change root passwords, review SSH keys, rotate secrets.",
+      "card": "Rotate root · SSH keys · secrets",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever manages your cloud servers.",
+      "show": "Send this to whoever manages your cloud servers.",
+      "card": "↗ Send this to whoever manages your cloud servers"
+     }
+    ]
+   },
+   "x_text": "Latitude.sh (Megaport) breach: logs for ~13,000 of 16,000+ customer servers show 20 accessed and 5 compromised. VMs were switched off. Users claim crypto wallets were drained; Megaport hasn't confirmed stolen funds.\n\n#DataBreach #CyberSecurity",
+   "ig_caption": "20 customer servers accessed. 5 compromised. At a cloud provider. ☁️\n\nWhat Latitude.sh and Megaport said (7-9 Dec):\n→ Latitude.sh, a server provider Megaport owns, took its API, dashboard and CLI offline on 7 Dec and switched off customer virtual machines\n→ Logs checked for about 13,000 of more than 16,000 active customer servers: 20 physical servers accessed, 5 compromised; checks on the rest continue\n→ A back-office database with limited customer information appears to have been accessed\n→ Megaport reset keys and credentials, brought in outside specialists and notified the Australian Cyber Security Centre; no cause has been given\n→ Users on X claim crypto wallets with keys stored on those servers were drained; Megaport has not confirmed any stolen funds\n\nMy take: If your provider tells you to rotate secrets, assume anything stored on that server is burned. I'd never keep wallet keys or long-lived API tokens on rented boxes; that's what a vault is for.\n\nWhat to do (Latitude.sh's own advice): change root passwords, review SSH keys for unexpected entries, rotate secrets kept on servers, and watch for suspicious activity.\n\nSend this to whoever manages your cloud servers 👇\n\nIf your hosting provider called today, how many secrets would you have to rotate?\n\nSource: Latitude.sh status page and Unchained, 9 Dec 2026; The Hacker News, 8 Dec 2026\n\n#DataBreach #CloudSecurity #Megaport #SecretsManagement #IncidentResponse #CyberSecurity"
+  }
+ ]
+}
