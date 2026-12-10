@@ -1893,6 +1893,48 @@
    "voice": "edge-tts:en-US-AndrewMultilingualNeural",
    "title": "20 servers accessed. 5 compromised.",
    "typefully_draft_id": null
+  },
+  {
+   "story_key": "us-17-states-unemployment-ai-attacks-2026-12",
+   "id": "2026-12-10-pm-01",
+   "date": "2026-12-10",
+   "slot": "2026-12-10T17:00:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "17 states' unemployment systems hit in 6 days",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "CVE-2026-145717",
+   "id": "2026-12-10-pm-02",
+   "date": "2026-12-10",
+   "slot": "2026-12-10T20:00:00",
+   "kind": "carousel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "F5 BIG-IP zero-day: exploited, CVSS 9.8. CISA gave agencies 3 days.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "australia-asic-apra-asd-emergency-cyber-briefing-2026-12",
+   "id": "2026-12-10-pm-03",
+   "date": "2026-12-10",
+   "slot": "2026-12-10T21:00:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "Hundreds of firms. One emergency briefing.",
+   "typefully_draft_id": null
   }
  ]
 }
