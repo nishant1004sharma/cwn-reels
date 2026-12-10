@@ -24,7 +24,7 @@
      {
       "say": "Two hundred thirty-eight FortiGate firewalls. Admin sessions stolen.",
       "show": "SOCRadar found an exposed attacker server holding stolen admin sessions for 238 FortiGate devices in 27 countries.",
-      "card": "238 firewalls · 27 countries",
+      "card": "238|FortiGate firewalls · 27 countries",
       "card_style": "stat"
      },
      {
@@ -139,7 +139,7 @@
      {
       "say": "Huntress saw about four hundred I I S servers hit, across two hundred organisations.",
       "show": "Huntress: ~400 IIS servers across ~200 organisations impacted; attackers confirmed code execution (via The Hacker News).",
-      "card": "~400 servers · ~200 orgs",
+      "card": "~400|IIS servers hit · ~200 organisations",
       "card_style": "stat"
      },
      {
