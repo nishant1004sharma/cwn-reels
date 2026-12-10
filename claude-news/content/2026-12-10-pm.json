@@ -1,0 +1,203 @@
+{
+ "date": "2026-12-10",
+ "run": "pm",
+ "items": [
+  {
+   "id": "2026-12-10-pm-01",
+   "kind": "reel",
+   "category": "AI THREAT",
+   "slot": "2026-12-10T17:00:00",
+   "story_key": "us-17-states-unemployment-ai-attacks-2026-12",
+   "send_to": "whoever approves payout changes",
+   "sources": [
+    {
+     "name": "Associated Press via KSAT",
+     "url": "https://www.ksat.com/tech/2026/12/10/ai-attacks-hit-at-least-17-states-unemployment-systems-7-take-portals-offline-ap-source-says/",
+     "date": "2026-12-09"
+    },
+    {
+     "name": "Associated Press via WSAW",
+     "url": "https://wsaw.com/2026/12/10/wis-unemployment-portal-offline-linked-possible-cyberattack",
+     "date": "2026-12-09"
+    },
+    {
+     "name": "Associated Press via CP24",
+     "url": "https://www.cp24.com/news/world/2026/12/10/cyberattacks-hit-at-least-17-states-unemployment-systems-prompting-7-to-take-portals-offline-ap-source-says/",
+     "date": "2026-12-09"
+    }
+   ],
+   "take": "AI or not, this is benefits fraud at machine speed. I'd put a second, out-of-band check on every bank or email change before a payout goes out.",
+   "reel": {
+    "series": "AI Attack Explained",
+    "hook": "17 states' unemployment systems hit in 6 days",
+    "segments": [
+     {
+      "say": "Seventeen states. Six days. Unemployment systems under attack.",
+      "show": "AP (9 Dec): attacks have hit at least 17 states' unemployment systems since Friday.",
+      "card": "17 states · 6 days",
+      "card_style": "stat"
+     },
+     {
+      "say": "At least seven took claim portals offline. A state official told A P these are A I attacks.",
+      "show": "Source: a state official not authorised to speak publicly. Wisconsin confirms it took its portal offline. No agency has publicly confirmed the AI part.",
+      "card": "7+ portals offline",
+      "card_style": "alert"
+     },
+     {
+      "say": "The official saw claims from dead people, and odd changes to bank details.",
+      "show": "Spikes in claims from deceased people and an unusual number of changes to claimants' email and banking info.",
+      "card": "Dead claimants · changed bank details",
+      "card_style": "fact"
+     },
+     {
+      "say": "Flag every bank detail change for a second check.",
+      "show": "My take: out-of-band check on every bank or email change before any payout.",
+      "card": "Verify every payout change",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever approves payout changes.",
+      "show": "Send this to whoever approves payout changes.",
+      "card": "↗ Send this to whoever approves payout changes"
+     }
+    ]
+   },
+   "x_text": "Unemployment systems in at least 17 US states hit since Friday; at least 7 took portals offline, a state official told AP, calling them AI attacks. Red flags: claims from dead people and changed bank details.\n\n#AISecurity #CyberSecurity",
+   "ig_caption": "17 states' unemployment systems hit in 6 days. 🏛️\n\nWhat the Associated Press reported (9 Dec):\n→ Attacks have hit unemployment systems in at least 17 US states since Friday, according to a state official who was not authorised to speak publicly; the official called them AI attacks\n→ At least 7 states took their claim portals offline; AP found sites down in at least 9 states (Kansas, Maryland, Missouri, New Jersey, Pennsylvania, South Carolina, South Dakota, Texas, Wisconsin), though it's not clear all were attack-related\n→ The official reported spikes in claims from deceased people and an unusual number of changes to claimants' email and banking details\n→ Wisconsin says it took its portal offline \"to protect claimants' information\"; claims are still being processed\n→ The US Labor Department was told at a meeting with states on Wednesday\n\nMy take: AI or not, this is benefits fraud at machine speed. I'd put a second, out-of-band check on every bank or email change before a payout goes out.\n\nWhat to do: treat any change to payout bank details or contact email as high risk, verify it out of band, watch for claims against deceased identities, and rate-limit bulk account changes.\n\nSend this to whoever approves payout changes 👇\n\nIf someone changed a customer's bank details today, how would you know it was really them?\n\nSource: Associated Press, 9 Dec 2026\n\n#AISecurity #FraudPrevention #Unemployment #GovTech #IdentityFraud #CyberSecurity"
+  },
+  {
+   "id": "2026-12-10-pm-02",
+   "kind": "carousel",
+   "category": "ZERO-DAY",
+   "slot": "2026-12-10T20:00:00",
+   "story_key": "CVE-2026-145717",
+   "send_to": "whoever runs your F5 load balancers",
+   "sources": [
+    {
+     "name": "BreachNews",
+     "url": "https://breachnews.com/cyber-attacks/f5-big-ip-apm-vdi-zero-day-exploited/",
+     "date": "2026-12-09"
+    },
+    {
+     "name": "Sophos X-Ops",
+     "url": "https://www.sophos.com/en-us/vulnerability-advisories/tpc_01m9dyqdf736pz58b5vysvw2rb",
+     "date": "2026-12-09"
+    },
+    {
+     "name": "Rescana (F5 advisory summary)",
+     "url": "https://www.rescana.com/post/f5-big-ip-apm-cve-2026-145717-flaw-exploited-for-remote-code-execution-install-hotfix-now",
+     "date": "2026-12-09"
+    }
+   ],
+   "take": "Edge appliances are where attackers live now. I'd image the box before patching, because F5 itself says a skilled attacker may remove their traces.",
+   "cover": {
+    "hook": "F5 BIG-IP zero-day: exploited, CVSS 9.8. CISA gave agencies 3 days.",
+    "sub": "CVE-2026-145717 hits BIG-IP APM with a VDI profile. F5 has shipped hotfixes (9 Dec)."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "What it is",
+     "body": "An eval injection flaw in BIG-IP Access Policy Manager when a VDI profile is configured. No login needed: an attacker can make the Traffic Management Microkernel run their code. F5: \"this vulnerability has been exploited.\""
+    },
+    {
+     "type": "stat",
+     "big": "3 days",
+     "label": "CISA added it to KEV on 9 Dec, due 12 Dec",
+     "note": "Forensic triage required; collect evidence before patching"
+    },
+    {
+     "type": "point",
+     "title": "Who's affected",
+     "body": "APM 21.1.0, 17.5.0-17.5.1 and 17.1.0-17.1.3 with a VDI profile. F5 says other BIG-IP modules, BIG-IQ, F5OS and NGINX are not affected. End-of-support versions weren't evaluated."
+    },
+    {
+     "type": "point",
+     "title": "Signs to hunt for",
+     "body": "F5 lists changes in /etc/bigstart/scripts/ (wocplugin files), SOAP activity from 127.0.0.1 with an empty user, and TMM crashes at fault address 0x4. F5 warns a skilled attacker may remove traces."
+    },
+    {
+     "type": "actions",
+     "title": "Do this now",
+     "items": [
+      "Collect evidence before you patch",
+      "Install F5's engineering hotfix for your branch",
+      "Can't patch yet? Ask F5 Support for the iRule",
+      "Hunt the indicators; assume compromise if unsure"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "Edge appliances are where attackers live now. I'd image the box before patching, because F5 itself says a skilled attacker may remove their traces."
+    }
+   ],
+   "question": "How long does your team take from vendor advisory to a patched edge appliance?",
+   "x_text": "F5 BIG-IP APM CVE-2026-145717 (CVSS 9.8): unauthenticated code execution when a VDI profile is configured. F5 says it's been exploited; CISA's KEV deadline is 12 Dec. Hotfixes are out, collect evidence first.\n\n#ZeroDay #CyberSecurity",
+   "ig_caption": "F5 BIG-IP zero-day: exploited, CVSS 9.8, and CISA gave agencies 3 days. ⚠️\n\nWhat F5's advisory says (9 Dec, via BreachNews, Sophos and Rescana):\n→ CVE-2026-145717 is an eval injection flaw in BIG-IP Access Policy Manager (APM) when a VDI profile is configured\n→ An unauthenticated remote attacker can make the Traffic Management Microkernel run attacker-supplied code; F5: \"We have learned that this vulnerability has been exploited\"\n→ Affected: APM 21.1.0, 17.5.0-17.5.1 and 17.1.0-17.1.3; F5 credits Mandiant's Magnus Stubman with the report\n→ CISA added it to the KEV catalog on 9 Dec with a 12 Dec deadline and requires forensic triage\n→ F5 hasn't said who is exploiting it or how many customers were hit\n\nMy take: Edge appliances are where attackers live now. I'd image the box before patching, because F5 itself says a skilled attacker may remove their traces.\n\nWhat to do: collect evidence, then install F5's engineering hotfix for your branch (or request the iRule from F5 Support), and hunt for changes in /etc/bigstart/scripts/, odd local SOAP activity and TMM crashes.\n\nSend this to whoever runs your F5 load balancers 👇\n\nHow long does your team take from vendor advisory to a patched edge appliance?\n\nSource: BreachNews and Sophos, 9 Dec 2026 (F5 advisory K000163963)\n\n#ZeroDay #F5 #BIGIP #CISAKEV #PatchNow #CyberSecurity"
+  },
+  {
+   "id": "2026-12-10-pm-03",
+   "kind": "reel",
+   "category": "ATTACK",
+   "slot": "2026-12-10T21:00:00",
+   "story_key": "australia-asic-apra-asd-emergency-cyber-briefing-2026-12",
+   "send_to": "whoever owns your incident plan",
+   "sources": [
+    {
+     "name": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258",
+     "date": "2026-12-10"
+    },
+    {
+     "name": "ABC via NZCity",
+     "url": "https://home.nzcity.co.nz/news/article.aspx?id=459663&fm=psp%2Ctst",
+     "date": "2026-12-10"
+    },
+    {
+     "name": "Mortgage Professional Australia",
+     "url": "https://www.mpamag.com/au/news/general/banks-called-into-emergency-meeting-as-cyberattacks-wreak-havoc/600558",
+     "date": "2026-12-10"
+    }
+   ],
+   "take": "A briefing this big means regulators want proof, not promises. I'd rehearse a DDoS-plus-data-breach scenario this month and confirm who calls the regulator.",
+   "reel": {
+    "series": "Breach of the Day",
+    "hook": "Hundreds of firms. One emergency briefing.",
+    "segments": [
+     {
+      "say": "Hundreds of financial firms. One emergency briefing.",
+      "show": "ASIC and APRA brought together \"hundreds of entities across the financial system\" with the Australian Signals Directorate (ABC, 10 Dec).",
+      "card": "Hundreds of firms called in",
+      "card_style": "alert"
+     },
+     {
+      "say": "Australia's regulators called in banks, super funds and insurers, with the Signals Directorate.",
+      "show": "Regulators: ASIC + APRA, supported by the ASD. Focus: frontier AI and post-quantum cryptography.",
+      "card": "ASIC · APRA · ASD",
+      "card_style": "stat"
+     },
+     {
+      "say": "It follows a big bank's denial of service outage, and details of five million Australians accessed at Australia Post.",
+      "show": "NAB confirmed a DDoS attack and says no customer data was compromised. Australia Post: details of 5 million Australians accessed.",
+      "card": "NAB DDoS · 5M people's details accessed",
+      "card_style": "fact"
+     },
+     {
+      "say": "Test your outage plan before you need it.",
+      "show": "My take: rehearse a DDoS-plus-data-breach scenario this month.",
+      "card": "Rehearse it this month",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever owns your incident plan.",
+      "show": "Send this to whoever owns your incident plan.",
+      "card": "↗ Send this to whoever owns your incident plan"
+     }
+    ]
+   },
+   "x_text": "Australia: ASIC and APRA called hundreds of banks, super funds and insurers to an emergency briefing with the ASD, after NAB confirmed a DDoS outage and Australia Post said details of 5M people were accessed.\n\n#DDoS #CyberSecurity",
+   "ig_caption": "Hundreds of financial firms. One emergency briefing. 🇦🇺\n\nWhat ABC News and others reported (10 Dec):\n→ Australia's regulators ASIC and APRA brought together \"hundreds of entities across the financial system\" for a roundtable supported by the Australian Signals Directorate\n→ APRA named post-quantum cryptography and frontier AI as key supervisory priorities\n→ NAB confirmed a DDoS attack behind its online banking outage; its technology chief called it \"a larger, more sophisticated, at-scale attack than we'd seen previously\" and NAB says no customer data was compromised\n→ Australia Post said details of 5 million Australians had been accessed; Woolworths took its websites offline after further suspicious activity\n→ PM Anthony Albanese said there was \"so far no sign\" a foreign state was behind the attacks, but nothing is ruled out (MPA)\n\nMy take: A briefing this big means regulators want proof, not promises. I'd rehearse a DDoS-plus-data-breach scenario this month and confirm who calls the regulator.\n\nWhat to do: test your DDoS protection and failover, check your incident playbook covers regulator notification, and start the post-quantum transition plan ASD asks for.\n\nSend this to whoever owns your incident plan 👇\n\nWhen did your team last run a real incident exercise, not just read the plan?\n\nSource: ABC News, 10 Dec 2026; Mortgage Professional Australia, 10 Dec 2026\n\n#CyberAttack #DDoS #Australia #IncidentResponse #FinancialServices #CyberSecurity"
+  }
+ ]
+}
