@@ -1,0 +1,168 @@
+{
+ "date": "2026-12-11",
+ "run": "am",
+ "items": [
+  {
+   "id": "2026-12-11-am-01",
+   "kind": "reel",
+   "category": "ATTACK",
+   "slot": "2026-12-11T08:30:00",
+   "story_key": "socradar-contracon-238-fortigate-sessions-2026-12",
+   "send_to": "whoever runs your firewalls",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+     "date": "2026-12-10"
+    }
+   ],
+   "take": "A password reset won't fix this: the backdoor rule puts the rogue admin back. I'd audit admin accounts and automation stitches on every FortiGate first, and rebuild any box where I find one.",
+   "reel": {
+    "series": "Breach of the Day",
+    "hook": "238 firewalls. Admin sessions stolen.",
+    "segments": [
+     {
+      "say": "Two hundred thirty-eight FortiGate firewalls. Admin sessions stolen.",
+      "show": "SOCRadar found an exposed attacker server holding stolen admin sessions for 238 FortiGate devices in 27 countries.",
+      "card": "238 firewalls · 27 countries",
+      "card_style": "stat"
+     },
+     {
+      "say": "The attacker left their own server open. No password.",
+      "show": "Their working directory sat on an unauthenticated Python web server: firewall configs, credentials, encryptors.",
+      "card": "Attacker's server: wide open",
+      "card_style": "alert"
+     },
+     {
+      "say": "Some firewalls had a hidden rule that put the rogue admin back every day.",
+      "show": "18 configs held malicious Automation Stitches; a 'forticloud-sync' stitch restored a rogue admin and its password daily (SOCRadar).",
+      "card": "Backdoor re-adds itself daily",
+      "card_style": "fact"
+     },
+     {
+      "say": "Check every FortiGate for unknown admins and automation rules.",
+      "show": "My take: a password reset won't remove a persistence rule. Audit admins, config exports and stitches; rebuild if found.",
+      "card": "Audit admins · stitches · rebuild",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever runs your firewalls.",
+      "show": "Send this to whoever runs your firewalls.",
+      "card": "↗ Send this to whoever runs your firewalls"
+     }
+    ]
+   },
+   "x_text": "FortiGate: SOCRadar found an exposed attacker server with stolen admin sessions for 238 FortiGate firewalls in 27 countries, plus 'Contracon' ransomware encryptors. Some configs had an automation rule that restored a rogue admin daily.\n\n#Ransomware #CyberSecurity",
+   "ig_caption": "238 firewalls. Admin sessions stolen. And the attacker left their own server wide open. 🔥\n\nWhat BleepingComputer reported (10 Dec), from SOCRadar's research:\n→ A threat actor exposed their working directory through an unauthenticated Python web server\n→ Inside: stolen administrator sessions for 238 FortiGate devices in 27 countries, exported firewall configs, corporate credentials and 'Contracon' encryptors for Windows and VMware ESXi\n→ 18 recovered configs held malicious FortiOS Automation Stitches; one named 'forticloud-sync' restored a rogue admin and its password every day\n→ SOCRadar believes Contracon is an affiliate's private brand using modified encryptors from The Gentlemen ransomware\n→ How the attacker first got admin access is still unknown: no exploit or brute-force tools were on the server\n\nMy take: A password reset won't fix this: the backdoor rule puts the rogue admin back. I'd audit admin accounts and automation stitches on every FortiGate first, and rebuild any box where I find one.\n\nWhat to do (SOCRadar's advice): look for unknown admin accounts, suspicious config exports and automation rules named 'Automatically Syncing' or 'Forticloud-Sync'. If you find them, rebuild the device, rotate admin, VPN and LDAP credentials, reissue VPN certificates and lock down management interfaces.\n\nSend this to whoever runs your firewalls 👇\n\nWhen did your team last review the automation rules on your firewalls?\n\nSource: BleepingComputer, 10 Dec 2026 (SOCRadar research)\n\n#FortiGate #Fortinet #Ransomware #FirewallSecurity #ThreatIntel #CyberSecurity"
+  },
+  {
+   "id": "2026-12-11-am-02",
+   "kind": "carousel",
+   "category": "AI SECURITY",
+   "slot": "2026-12-11T10:00:00",
+   "story_key": "eth-zurich-dolos-image-prompt-injection-2026-12",
+   "send_to": "whoever deploys your AI agents",
+   "sources": [
+    {
+     "name": "Dark Reading",
+     "url": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
+     "date": "2026-12-09"
+    }
+   ],
+   "take": "You won't reliably spot this image, so don't try to win at the input. I'd cap what the agent can do: no sending sensitive data outside the company without a human approving it.",
+   "cover": {
+    "hook": "An image your AI agent can read. You can't.",
+    "sub": "ETH Zurich's 'Dolos' hides prompt injection inside pictures (Dark Reading, 9 Dec)."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "What Dolos is",
+     "body": "ETH Zurich researchers built adversarial images that carry an obfuscated prompt injection aimed at an open model. Once the image is in an agent's conversation, the agent can read the instructions. Humans can't."
+    },
+    {
+     "type": "point",
+     "title": "It can wait",
+     "body": "The researchers say the image looks harmless until an attacker-chosen trigger phrase appears in the conversation. Then the hidden instructions kick in."
+    },
+    {
+     "type": "stat",
+     "big": "6%",
+     "label": "of cases where a defender who knows the image is malicious recovers the hidden payload",
+     "note": "vs 77%-81% for earlier attacks (ETH Zurich paper, via Dark Reading)"
+    },
+    {
+     "type": "actions",
+     "title": "Before your agents read images",
+     "items": [
+      "Inventory every agent and what it can access",
+      "Require separate approval for sending sensitive data",
+      "Monitor agent actions and block risky ones mid-workflow",
+      "Re-test your guardrails, with image inputs"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "You won't reliably spot this image, so don't try to win at the input. I'd cap what the agent can do: no sending sensitive data outside the company without a human approving it."
+    }
+   ],
+   "question": "Do your AI agents need approval before they send data outside the company?",
+   "x_text": "Dolos: ETH Zurich researchers hid prompt injection inside images that AI agents can read but humans can't, triggered later by a chosen phrase. A defender who knows the image is malicious recovers the payload in only 6% of cases.\n\n#PromptInjection #AISecurity",
+   "ig_caption": "An image your AI agent can read. You can't. 🖼️\n\nWhat Dark Reading reported (9 Dec), from an ETH Zurich paper:\n→ 'Dolos' builds adversarial images that carry an obfuscated prompt injection aimed at an open model\n→ Put the image in an agent's conversation and the agent can read the instructions; humans can't\n→ The image looks harmless until an attacker-chosen trigger phrase appears\n→ A defender who holds the image, knows it's malicious and queries the model recovers the payload in only 6% of cases, vs 77%-81% for earlier attacks\n→ The researchers say defenders will need stronger model interpretability and introspection\n\nMy take: You won't reliably spot this image, so don't try to win at the input. I'd cap what the agent can do: no sending sensitive data outside the company without a human approving it.\n\nWhat to do (advice quoted by Dark Reading): keep an inventory of deployed agents and their access, require separate approval for high-risk actions like moving sensitive data, monitor agent behaviour so you can block one action without killing the workflow, and re-test your guardrails.\n\nSend this to whoever deploys your AI agents 👇\n\nDo your AI agents need approval before they send data outside the company?\n\nSource: Dark Reading, 9 Dec 2026 (ETH Zurich research)\n\n#PromptInjection #AISecurity #AIAgents #AgenticAI #LLMSecurity #CyberSecurity"
+  },
+  {
+   "id": "2026-12-11-am-03",
+   "kind": "reel",
+   "category": "PATCH NOW",
+   "slot": "2026-12-11T12:00:00",
+   "story_key": "CVE-2026-142748",
+   "send_to": "the person who patches your web servers",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+     "date": "2026-12-09"
+    }
+   ],
+   "take": "Don't wait for proof of malware: attackers were spraying this within hours. I'd patch and restart internet-facing IIS first, then hunt for discovery commands like whoami run by the web app.",
+   "reel": {
+    "series": "Patch Now in 15s",
+    "hook": "Patched. Attacked within hours.",
+    "segments": [
+     {
+      "say": "Patched. Attacked within hours.",
+      "show": "NemesIIS, CVE-2026-142748, CVSS 9.8: unauthenticated code execution on IIS servers running classic ASP.NET.",
+      "card": "CVSS 9.8 · attacked in hours",
+      "card_style": "alert"
+     },
+     {
+      "say": "Huntress saw about four hundred I I S servers hit, across two hundred organisations.",
+      "show": "Huntress: ~400 IIS servers across ~200 organisations impacted; attackers confirmed code execution (via The Hacker News).",
+      "card": "~400 servers · ~200 orgs",
+      "card_style": "stat"
+     },
+     {
+      "say": "One crafted web request. No login. No clicks.",
+      "show": "Microsoft: an unauthenticated attacker can run code with the web app's permissions. No user interaction. .NET 5+ and .NET Core not affected.",
+      "card": "No login · no clicks",
+      "card_style": "fact"
+     },
+     {
+      "say": "Patch every internet facing I I S server, then restart it.",
+      "show": "My take: don't wait for proof of malware. Patch and restart internet-facing IIS, then hunt for whoami-style discovery.",
+      "card": "Patch · restart · hunt",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to the person who patches your web servers.",
+      "show": "Send this to the person who patches your web servers.",
+      "card": "↗ Send this to the person who patches your web servers"
+     }
+    ]
+   },
+   "x_text": "NemesIIS CVE-2026-142748 (CVSS 9.8): unauthenticated code execution on IIS with classic ASP.NET. Exploitation was sprayed within hours of disclosure; Huntress saw ~400 servers across ~200 orgs impacted. Patch and restart.\n\n#PatchNow #CyberSecurity",
+   "ig_caption": "Patched. Attacked within hours. ⏱️\n\nWhat The Hacker News reported (9 Dec, updated):\n→ NemesIIS, CVE-2026-142748, CVSS 9.8, hits Microsoft IIS servers with classic ASP.NET (.NET Framework); .NET 5+ and .NET Core aren't affected\n→ Microsoft: an unauthenticated attacker with a crafted request can run code with the web app's permissions, no user interaction\n→ watchTowr saw indiscriminate, sprayed exploitation within hours of publication\n→ Huntress saw about 400 IIS servers across about 200 organisations impacted, with attackers running discovery commands like whoami and netstat\n→ VulnCheck counts at least 2.2 million internet-facing hosts running IIS, ASP.NET, Exchange or SharePoint\n\nMy take: Don't wait for proof of malware: attackers were spraying this within hours. I'd patch and restart internet-facing IIS first, then hunt for discovery commands like whoami run by the web app.\n\nWhat to do: install Microsoft's December 2026 update on affected IIS servers and restart them, put extra mitigations on anything you can't patch today, and check for unusual commands spawned by your web apps.\n\nSend this to the person who patches your web servers 👇\n\nHow long does it take your team to patch an internet-facing server?\n\nSource: The Hacker News, 9 Dec 2026\n\n#NemesIIS #PatchNow #Microsoft #IIS #VulnerabilityManagement #CyberSecurity"
+  }
+ ]
+}
