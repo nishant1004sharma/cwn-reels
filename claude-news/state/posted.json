@@ -1,146 +1,6 @@
 {
  "posted": [
   {
-   "story_key": "operation-snowball-jailbroken-ai-telecom-2026-11",
-   "id": "2026-11-10-am-01",
-   "date": "2026-11-10",
-   "slot": "2026-11-10T08:15:00",
-   "kind": "reel",
-   "networks": [
-    "instagram",
-    "youtube"
-   ],
-   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
-   "title": "78,000-char jailbreak. 2 weeks of hacking.",
-   "typefully_draft_id": null
-  },
-  {
-   "story_key": "fireworks-ai-breach-model-weights-datasets-2026-11",
-   "id": "2026-11-10-am-02",
-   "date": "2026-11-10",
-   "slot": "2026-11-10T10:00:00",
-   "kind": "carousel",
-   "networks": [
-    "instagram",
-    "youtube"
-   ],
-   "voice": null,
-   "title": "An AI platform says attackers reached customer datasets and model weights.",
-   "typefully_draft_id": null
-  },
-  {
-   "story_key": "n-able-ncentral-30-zero-days-offline-2026-11",
-   "id": "2026-11-10-am-03",
-   "date": "2026-11-10",
-   "slot": "2026-11-10T12:00:00",
-   "kind": "reel",
-   "networks": [
-    "instagram",
-    "youtube"
-   ],
-   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
-   "title": "30+ zero-days. Cloud platform offline.",
-   "typefully_draft_id": null
-  },
-  {
-   "story_key": "philippines-sec-digital-platforms-breach-2026-11",
-   "id": "2026-11-10-am-04",
-   "date": "2026-11-10",
-   "slot": "2026-11-10T13:30:00",
-   "kind": "carousel",
-   "networks": [
-    "instagram",
-    "youtube"
-   ],
-   "voice": null,
-   "title": "A securities regulator confirms its users' data leaked. Tax ID numbers included.",
-   "typefully_draft_id": null
-  },
-  {
-   "story_key": "cve-2026-102895",
-   "id": "2026-11-10-am-05",
-   "date": "2026-11-10",
-   "slot": "2026-11-10T14:30:00",
-   "kind": "reel",
-   "networks": [
-    "instagram",
-    "youtube"
-   ],
-   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
-   "title": "Look local. Become admin. Exploited.",
-   "typefully_draft_id": null
-  },
-  {
-   "story_key": "cve-2026-125350",
-   "id": "2026-11-10-pm-01",
-   "date": "2026-11-10",
-   "slot": "2026-11-10T16:00:00",
-   "kind": "reel",
-   "networks": [
-    "instagram",
-    "youtube"
-   ],
-   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
-   "title": "Chrome zero-day. Exploit already out.",
-   "typefully_draft_id": null
-  },
-  {
-   "story_key": "france-iran-irgc-fridge-attacks-attribution-2026-11",
-   "id": "2026-11-10-pm-02",
-   "date": "2026-11-10",
-   "slot": "2026-11-10T17:00:00",
-   "kind": "carousel",
-   "networks": [
-    "instagram",
-    "youtube"
-   ],
-   "voice": null,
-   "title": "France says Iran's Revolutionary Guard heated its supermarket freezers.",
-   "typefully_draft_id": null
-  },
-  {
-   "story_key": "bossai-ai-agents-taipei-119-records-2026-11",
-   "id": "2026-11-10-pm-03",
-   "date": "2026-11-10",
-   "slot": "2026-11-10T20:00:00",
-   "kind": "reel",
-   "networks": [
-    "instagram",
-    "youtube"
-   ],
-   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
-   "title": "One hacker. 12 AI agents. 11 countries.",
-   "typefully_draft_id": null
-  },
-  {
-   "story_key": "iris-plaza-7-7m-breach-2026-11",
-   "id": "2026-11-10-pm-04",
-   "date": "2026-11-10",
-   "slot": "2026-11-10T21:00:00",
-   "kind": "carousel",
-   "networks": [
-    "instagram",
-    "youtube"
-   ],
-   "voice": null,
-   "title": "7.7 million shoppers' data may be exposed. Through a cloud service the store used.",
-   "typefully_draft_id": null
-  },
-  {
-   "story_key": "openclaw-575-malicious-skills-acronis-2026-11",
-   "id": "2026-11-10-pm-05",
-   "date": "2026-11-10",
-   "slot": "2026-11-10T22:30:00",
-   "kind": "reel",
-   "networks": [
-    "instagram",
-    "youtube"
-   ],
-   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
-   "title": "575+ fake AI agent skills. Real malware.",
-   "typefully_draft_id": null
-  },
-  {
    "story_key": "mittwald-mcp-server-breach-56-projects-2026-11",
    "id": "2026-11-11-am-01",
    "date": "2026-11-11",
@@ -1934,6 +1794,48 @@
    ],
    "voice": "edge-tts:en-US-AndrewMultilingualNeural",
    "title": "Hundreds of firms. One emergency briefing.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "socradar-contracon-238-fortigate-sessions-2026-12",
+   "id": "2026-12-11-am-01",
+   "date": "2026-12-11",
+   "slot": "2026-12-11T08:30:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "238 firewalls. Admin sessions stolen.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "eth-zurich-dolos-image-prompt-injection-2026-12",
+   "id": "2026-12-11-am-02",
+   "date": "2026-12-11",
+   "slot": "2026-12-11T10:00:00",
+   "kind": "carousel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "An image your AI agent can read. You can't.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "CVE-2026-142748",
+   "id": "2026-12-11-am-03",
+   "date": "2026-12-11",
+   "slot": "2026-12-11T12:00:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "Patched. Attacked within hours.",
    "typefully_draft_id": null
   }
  ]
