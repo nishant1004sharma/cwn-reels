@@ -1,0 +1,141 @@
+{
+ "date": "2026-12-11",
+ "run": "pm",
+ "items": [
+  {
+   "id": "2026-12-11-pm-01",
+   "kind": "reel",
+   "category": "ATTACK",
+   "slot": "2026-12-11T17:00:00",
+   "story_key": "us-cyber-command-two-networks-breach-nbc-2026-12",
+   "send_to": "whoever manages your software vendors",
+   "sources": [
+    {
+     "name": "The Jerusalem Post (citing NBC News)",
+     "url": "https://www.jpost.com/international/article-917816",
+     "date": "2026-12-10"
+    },
+    {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/future/technology/2026/12/10/us-cyber-command-hack-security/",
+     "date": "2026-12-10"
+    }
+   ],
+   "take": "The vendor told the Pentagon, not the other way round. I'd ask every critical supplier how they would detect unauthorised changes to their code, and how fast they'd tell us.",
+   "reel": {
+    "series": "Breach of the Day",
+    "hook": "Two Cyber Command networks. Reportedly hit.",
+    "segments": [
+     {
+      "say": "Two U S Cyber Command networks. Reportedly breached.",
+      "show": "NBC News, citing two sources, reports a foreign adversary got into two internal US Cyber Command networks.",
+      "card": "2|Cyber Command networks · per NBC sources",
+      "card_style": "stat"
+     },
+     {
+      "say": "NBC's sources say a foreign adversary. No country named.",
+      "show": "NBC did not identify the country or say whether operations were affected. No official has confirmed a breach.",
+      "card": "Attacker: not named",
+      "card_style": "alert"
+     },
+     {
+      "say": "Separately, a software supplier told the Pentagon its source code had been changed without permission.",
+      "show": "Per NBC, the Defense Department then shut down and isolated its software development operations. DoD calls it 'planned temporary downtimes'.",
+      "card": "Vendor code altered · dev pipeline paused",
+      "card_style": "fact"
+     },
+     {
+      "say": "Ask your key vendors how they would spot tampered code.",
+      "show": "My take: ask every critical supplier how they detect unauthorised code changes, and how fast they'd tell you.",
+      "card": "Ask vendors: how would you know?",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever manages your software vendors.",
+      "show": "Send this to whoever manages your software vendors.",
+      "card": "↗ Send this to whoever manages your software vendors"
+     }
+    ]
+   },
+   "x_text": "US Cyber Command: NBC, citing two sources, reports a foreign adversary got into two internal networks. Separately, a vendor told the Pentagon its source code was altered and DoD paused software development. DoD says missions are unaffected.\n\n#SupplyChain #CyberSecurity",
+   "ig_caption": "Two US Cyber Command networks, reportedly breached. And a vendor's source code, changed without its knowledge. 🛡️\n\nWhat's been reported (NBC News, via The Jerusalem Post and The National, 10 Dec):\n→ NBC, citing two sources familiar with the incident, says a foreign adversary infiltrated two internal US Cyber Command networks\n→ NBC did not identify the country or establish whether operations were significantly affected; no official has confirmed a breach\n→ Separately, a commercial software supplier told the Pentagon that unauthorised modifications had been made to its source code\n→ A former US official and a cybersecurity specialist told NBC the Defense Department ordered an immediate shutdown and isolation of its software development operations\n→ A DoD spokesperson said these \"planned temporary downtimes\" have \"no impact on critical mission capabilities\"\n\nMy take: The vendor told the Pentagon, not the other way round. I'd ask every critical supplier how they would detect unauthorised changes to their code, and how fast they'd tell us.\n\nWhat to do: list your critical software suppliers, ask how they protect and monitor their build pipeline, and agree how quickly they must tell you about tampering.\n\nSend this to whoever manages your software vendors 👇\n\nWould your vendors even notice if someone changed their code?\n\nSource: The Jerusalem Post and The National (citing NBC News), 10 Dec 2026\n\n#CyberCommand #SupplyChainSecurity #ThirdPartyRisk #NationalSecurity #CyberSecurity"
+  },
+  {
+   "id": "2026-12-11-pm-02",
+   "kind": "diagram",
+   "category": "AI THREAT",
+   "slot": "2026-12-11T20:00:00",
+   "x": true,
+   "story_key": "explainer-clickfix-hijacked-ai-coding-agent",
+   "send_to": "whoever runs your endpoint security",
+   "sources": [
+    {
+     "name": "The Hacker News (Microsoft research)",
+     "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
+     "date": "2026-12-10"
+    }
+   ],
+   "take": "Training users to spot fake CAPTCHAs isn't enough. I'd block the Run dialog where nobody needs it and treat any AI agent or extension nobody approved as malware.",
+   "diagram": {
+    "title": "ClickFix → Hijacked AI Agent",
+    "html": "claude-news/diagrams/2026-12-11-pm-02.html",
+    "seconds": 8
+   },
+   "x_text": "OpenCode + ClickFix: Microsoft found a fake CAPTCHA campaign that installs the OpenCode AI coding agent, then feeds it attacker prompts to collect browser cookies and system info and upload them as a ZIP.\n\n#AISecurity #CyberSecurity",
+   "ig_caption": "The malware didn't need to be clever. It installed an AI coding agent and told it what to steal. 🤖\n\nHow it works (Microsoft research via The Hacker News, 10 Dec):\n→ ① A fake reCAPTCHA on a crypto-themed page tells you to paste a PowerShell command into the Windows Run dialog (ClickFix)\n→ ② The command fetches an installer that adds a fake \"PDF Viewer\" extension to Chrome, Edge, Brave and Opera, and downloads OpenCode if it isn't there\n→ ③ A task runner pulls prompts from the attacker's server, disguised as an emergency backup before a \"critical system failure\"\n→ ④ The AI agent runs them locally: it collects system info and browser cookie databases, zips them and uploads them\n→ ⑤ A scheduled task re-runs the installer every hour\n\nMy take: Training users to spot fake CAPTCHAs isn't enough. I'd block the Run dialog where nobody needs it and treat any AI agent or extension nobody approved as malware.\n\nWhat to do: Microsoft says removing the extension alone won't remove it. Delete the extension, the AI task runner and the scheduled task, then check which browser sessions and credentials were exposed. Allow only approved extensions.\n\nSend this to whoever runs your endpoint security 👇\n\nDo you know which AI agents are installed on your company's laptops?\n\nSource: The Hacker News (Microsoft research), 10 Dec 2026\n\n#ClickFix #AISecurity #AIAgents #OpenCode #EndpointSecurity #CyberSecurity"
+  },
+  {
+   "id": "2026-12-11-pm-03",
+   "kind": "reel",
+   "category": "PATCH NOW",
+   "slot": "2026-12-11T21:00:00",
+   "story_key": "CVE-2026-147577",
+   "send_to": "the person who runs your FortiManager",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+     "date": "2026-12-10"
+    }
+   ],
+   "take": "FortiManager controls every firewall you own, so treat it as tier zero. I'd patch it today and check its admin interface was never reachable from the internet.",
+   "reel": {
+    "series": "Patch Now in 15s",
+    "hook": "No login needed. FortiManager exploited.",
+    "segments": [
+     {
+      "say": "No login needed. FortiManager is being exploited.",
+      "show": "Fortinet says CVE-2026-147577, an authentication flaw in FortiManager and FortiAnalyzer, is exploited in the wild.",
+      "card": "CVE-2026-147577 · CVSS 9.6",
+      "card_style": "alert"
+     },
+     {
+      "say": "An attacker can run code through the admin interface without signing in.",
+      "show": "Affected: FortiManager and FortiAnalyzer 8.0.1–8.0.2 and 7.6.8, plus their Cloud versions.",
+      "card": "Unauthenticated code execution",
+      "card_style": "fact"
+     },
+     {
+      "say": "C I S A gave federal agencies until Sunday.",
+      "show": "CISA added it to its Known Exploited Vulnerabilities list with a 13 December 2026 deadline.",
+      "card": "13 Dec|CISA patch deadline",
+      "card_style": "stat"
+     },
+     {
+      "say": "Patch, lock the admin interface to trusted I Ps, and check Fortinet's indicators.",
+      "show": "Upgrade to 8.0.3 / 7.6.9 or later. Set trusted hosts for all admins and check for Fortinet's published IOCs.",
+      "card": "Patch · trusted hosts · hunt IOCs",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to the person who runs your FortiManager.",
+      "show": "Send this to the person who runs your FortiManager.",
+      "card": "↗ Send this to the person who runs your FortiManager"
+     }
+    ]
+   },
+   "x_text": "FortiManager / FortiAnalyzer CVE-2026-147577 (CVSS 9.6): Fortinet says this authentication flaw lets an unauthenticated attacker run code and is exploited in the wild. CISA KEV deadline: 13 Dec. Fixed in 8.0.3 and 7.6.9.\n\n#PatchNow #CyberSecurity",
+   "ig_caption": "No login needed. The box that manages your firewalls is being exploited. 🔥\n\nWhat The Hacker News reported (10 Dec), from Fortinet's advisory:\n→ CVE-2026-147577 (CVSS 9.6) is an improper authentication flaw in the FortiManager and FortiAnalyzer admin interface\n→ Fortinet says an unauthenticated attacker may execute unauthorised code or commands with crafted HTTP/HTTPS requests\n→ Affected: 8.0.1 to 8.0.2 and 7.6.8, plus the Cloud versions. Fixed in 8.0.3 and 7.6.9 or later\n→ Fortinet says it has been exploited in the wild; CISA added it to KEV with a 13 Dec deadline for federal agencies\n→ Fortinet published indicators of compromise, including attacker IPs and a suspicious file in /tmp\n\nMy take: FortiManager controls every firewall you own, so treat it as tier zero. I'd patch it today and check its admin interface was never reachable from the internet.\n\nWhat to do: upgrade now. Until you can, Fortinet's workarounds are local-in policies allowing only admin IPs, trusted hosts for every admin, or turning off the HTTP/HTTPS interface. Then check for the published IOCs.\n\nSend this to the person who runs your FortiManager 👇\n\nCan your FortiManager's admin page be reached from the internet right now?\n\nSource: The Hacker News (Fortinet advisory FG-IR-26-290), 10 Dec 2026\n\n#Fortinet #FortiManager #CVE #PatchNow #FortiAnalyzer #CyberSecurity"
+  }
+ ]
+}
