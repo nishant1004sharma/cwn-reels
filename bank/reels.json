@@ -2332,6 +2332,650 @@
           "#Shorts"
         ]
       }
+    },
+    {
+      "id": "C-R19",
+      "status": "ready",
+      "series": "Breach Data",
+      "topic": "FBI IC3 2024: business email compromise",
+      "format": "data-drop",
+      "source": "FBI IC3 2024 Internet Crime Report (released 23 Apr 2025), via WebSearch results citing Axios, Infosecurity Magazine, Nacha and Proofpoint coverage: record $16.6B reported losses, up 33%; BEC $2.77B from 21,442 complaints, second-costliest after investment fraud ($6.5B); retrieved 11 Dec 2026 (WebFetch blocked by network policy)",
+      "hook": "$16.6 billion lost in one year.",
+      "segments": [
+        {
+          "say": "Sixteen point six billion dollars. That's what victims reported losing to internet crime in one year.",
+          "show": "$16.6 billion. That's what victims reported losing to internet crime in one year.",
+          "card": "$16.6B|reported losses in 2024",
+          "card_style": "stat"
+        },
+        {
+          "say": "That's from the F B I's twenty twenty-four Internet Crime Report... a record, up thirty-three percent.",
+          "show": "That's from the FBI's 2024 Internet Crime Report: a record, up 33%.",
+          "card": "FBI IC3 2024"
+        },
+        {
+          "say": "One of the costliest crimes? Business email compromise.",
+          "show": "One of the costliest crimes? Business email compromise.",
+          "card": "Business email compromise",
+          "card_style": "alert"
+        },
+        {
+          "say": "Two point seven seven billion dollars... from just over twenty-one thousand complaints.",
+          "show": "$2.77 billion, from just over 21,000 complaints.",
+          "card": "$2.77B|lost to BEC",
+          "card_style": "stat"
+        },
+        {
+          "say": "No malware needed. Just a convincing email asking someone to pay a new account.",
+          "show": "No malware needed. Just a convincing email asking someone to pay a new account.",
+          "card": "Just an email",
+          "card_style": "alert"
+        },
+        {
+          "say": "The lesson? Any change to payment details gets verified by phone... using a number you already have.",
+          "show": "The lesson: any change to payment details gets verified by phone, using a number you already have.",
+          "card": "Call to verify",
+          "card_style": "answer"
+        },
+        {
+          "say": "Follow for more security tips.",
+          "show": "Follow for more security tips.",
+          "card": "Follow for more"
+        }
+      ],
+      "post": {
+        "title": "$2.77 billion lost to one email scam #Shorts",
+        "caption": "The FBI's 2024 Internet Crime Report logged a record $16.6 billion in losses, with business email compromise costing $2.77 billion. Verify every payment change by phone, on a number you already have.",
+        "hashtags": [
+          "#CyberSecurity",
+          "#BEC",
+          "#FBI",
+          "#Phishing",
+          "#InfoSec",
+          "#Shorts"
+        ]
+      }
+    },
+    {
+      "id": "D4-R05",
+      "status": "ready",
+      "series": "CISSP · Domain 4",
+      "topic": "IPsec AH vs ESP",
+      "format": "quiz",
+      "source": "D4_L06_Secure_Protocols_script.md",
+      "hook": "Which IPsec option encrypts?",
+      "quiz": {
+        "question": "An IPsec link must keep data confidential. Which option?",
+        "options": [
+          "AH",
+          "ESP",
+          "IKE",
+          "Transport mode"
+        ],
+        "answer": 1,
+        "reveal": 2
+      },
+      "segments": [
+        {
+          "say": "Your I P sec link must keep the data confidential. Which option do you choose?",
+          "show": "Your IPsec link must keep the data confidential. Which option do you choose?"
+        },
+        {
+          "say": "A, A H. B, E S P. C, I K E. Or D, transport mode. Lock in your answer.",
+          "show": "A) AH  B) ESP  C) IKE  D) Transport mode. Lock in your answer."
+        },
+        {
+          "say": "It's B... E S P, the encapsulating security payload. It gives confidentiality, and can add integrity too.",
+          "show": "It's B, ESP, the encapsulating security payload. It gives confidentiality, and can add integrity too.",
+          "card": "ESP = encryption",
+          "card_style": "answer"
+        },
+        {
+          "say": "A H gives integrity, sender authentication and replay protection... but no confidentiality at all.",
+          "show": "AH gives integrity, sender authentication and replay protection, but no confidentiality at all.",
+          "card": "AH never encrypts",
+          "card_style": "alert"
+        },
+        {
+          "say": "I K E just negotiates the security associations. And transport mode is a mode, not a protection.",
+          "show": "IKE just negotiates the security associations. And transport mode is a mode, not a protection.",
+          "card": "IKE negotiates"
+        },
+        {
+          "say": "Exam tip. Confidentiality in I P sec? The answer is E S P.",
+          "show": "Exam tip: confidentiality in IPsec? The answer is ESP.",
+          "card": "Confidentiality = ESP",
+          "card_style": "answer"
+        },
+        {
+          "say": "Follow for more C I S S P prep.",
+          "show": "Follow for more CISSP prep.",
+          "card": "Follow for more"
+        }
+      ],
+      "post": {
+        "title": "IPsec: AH or ESP? The CISSP answer #Shorts",
+        "caption": "Need confidentiality in IPsec? Choose ESP. AH gives integrity, sender authentication and replay protection, but never encrypts.",
+        "hashtags": [
+          "#CISSP",
+          "#CISSPExam",
+          "#IPsec",
+          "#NetworkSecurity",
+          "#CyberSecurity",
+          "#Shorts"
+        ]
+      }
+    },
+    {
+      "id": "C-R20",
+      "status": "ready",
+      "series": "AI Security",
+      "topic": "Agent goal hijack (OWASP ASI01)",
+      "format": "explainer",
+      "source": "OWASP Top 10 for Agentic Applications 2026 (published 9 Dec 2025), ASI01 Agent Goal Hijack page on genai.owasp.org: attacker changes the agent's goals, instructions or decision pathways; mitigations limit tool privileges, human approval for high-impact or goal-changing actions, red-team goal override; via WebSearch results incl. TechRepublic and Cycode summaries; retrieved 11 Dec 2026 (WebFetch blocked by network policy)",
+      "hook": "Your AI agent can be given a new boss.",
+      "segments": [
+        {
+          "say": "Your A I agent reads email, browses the web... and takes actions for you. So who is it really working for?",
+          "show": "Your AI agent reads email, browses the web, and takes actions for you. So who is it really working for?",
+          "card": "Who's the boss?"
+        },
+        {
+          "say": "OWASP ranks this risk number one in its Top 10 for Agentic Applications. Agent goal hijack.",
+          "show": "OWASP ranks this risk #1 in its Top 10 for Agentic Applications: agent goal hijack.",
+          "card": "ASI01|agent goal hijack",
+          "card_style": "stat"
+        },
+        {
+          "say": "An attacker hides instructions in content the agent reads... like a document, an email, or a web page.",
+          "show": "An attacker hides instructions in content the agent reads, like a document, an email or a web page.",
+          "card": "Hidden instructions",
+          "card_style": "alert"
+        },
+        {
+          "say": "The agent quietly changes its goal... and uses your tools and access to do it.",
+          "show": "The agent quietly changes its goal, and uses your tools and access to do it.",
+          "card": "Your access, their goal",
+          "card_style": "alert"
+        },
+        {
+          "say": "The fix? Give agents only the tools and privileges they need...",
+          "show": "The fix: give agents only the tools and privileges they need,",
+          "card": "Least privilege"
+        },
+        {
+          "say": "and require a human to approve any high-impact action.",
+          "show": "and require a human to approve any high-impact action.",
+          "card": "Human approves",
+          "card_style": "answer"
+        },
+        {
+          "say": "Follow for more security tips.",
+          "show": "Follow for more security tips.",
+          "card": "Follow for more"
+        }
+      ],
+      "post": {
+        "title": "Your AI agent can be hijacked #Shorts",
+        "caption": "Agent goal hijack is #1 in OWASP's Top 10 for Agentic Applications: hidden instructions in content an agent reads change what it's trying to do. Limit agent privileges and require human approval for high-impact actions.",
+        "hashtags": [
+          "#AISecurity",
+          "#AIAgents",
+          "#OWASP",
+          "#PromptInjection",
+          "#CyberSecurity",
+          "#Shorts"
+        ]
+      }
+    },
+    {
+      "id": "D4-R06",
+      "status": "ready",
+      "series": "CISSP · Domain 4",
+      "topic": "Segmentation, microsegmentation and zero trust",
+      "format": "explainer",
+      "source": "D4_L09_Segmentation_Zero_Trust_script.md",
+      "hook": "Why ships don't sink from one hole",
+      "segments": [
+        {
+          "say": "Large ships have watertight compartments. A breach floods one compartment... not the whole ship.",
+          "show": "Large ships have watertight compartments. A breach floods one compartment, not the whole ship.",
+          "card": "Contain the flood"
+        },
+        {
+          "say": "Network segmentation works the same way. We call it reducing the blast radius.",
+          "show": "Network segmentation works the same way. We call it reducing the blast radius.",
+          "card": "Smaller blast radius"
+        },
+        {
+          "say": "Microsegmentation goes further. Every workload gets its own policy... so one compromised server can't reach the next.",
+          "show": "Microsegmentation goes further. Every workload gets its own policy, so one compromised server can't reach the next.",
+          "card": "Policy per workload"
+        },
+        {
+          "say": "Zero trust adds one rule. Nothing is trusted just because it's on the internal network.",
+          "show": "Zero trust adds one rule: nothing is trusted just because it's on the internal network.",
+          "card": "Inside ≠ trusted",
+          "card_style": "alert"
+        },
+        {
+          "say": "Every request is verified, using identity, device health, and context... and we design as if a breach has already happened.",
+          "show": "Every request is verified, using identity, device health and context, and we design as if a breach has already happened.",
+          "card": "Verify every request"
+        },
+        {
+          "say": "Exam tip. A V LAN alone is not a complete security boundary. Traffic between V LANs needs an explicit policy.",
+          "show": "Exam tip: a VLAN alone is not a complete security boundary. Traffic between VLANs needs an explicit policy.",
+          "card": "VLAN ≠ boundary",
+          "card_style": "answer"
+        },
+        {
+          "say": "Follow for more C I S S P prep.",
+          "show": "Follow for more CISSP prep.",
+          "card": "Follow for more"
+        }
+      ],
+      "post": {
+        "title": "Segmentation and zero trust in 40 seconds #Shorts",
+        "caption": "Segmentation shrinks the blast radius, microsegmentation gives every workload its own policy, and zero trust verifies every request. And a VLAN alone is not a security boundary.",
+        "hashtags": [
+          "#CISSP",
+          "#CISSPExam",
+          "#ZeroTrust",
+          "#NetworkSecurity",
+          "#CyberSecurity",
+          "#Shorts"
+        ]
+      }
+    },
+    {
+      "id": "C-R21",
+      "status": "ready",
+      "series": "Spot the Phish",
+      "topic": "Supplier 'new bank details' email",
+      "format": "quiz",
+      "source": "FBI IC3 2024 Internet Crime Report (released 23 Apr 2025), via WebSearch results citing Axios, Infosecurity Magazine, Nacha and Proofpoint coverage: record $16.6B reported losses, up 33%; BEC $2.77B from 21,442 complaints, second-costliest after investment fraud ($6.5B); retrieved 11 Dec 2026 (WebFetch blocked by network policy); plus general awareness guidance (verify payment changes out of band)",
+      "hook": "Would you pay this invoice?",
+      "quiz": {
+        "question": "What should you do first?",
+        "options": [
+          "Pay, it's a known supplier",
+          "Reply to confirm",
+          "Call the supplier on a number you already have",
+          "Forward to a colleague"
+        ],
+        "answer": 2,
+        "reveal": 2
+      },
+      "segments": [
+        {
+          "say": "A known supplier emails. We've changed banks... please pay this invoice to our new account today.",
+          "show": "A known supplier emails: \"We've changed banks. Please pay this invoice to our new account today.\""
+        },
+        {
+          "say": "A, pay it. B, reply to confirm. C, call them on a number you already have. Or D, forward it. Lock in your answer.",
+          "show": "A) Pay it  B) Reply to confirm  C) Call on a number you already have  D) Forward it. Lock in your answer."
+        },
+        {
+          "say": "It's C. Verify by phone... using a number from your own records, not from the email.",
+          "show": "It's C. Verify by phone, using a number from your own records, not from the email.",
+          "card": "Call a known number",
+          "card_style": "answer"
+        },
+        {
+          "say": "Replying goes straight back to the attacker, who may control that mailbox.",
+          "show": "Replying goes straight back to the attacker, who may control that mailbox.",
+          "card": "Reply = attacker",
+          "card_style": "alert"
+        },
+        {
+          "say": "This is business email compromise. The F B I logged two point seven seven billion dollars in losses to it in twenty twenty-four.",
+          "show": "This is business email compromise. The FBI logged $2.77 billion in losses to it in 2024.",
+          "card": "$2.77B|BEC losses in 2024",
+          "card_style": "stat"
+        },
+        {
+          "say": "The rule? New bank details plus urgency means stop... and verify.",
+          "show": "The rule: new bank details plus urgency means stop and verify.",
+          "card": "Stop and verify",
+          "card_style": "answer"
+        },
+        {
+          "say": "Follow for more security tips.",
+          "show": "Follow for more security tips.",
+          "card": "Follow for more"
+        }
+      ],
+      "post": {
+        "title": "Would you pay this invoice? #Shorts",
+        "caption": "A supplier says they changed banks and need payment today. Don't reply: call them on a number you already have. The FBI logged $2.77 billion in business email compromise losses in 2024.",
+        "hashtags": [
+          "#Phishing",
+          "#BEC",
+          "#CyberSecurity",
+          "#SecurityAwareness",
+          "#FraudPrevention",
+          "#Shorts"
+        ]
+      }
+    },
+    {
+      "id": "D4-R07",
+      "status": "ready",
+      "series": "CISSP · Domain 4",
+      "topic": "Clear text protocols and their secure replacements",
+      "format": "memory-trick",
+      "source": "D4_L03_Transport_Ports_script.md",
+      "hook": "Don't memorize ports. Ask two questions.",
+      "segments": [
+        {
+          "say": "For the C I S S P, don't just memorize port numbers. Ask two questions.",
+          "show": "For the CISSP, don't just memorize port numbers. Ask two questions.",
+          "card": "Two questions"
+        },
+        {
+          "say": "Does it expose passwords or content? And is there a secure replacement?",
+          "show": "Does it expose passwords or content? And is there a secure replacement?",
+          "card": "Clear text? Replacement?"
+        },
+        {
+          "say": "Telnet is clear text... replace it with S S H.",
+          "show": "Telnet is clear text: replace it with SSH.",
+          "card": "Telnet → SSH",
+          "card_style": "formula"
+        },
+        {
+          "say": "F T P becomes S F T P. And H T T P becomes H T T P S.",
+          "show": "FTP becomes SFTP. And HTTP becomes HTTPS.",
+          "card": "FTP → SFTP · HTTP → HTTPS",
+          "card_style": "formula"
+        },
+        {
+          "say": "S N M P versions one and two C use clear text community strings. Version three adds authentication and encryption.",
+          "show": "SNMP v1 and v2c use clear text community strings. Version 3 adds authentication and encryption.",
+          "card": "SNMP v1/v2c → v3",
+          "card_style": "formula"
+        },
+        {
+          "say": "Exam tip. A port number doesn't prove which application is running. Anything can run on four forty-three.",
+          "show": "Exam tip: a port number doesn't prove which application is running. Anything can run on 443.",
+          "card": "Port ≠ proof",
+          "card_style": "answer"
+        },
+        {
+          "say": "Follow for more C I S S P prep.",
+          "show": "Follow for more CISSP prep.",
+          "card": "Follow for more"
+        }
+      ],
+      "post": {
+        "title": "Clear text protocols: the CISSP swap list #Shorts",
+        "caption": "Telnet to SSH, FTP to SFTP, HTTP to HTTPS, SNMP v1/v2c to v3. And remember: a port number doesn't prove which application is really running.",
+        "hashtags": [
+          "#CISSP",
+          "#CISSPExam",
+          "#NetworkSecurity",
+          "#Protocols",
+          "#CyberSecurity",
+          "#Shorts"
+        ]
+      }
+    },
+    {
+      "id": "C-R22",
+      "status": "ready",
+      "series": "Myth vs Fact",
+      "topic": "Myth: an air gap makes a network untouchable",
+      "format": "myth-fact",
+      "source": "D4_L09_Segmentation_Zero_Trust_script.md (air gaps are not absolute; USB drives, maintenance laptops and software updates can carry malware across; Stuxnet crossed an air gap this way)",
+      "hook": "Air-gapped means safe? Not quite.",
+      "segments": [
+        {
+          "say": "Myth... if a network is air gapped, malware can't reach it.",
+          "show": "Myth: if a network is air-gapped, malware can't reach it.",
+          "card": "Air gap = untouchable",
+          "card_style": "myth"
+        },
+        {
+          "say": "Fact... an air gap removes the network connection. It doesn't remove people.",
+          "show": "Fact: an air gap removes the network connection. It doesn't remove people.",
+          "card": "People cross the gap",
+          "card_style": "fact"
+        },
+        {
+          "say": "U S B drives, maintenance laptops and software updates can all carry malware across.",
+          "show": "USB drives, maintenance laptops and software updates can all carry malware across.",
+          "card": "USB · laptops · updates",
+          "card_style": "alert"
+        },
+        {
+          "say": "The famous Stuxnet attack crossed an air gap exactly this way.",
+          "show": "The famous Stuxnet attack crossed an air gap exactly this way.",
+          "card": "Stuxnet did it",
+          "card_style": "alert"
+        },
+        {
+          "say": "So an air gap is strong... but it's a control, not a guarantee.",
+          "show": "So an air gap is strong, but it's a control, not a guarantee.",
+          "card": "Control, not guarantee"
+        },
+        {
+          "say": "The lesson? Control removable media, scan everything that crosses... and keep monitoring the inside.",
+          "show": "The lesson: control removable media, scan everything that crosses, and keep monitoring the inside.",
+          "card": "Control the media",
+          "card_style": "answer"
+        },
+        {
+          "say": "Follow for more security tips.",
+          "show": "Follow for more security tips.",
+          "card": "Follow for more"
+        }
+      ],
+      "post": {
+        "title": "Is an air-gapped network safe? #Shorts",
+        "caption": "An air gap removes the network connection, not the people. USB drives, maintenance laptops and updates can carry malware across, as Stuxnet showed. Control removable media and keep monitoring.",
+        "hashtags": [
+          "#CyberSecurity",
+          "#OTSecurity",
+          "#Stuxnet",
+          "#AirGap",
+          "#InfoSec",
+          "#Shorts"
+        ]
+      }
+    },
+    {
+      "id": "D4-R08",
+      "status": "ready",
+      "series": "CISSP · Domain 4",
+      "topic": "Hidden SSID and MAC filtering",
+      "format": "scenario",
+      "source": "D4_L11_Wireless_Cellular_Satellite_script.md",
+      "hook": "Hidden Wi-Fi name = secure?",
+      "segments": [
+        {
+          "say": "A manager wants to secure the office Wi-Fi. The plan? Hide the network name, and filter by mac address.",
+          "show": "A manager wants to secure the office Wi-Fi. The plan: hide the network name and filter by MAC address.",
+          "card": "Hide SSID + MAC filter?"
+        },
+        {
+          "say": "Both are easily bypassed by anyone with basic tools.",
+          "show": "Both are easily bypassed by anyone with basic tools.",
+          "card": "Easily bypassed",
+          "card_style": "alert"
+        },
+        {
+          "say": "They're weak obstacles... not real authentication or encryption.",
+          "show": "They're weak obstacles, not real authentication or encryption.",
+          "card": "Not authentication",
+          "card_style": "alert"
+        },
+        {
+          "say": "A shared passphrase has a problem too. Former staff keep knowing it.",
+          "show": "A shared passphrase has a problem too: former staff keep knowing it.",
+          "card": "Shared key leaks"
+        },
+        {
+          "say": "The strong answer is W P A three... or enterprise mode with eight oh two dot one X, where every user logs in with their own credentials.",
+          "show": "The strong answer is WPA3, or enterprise mode with 802.1X, where every user logs in with their own credentials.",
+          "card": "WPA3 / Enterprise",
+          "card_style": "answer"
+        },
+        {
+          "say": "And devices must validate the server certificate... or an evil twin can collect passwords.",
+          "show": "And devices must validate the server certificate, or an evil twin can collect passwords.",
+          "card": "Validate the certificate"
+        },
+        {
+          "say": "Follow for more C I S S P prep.",
+          "show": "Follow for more CISSP prep.",
+          "card": "Follow for more"
+        }
+      ],
+      "post": {
+        "title": "Does hiding your Wi-Fi name secure it? #Shorts",
+        "caption": "Hiding the SSID and MAC filtering are weak obstacles, not real security. The CISSP answer is WPA3, or enterprise mode with 802.1X and proper certificate validation.",
+        "hashtags": [
+          "#CISSP",
+          "#CISSPExam",
+          "#WiFiSecurity",
+          "#WPA3",
+          "#CyberSecurity",
+          "#Shorts"
+        ]
+      }
+    },
+    {
+      "id": "C-R23",
+      "status": "ready",
+      "series": "CISSP Mindset",
+      "topic": "Never click through a trust warning",
+      "format": "tips",
+      "source": "Nishant's Domain 4 lessons (D4_L06 certificate validation switched off, SSH host key warnings; D4_L13 EAP server certificate validation and evil twins)",
+      "hook": "That warning you always click past?",
+      "segments": [
+        {
+          "say": "Encryption without trust is not enough. Every secure connection has to answer one question... who am I really talking to?",
+          "show": "Encryption without trust is not enough. Every secure connection has to answer one question: who am I really talking to?",
+          "card": "Who am I talking to?"
+        },
+        {
+          "say": "Mistake one. Switching off certificate validation in a script... just to make an error go away.",
+          "show": "Mistake one: switching off certificate validation in a script, just to make an error go away.",
+          "card": "Validation off",
+          "card_style": "alert"
+        },
+        {
+          "say": "That opens the door to on-path attacks.",
+          "show": "That opens the door to on-path attacks.",
+          "card": "On-path attack",
+          "card_style": "alert"
+        },
+        {
+          "say": "Mistake two. Clicking through an S S H host key warning. It can mean someone is sitting in the middle.",
+          "show": "Mistake two: clicking through an SSH host key warning. It can mean someone is sitting in the middle.",
+          "card": "Key changed? Stop.",
+          "card_style": "alert"
+        },
+        {
+          "say": "Mistake three. Wi-Fi clients that don't validate the server certificate... so an evil twin can collect passwords.",
+          "show": "Mistake three: Wi-Fi clients that don't validate the server certificate, so an evil twin can collect passwords.",
+          "card": "Evil twin",
+          "card_style": "alert"
+        },
+        {
+          "say": "The mindset? A trust warning is a security event... not an annoyance.",
+          "show": "The mindset: a trust warning is a security event, not an annoyance.",
+          "card": "Treat it as an event",
+          "card_style": "answer"
+        },
+        {
+          "say": "Follow for more C I S S P prep.",
+          "show": "Follow for more CISSP prep.",
+          "card": "Follow for more"
+        }
+      ],
+      "post": {
+        "title": "Stop clicking past this warning #Shorts",
+        "caption": "Disabled certificate validation, ignored SSH host key warnings and Wi-Fi clients that don't check the server certificate all answer 'who am I talking to?' wrongly. Treat trust warnings as security events.",
+        "hashtags": [
+          "#CISSP",
+          "#CyberSecurity",
+          "#TLS",
+          "#SSH",
+          "#InfoSec",
+          "#Shorts"
+        ]
+      }
+    },
+    {
+      "id": "D4-R09",
+      "status": "ready",
+      "series": "CISSP · Domain 4",
+      "topic": "802.1X roles",
+      "format": "quiz",
+      "source": "D4_L13_NAC_Network_Operations_script.md",
+      "hook": "Who controls the port in 802.1X?",
+      "quiz": {
+        "question": "In 802.1X, which role controls the port?",
+        "options": [
+          "Supplicant",
+          "Authenticator",
+          "Authentication server",
+          "Certificate authority"
+        ],
+        "answer": 1,
+        "reveal": 2
+      },
+      "segments": [
+        {
+          "say": "In eight oh two dot one X, which role controls the network port?",
+          "show": "In 802.1X, which role controls the network port?"
+        },
+        {
+          "say": "A, the supplicant. B, the authenticator. C, the authentication server. Or D, the certificate authority. Lock in your answer.",
+          "show": "A) Supplicant  B) Authenticator  C) Authentication server  D) Certificate authority. Lock in your answer."
+        },
+        {
+          "say": "It's B. The authenticator... the switch or wireless access point... controls the port.",
+          "show": "It's B. The authenticator, the switch or wireless access point, controls the port.",
+          "card": "Authenticator = the port",
+          "card_style": "answer"
+        },
+        {
+          "say": "The supplicant is the device asking to join.",
+          "show": "The supplicant is the device asking to join.",
+          "card": "Supplicant = device"
+        },
+        {
+          "say": "And the authentication server, usually radius, checks the credentials and makes the decision.",
+          "show": "And the authentication server, usually RADIUS, checks the credentials and makes the decision.",
+          "card": "Server = decision"
+        },
+        {
+          "say": "Until it succeeds, the port only allows authentication traffic. Nothing else gets through.",
+          "show": "Until it succeeds, the port only allows authentication traffic. Nothing else gets through.",
+          "card": "Auth traffic only",
+          "card_style": "alert"
+        },
+        {
+          "say": "Follow for more C I S S P prep.",
+          "show": "Follow for more CISSP prep.",
+          "card": "Follow for more"
+        }
+      ],
+      "post": {
+        "title": "802.1X: who controls the port? #Shorts",
+        "caption": "In 802.1X the supplicant asks to join, the authenticator (switch or access point) controls the port, and the authentication server, usually RADIUS, makes the decision.",
+        "hashtags": [
+          "#CISSP",
+          "#CISSPExam",
+          "#NetworkSecurity",
+          "#NAC",
+          "#CyberSecurity",
+          "#Shorts"
+        ]
+      }
     }
   ]
 }
