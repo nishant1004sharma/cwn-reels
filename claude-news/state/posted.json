@@ -1837,6 +1837,49 @@
    "voice": "edge-tts:en-US-AndrewMultilingualNeural",
    "title": "Patched. Attacked within hours.",
    "typefully_draft_id": null
+  },
+  {
+   "story_key": "us-cyber-command-two-networks-breach-nbc-2026-12",
+   "id": "2026-12-11-pm-01",
+   "date": "2026-12-11",
+   "slot": "2026-12-11T17:00:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "Two Cyber Command networks. Reportedly hit.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "explainer-clickfix-hijacked-ai-coding-agent",
+   "id": "2026-12-11-pm-02",
+   "date": "2026-12-11",
+   "slot": "2026-12-11T20:00:00",
+   "kind": "diagram",
+   "networks": [
+    "instagram",
+    "youtube",
+    "x"
+   ],
+   "voice": null,
+   "title": "ClickFix → Hijacked AI Agent",
+   "typefully_draft_id": 12580919
+  },
+  {
+   "story_key": "CVE-2026-147577",
+   "id": "2026-12-11-pm-03",
+   "date": "2026-12-11",
+   "slot": "2026-12-11T21:00:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "No login needed. FortiManager exploited.",
+   "typefully_draft_id": null
   }
  ]
 }
