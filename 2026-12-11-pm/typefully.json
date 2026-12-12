@@ -1,0 +1,26 @@
+{
+  "run": "2026-12-11-pm",
+  "scheduled": {
+    "2026-12-11-pm-02": {
+      "draft_id": 12580919,
+      "at": "2026-12-11T20:00:00+08:00",
+      "networks": [
+        "x"
+      ]
+    }
+  },
+  "skipped": {
+    "2026-12-11-pm-01": "not marked for X",
+    "2026-12-11-pm-03": "not marked for X"
+  },
+  "errors": {},
+  "social_set": 351179,
+  "networks": [
+    "x"
+  ],
+  "quota_before": {
+    "used": 3,
+    "remaining": 7,
+    "resets_at": "2027-01-01T00:00:00+08:00"
+  }
+}
