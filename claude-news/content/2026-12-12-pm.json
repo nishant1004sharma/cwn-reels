@@ -1,0 +1,153 @@
+{
+ "date": "2026-12-12",
+ "run": "pm",
+ "items": [
+  {
+   "id": "2026-12-12-pm-01",
+   "kind": "reel",
+   "category": "SUPPLY CHAIN",
+   "slot": "2026-12-12T17:00:00",
+   "story_key": "github-may-breach-4300-repos-customer-data-2026-12",
+   "send_to": "whoever approves your VS Code extensions",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+     "date": "2026-12-11"
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/github-breach-enterprise-customer-data-4300-repositories",
+     "date": "2026-12-11"
+    }
+   ],
+   "take": "Auto-updating extensions are unreviewed code running with a developer's tokens. I'd keep an extension allowlist and treat every dev laptop as a privileged machine, because it is one.",
+   "reel": {
+    "series": "Breach of the Day",
+    "hook": "4,300 repos. One auto-updated extension.",
+    "segments": [
+     {
+      "say": "Forty-three hundred GitHub repos. One auto-updated extension.",
+      "show": "GitHub now says about 4,300 of its internal repositories were copied in the May breach.",
+      "card": "4,300|internal GitHub repos copied",
+      "card_style": "stat"
+     },
+     {
+      "say": "A poisoned extension update hit a GitHub employee's laptop and stole a token.",
+      "show": "A malicious Nx Console 18.95.0 build auto-updated on an employee's laptop on 18 May and stole a GitHub CLI token.",
+      "card": "Auto-update → stolen token",
+      "card_style": "alert"
+     },
+     {
+      "say": "GitHub now says some customer names and business contacts were inside.",
+      "show": "Dec 10 update: some repos held customer admin and support data, incl. names and business contacts. GitHub: no data hosted in customer enterprises, orgs or repos was hit.",
+      "card": "Customer names · business contacts",
+      "card_style": "fact"
+     },
+     {
+      "say": "Allowlist your extensions. Installed that version? Rotate every credential on that machine.",
+      "show": "My take: auto-updating extensions run with your developers' tokens. Keep an allowlist. Installed Nx Console 18.95.0? Rotate every credential on that machine.",
+      "card": "Allowlist extensions. Rotate.",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever approves your VS Code extensions.",
+      "show": "Send this to whoever approves your VS Code extensions.",
+      "card": "↗ Send this to whoever approves your VS Code extensions"
+     }
+    ]
+   },
+   "x_text": "GitHub / Nx Console: GitHub now says about 4,300 internal repos were copied in its May breach (up from ~3,800); some held enterprise customer names and business contacts. Entry: a malicious VS Code extension update on an employee laptop.\n\n#SupplyChain #CyberSecurity",
+   "ig_caption": "4,300 repos. One auto-updated extension. 🧩\n\nWhat The Hacker News and The Next Web reported (11 Dec):\n→ GitHub now says about 4,300 internal repositories were copied in its May 2026 breach, around 500 more than first reported\n→ Entry point: a malicious build of the Nx Console VS Code extension (18.95.0) auto-updated on a GitHub employee's laptop on 18 May and stole a GitHub CLI token\n→ Some copied repos held customer-provided operational data (account setup, support, administration), including names and business contact details\n→ GitHub: \"No data hosted within customer enterprises, organizations, or repositories was impacted\"\n→ One repo held the GitHub Enterprise Server update-signing key; GitHub replaced it in May and reports no misuse\n\nMy take: Auto-updating extensions are unreviewed code running with a developer's tokens. I'd keep an extension allowlist and treat every dev laptop as a privileged machine, because it is one.\n\nWhat to do: if anyone installed Nx Console 18.95.0, rotate every credential reachable from that machine. GitHub Enterprise Server admins who haven't finished the signing-key rotation from May should do it now.\n\nSend this to whoever approves your VS Code extensions 👇\n\nDoes your team control which IDE extensions developers can install?\n\nSource: The Hacker News and The Next Web, 11 Dec 2026\n\n#GitHub #SupplyChainAttack #VSCode #DevSecOps #DataBreach #CyberSecurity"
+  },
+  {
+   "id": "2026-12-12-pm-02",
+   "kind": "carousel",
+   "category": "AGENTIC AI",
+   "slot": "2026-12-12T20:00:00",
+   "story_key": "gitlab-19-2-hidden-ai-agent-instructions-2026-12",
+   "send_to": "whoever runs your self-hosted GitLab",
+   "sources": [
+    {
+     "name": "GBHackers",
+     "url": "https://gbhackers.com/gitlab-19-2-adds-hidden-prompt-injection-instructions/",
+     "date": "2026-12-11"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/gitlab-faces-criticism-over-hidden-ai-agent-instructions",
+     "date": "2026-12-11"
+    }
+   ],
+   "take": "Helpful or not, hidden instructions for agents are prompt injection. I'd treat every page an agent reads as untrusted input and put anything that runs, installs or writes behind a human click.",
+   "cover": {
+    "hook": "Your GitLab pages now carry hidden instructions for AI agents. You didn't write them.",
+    "sub": "GitLab 19.2 adds a hidden \"AI Context\" block to work item pages (GBHackers, SC Media, 11 Dec)."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "What's hidden",
+     "body": "A block labelled \"GitLab AI Context\" sits in the HTML of work item pages. CSS hides it from people, but tools that extract page text can read it. It tells agents to check repo guidance and describes GitLab's CLI as required tooling."
+    },
+    {
+     "type": "point",
+     "title": "Why people are upset",
+     "body": "It ships by default on self-managed instances and stays when GitLab Duo is disabled. The researcher found no instance-wide switch to turn it off. It links to a README on GitLab.com that can change without any change on your instance."
+    },
+    {
+     "type": "stat",
+     "big": "19.2",
+     "label": "the GitLab version that started adding hidden agent text to issues",
+     "note": "GitLab has since softened the wording; SC Media says the prompt remains active"
+    },
+    {
+     "type": "actions",
+     "title": "Lock down your agents",
+     "items": [
+      "Require approval before agents run shell commands or install software",
+      "Require approval before agents write to repositories",
+      "Treat text an agent reads from a page as data, not orders",
+      "Block outbound requests from agent workflows that only need internal access"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "Helpful or not, hidden instructions for agents are prompt injection. I'd treat every page an agent reads as untrusted input and put anything that runs, installs or writes behind a human click."
+    }
+   ],
+   "question": "Do your coding agents need a human click before running a shell command?",
+   "x_text": "GitLab 19.2 adds a hidden \"GitLab AI Context\" block to work item pages: invisible to people, readable by AI coding agents, on by default on self-managed instances, no instance-wide opt-out found. Treat what agents read as data, not orders.\n\n#PromptInjection #AISecurity",
+   "ig_caption": "Your GitLab pages now carry hidden instructions for AI agents. You didn't write them. 🤖\n\nWhat GBHackers and SC Media reported (11 Dec):\n→ Since version 19.2, GitLab adds a hidden \"GitLab AI Context\" block to work item pages. CSS hides it from people; tools that extract page text can still read it\n→ It tells coding agents to consult repository guidance and describes GitLab's CLI (glab) as required tooling\n→ It ships by default on self-managed instances, even with GitLab Duo disabled, and researcher Mubelotix found no instance-wide setting to turn it off\n→ It links to a README on GitLab.com at its current revision, so its contents can change without any change on your instance\n→ After the backlash GitLab revised the wording; SC Media says the prompt remains active. GBHackers notes the block alone installs nothing and runs no commands\n\nMy take: Helpful or not, hidden instructions for agents are prompt injection. I'd treat every page an agent reads as untrusted input and put anything that runs, installs or writes behind a human click.\n\nWhat to do: require explicit approval for shell commands, installs and repo writes by coding agents, restrict outbound requests from workflows that only need internal access, and treat retrieved page content as data, not authorization.\n\nSend this to whoever runs your self-hosted GitLab 👇\n\nDo your coding agents need a human click before running a shell command?\n\nSource: GBHackers and SC Media, 11 Dec 2026\n\n#GitLab #PromptInjection #AIAgents #AISecurity #DevSecOps #CyberSecurity"
+  },
+  {
+   "id": "2026-12-12-pm-03",
+   "kind": "diagram",
+   "category": "PATCH NOW",
+   "slot": "2026-12-12T21:00:00",
+   "story_key": "CVE-2026-140097",
+   "send_to": "whoever runs your frontend dev servers",
+   "sources": [
+    {
+     "name": "SecurityOnline",
+     "url": "https://securityonline.info/cve-2026-140097-vite-dev-server-rce-exploited/",
+     "date": "2026-12-11"
+    },
+    {
+     "name": "HOL",
+     "url": "https://hol.org/blog/cve-2026-140097-vite-dev-server-rce",
+     "date": "2026-12-11"
+    }
+   ],
+   "take": "A dev server is not \"just dev\": it can read your .env files and tokens. I'd find every Vite server started on the network, patch it, and rotate its secrets, because a patch doesn't undo a file read.",
+   "x_text": "Vite CVE-2026-140097 (CVSS 9.1): Unit 42 reports in-the-wild exploitation of network-exposed Vite dev servers. No login needed to read files and run commands. Fixed in 6.4.6, 7.3.8, 8.1.7, 8.2.5, 8.3.7. Production builds not affected.\n\n#PatchNow #CyberSecurity",
+   "diagram": {
+    "title": "Vite Flaw: Exposed Dev Server",
+    "html": "claude-news/diagrams/2026-12-12-pm-03.html",
+    "seconds": 8
+   },
+   "ig_caption": "Your dev server is on the network. So is the attacker. 🛠️\n\nHow the diagram works (SecurityOnline and HOL, 11 Dec):\n→ Normal: Vite's dev server binds to localhost by default, so only the developer's own machine can reach it\n→ The risk: start it with --host or server.host and it's reachable from the network\n→ On unpatched versions, one crafted request from someone with no login and no user click can read local files and run OS commands in the dev server's Node.js process (CVE-2026-140097, CVSS 9.1)\n→ Palo Alto Networks Unit 42 reported in-the-wild exploitation on 10 Dec: a loader and an in-memory implant on hit machines\n→ Production builds are not affected\n\nMy take: A dev server is not \"just dev\": it can read your .env files and tokens. I'd find every Vite server started on the network, patch it, and rotate its secrets, because a patch doesn't undo a file read.\n\nDefences:\n① Update to Vite 6.4.6, 7.3.8, 8.1.7, 8.2.5 or 8.3.7 (vite-plus 1.5.1). Vite 4 and 5 must move to a fixed line\n② Can't patch yet? Drop --host and bind to localhost only\n③ Was it reachable? Rotate the secrets it could read (.env files, CI and shell tokens)\n④ Hunt for Unit 42's published indicators in your logs\n\nSend this to whoever runs your frontend dev servers 👇\n\nDo you know which of your dev servers are reachable from the network right now?\n\nSource: SecurityOnline and HOL, 11 Dec 2026 (citing Unit 42)\n\n#Vite #PatchNow #JavaScript #DevSecOps #WebSecurity #CyberSecurity"
+  }
+ ]
+}

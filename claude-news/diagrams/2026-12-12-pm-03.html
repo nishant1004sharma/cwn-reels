@@ -1,0 +1,108 @@
+<!doctype html>
+<!--
+  Animated explainer template (kind "diagram"). Copy to claude-news/diagrams/<item id>.html and edit.
+  Canvas 1080x1350 (4:5). Clean white background, dark text, coloured outlines only.
+  Animated pieces (all loop every 2 s so the video loops seamlessly):
+    path.flow   blue dashed arrow      path.flowG  green dashed arrow
+    path.flowR  red dashed arrow, faster (the attack / bad path)
+    .pulse      gentle scale pulse     .blink      fading text
+  Keep text >= 20px, max ~12 boxes, one idea per panel.
+-->
+<html><head><meta charset="utf-8">
+<style>
+  @font-face{font-family:Inter;font-weight:400 500;src:url('../../render/fonts/Inter-Medium.otf')}
+  @font-face{font-family:Inter;font-weight:600 900;src:url('../../render/fonts/Inter-SemiBold.otf')}
+  @font-face{font-family:'Inter Display';font-weight:700 900;src:url('../../render/fonts/InterDisplay-Bold.otf')}
+  :root{--ink:#111827;--muted:#4b5563;--blue:#2563eb;--green:#059669;--red:#dc2626;--line:#d1d5db}
+  html,body{margin:0;padding:0;background:#fff}
+  body{width:1080px;height:1350px;overflow:hidden}
+  svg{position:absolute;inset:0}
+  text{font-family:Inter,sans-serif;fill:var(--ink)}
+  .brand{font-size:22px;font-weight:800;letter-spacing:3px;fill:var(--blue)}
+  .title{font-family:'Inter Display',Inter,sans-serif;font-size:64px;font-weight:800}
+  .sub{font-size:28px;fill:var(--muted)}
+  .panelT{font-size:32px;font-weight:800}
+  .lbl{font-size:26px;font-weight:700;text-anchor:middle}
+  .small{font-size:21px;fill:var(--muted);text-anchor:middle}
+  .box{fill:#fff;stroke:#9ca3af;stroke-width:2.5}
+  .boxB{fill:#eff6ff;stroke:var(--blue);stroke-width:3}
+  .boxG{fill:#ecfdf5;stroke:var(--green);stroke-width:3}
+  .boxR{fill:#fef2f2;stroke:var(--red);stroke-width:3}
+  .flow,.flowG,.flowR{fill:none;stroke-width:4;stroke-dasharray:14 12;animation:dash 1s linear infinite}
+  .flow{stroke:var(--blue)} .flowG{stroke:var(--green)}
+  .flowR{stroke:var(--red);stroke-width:5;animation-duration:.5s}
+  @keyframes dash{from{stroke-dashoffset:26}to{stroke-dashoffset:0}}
+  .blink{animation:blink 1s ease-in-out infinite}
+  @keyframes blink{0%,100%{opacity:1}50%{opacity:.4}}
+  .pulse{animation:pulse 2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+  @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.03)}}
+</style></head>
+<body>
+<svg width="1080" height="1350" viewBox="0 0 1080 1350">
+  <defs>
+    <marker id="aB" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0L10,5L0,10z" fill="#2563eb"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0L10,5L0,10z" fill="#059669"/></marker>
+    <marker id="aR" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0L10,5L0,10z" fill="#dc2626"/></marker>
+  </defs>
+
+  <text class="brand" x="60" y="70">THE CYBER INTELLECT · PATCH NOW</text>
+  <text class="title" x="60" y="148">Vite Flaw: Exposed Dev Server</text>
+  <text class="sub" x="60" y="194">CVE-2026-140097 · CVSS 9.1 · exploited in the wild (Unit 42)</text>
+
+  <!-- Panel 1: default -->
+  <rect x="40" y="230" width="1000" height="330" rx="26" fill="#f9fafb" stroke="#059669" stroke-width="2.5"/>
+  <text class="panelT" x="70" y="282" style="fill:#059669">✓ Default: localhost only</text>
+
+  <rect class="box" x="70" y="320" width="200" height="120" rx="18"/>
+  <text class="lbl" x="170" y="370">Developer</text>
+  <text class="small" x="170" y="402">own machine</text>
+
+  <rect class="boxB" x="380" y="310" width="300" height="140" rx="20"/>
+  <text class="lbl" x="530" y="362">Vite dev server</text>
+  <text class="small" x="530" y="396">bound to</text><text class="small" x="530" y="421">localhost</text>
+
+  <rect class="boxG" x="790" y="320" width="220" height="120" rx="18"/>
+  <text class="lbl" x="900" y="372" style="fill:#059669">Only you</text>
+  <text class="small" x="900" y="404">can reach it</text>
+
+  <path class="flow" d="M270,380 L370,380" marker-end="url(#aB)"/>
+  <path class="flowG" d="M680,380 L780,380" marker-end="url(#aG)"/>
+  <text x="540" y="520" style="font-size:24px;font-weight:700;text-anchor:middle;fill:#059669">Not on the network = nothing to attack</text>
+
+  <!-- Panel 2: exposed + unpatched -->
+  <rect x="40" y="590" width="1000" height="420" rx="26" fill="#f9fafb" stroke="#dc2626" stroke-width="2.5"/>
+  <text class="panelT" x="70" y="642" style="fill:#dc2626">✗ Exposed + unpatched</text>
+
+  <rect class="boxR" x="70" y="680" width="200" height="140" rx="18"/>
+  <text class="lbl" x="170" y="730" style="fill:#dc2626">Attacker</text>
+  <text class="small" x="170" y="764">no login,</text><text class="small" x="170" y="790">no user click</text>
+
+  <g class="pulse">
+    <rect class="boxR" x="380" y="670" width="300" height="160" rx="20"/>
+    <text class="lbl" x="530" y="722">Vite dev server</text>
+    <text class="small" x="530" y="756">open to the network</text>
+    <text class="small blink" x="530" y="796" style="fill:#dc2626;font-weight:800">one crafted request</text>
+  </g>
+
+  <rect class="boxR" x="790" y="680" width="220" height="140" rx="18"/>
+  <text class="lbl" x="900" y="728" style="fill:#dc2626">Reads files</text>
+  <text class="lbl" x="900" y="760" style="fill:#dc2626">+ runs code</text>
+  <text class="small" x="900" y="794">.env, tokens</text>
+
+  <path class="flowR" d="M270,750 L370,750" marker-end="url(#aR)"/>
+  <path class="flowR" d="M680,750 L780,750" marker-end="url(#aR)"/>
+  <text x="540" y="890" style="font-size:24px;font-weight:700;text-anchor:middle;fill:#dc2626">Only when started with --host / server.host</text>
+  <text x="540" y="935" style="font-size:22px;text-anchor:middle;fill:#4b5563">Unit 42 (10 Dec): loader + in-memory implant on hit machines</text>
+  <text x="540" y="972" style="font-size:22px;text-anchor:middle;fill:#4b5563">Production builds are not affected</text>
+
+  <!-- Defences -->
+  <rect x="40" y="1040" width="1000" height="240" rx="26" fill="#eff6ff" stroke="#2563eb" stroke-width="2.5"/>
+  <text class="panelT" x="70" y="1090" style="fill:#2563eb;font-size:30px">Defences</text>
+  <text x="70" y="1135" style="font-size:25px">① Update: Vite 6.4.6 · 7.3.8 · 8.1.7 · 8.2.5 · 8.3.7</text>
+  <text x="70" y="1172" style="font-size:25px">② Can't patch yet? Bind to localhost only</text>
+  <text x="70" y="1209" style="font-size:25px">③ Was it reachable? Rotate .env secrets + tokens</text>
+  <text x="70" y="1246" style="font-size:25px">④ Hunt for Unit 42's indicators in your logs</text>
+
+  <text x="540" y="1322" style="font-size:24px;font-weight:800;text-anchor:middle">↗ Send this to whoever runs your frontend dev servers</text>
+</svg>
+</body></html>
