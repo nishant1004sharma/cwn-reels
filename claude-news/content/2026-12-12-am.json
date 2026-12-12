@@ -118,7 +118,7 @@
   },
   {
    "id": "2026-12-12-am-03",
-   "kind": "reel",
+   "kind": "diagram",
    "category": "ZERO-DAY",
    "slot": "2026-12-12T12:00:00",
    "story_key": "CVE-2026-105519",
@@ -136,43 +136,13 @@
     }
    ],
    "take": "If you patched NemesIIS this week, you're not done: this is a separate IIS fix. I'd install it, actually restart, and rotate machine keys on any server that may already be compromised.",
-   "reel": {
-    "series": "Zero-Day Alert",
-    "hook": "Exploited. CISA deadline: three days.",
-    "segments": [
-     {
-      "say": "Exploited I I S zero day. CISA gave agencies three days.",
-      "show": "CVE-2026-105519, CVSS 8.1: Microsoft says it's aware of active exploitation. CISA added it to KEV on 10 Dec, due 13 Dec.",
-      "card": "KEV · due 13 Dec",
-      "card_style": "alert"
-     },
-     {
-      "say": "One crafted request gets past access restrictions. No login.",
-      "show": "A path-equivalence flaw in IIS lets an unauthenticated attacker bypass access restrictions with a crafted request.",
-      "card": "No login · access rules bypassed",
-      "card_style": "fact"
-     },
-     {
-      "say": "It hits apps using A S P dot NET Forms authentication.",
-      "show": "Only apps using ASP.NET Forms authentication with configuration-based access restrictions are affected. Censys sees ~72,000 IIS hosts showing a Forms-auth login.",
-      "card": "~72,000|IIS hosts show a Forms-auth login",
-      "card_style": "stat"
-     },
-     {
-      "say": "Patched NemesIIS? This is a separate fix. Install it and restart.",
-      "show": "My take: the NemesIIS patch doesn't cover this. Install the out-of-band update, restart, rotate machine keys if compromised.",
-      "card": "Patch · restart · rotate keys",
-      "card_style": "answer"
-     },
-     {
-      "say": "Send this to the person who patches your I I S servers.",
-      "show": "Send this to the person who patches your IIS servers.",
-      "card": "↗ Send this to the person who patches your IIS servers"
-     }
-    ]
-   },
    "x_text": "IIS zero-day CVE-2026-105519 (CVSS 8.1): exploited path-equivalence flaw lets unauthenticated attackers bypass access restrictions in apps using ASP.NET Forms auth. Out-of-band patch out; CISA KEV deadline 13 Dec. Separate from NemesIIS.\n\n#ZeroDay #CyberSecurity",
-   "ig_caption": "Exploited. CISA deadline: three days. 🚨\n\nWhat Tenable (10 Dec) and Help Net Security (11 Dec) reported:\n→ CVE-2026-105519, CVSS 8.1: a path-equivalence flaw in Microsoft IIS lets an unauthenticated attacker bypass application access restrictions with a crafted request\n→ Microsoft lists it as exploited and publicly disclosed and shipped an out-of-band update on 10 Dec\n→ It affects apps using ASP.NET Forms authentication with configuration-based access restrictions; Censys sees about 72,000 IIS hosts showing a Forms-auth login (that alone doesn't confirm a host is vulnerable)\n→ CISA added it to KEV on 10 Dec with a 13 Dec deadline for federal agencies\n→ Tenable: it's separate from NemesIIS (CVE-2026-142748), patched on 8 Dec. Kevin Beaumont advises installing this update too to fully protect IIS\n\nMy take: If you patched NemesIIS this week, you're not done: this is a separate IIS fix. I'd install it, actually restart, and rotate machine keys on any server that may already be compromised.\n\nWhat to do: install Microsoft's out-of-band update for your Windows version (Microsoft says systems aren't protected until they restart, except hotpatch packages). An Azure Front Door WAF rule is only a stopgap. If a server may be compromised, rotate exposed machine keys, knowing that alone doesn't remove attacker access.\n\nSend this to the person who patches your IIS servers 👇\n\nDid your team restart after this week's IIS patches, or just install them?\n\nSource: Tenable, 10 Dec 2026; Help Net Security, 11 Dec 2026\n\n#ZeroDay #IIS #Microsoft #PatchNow #CISAKEV #CyberSecurity"
+   "ig_caption": "IIS zero-day: how the side door works (and how to shut it) 🚪\n\nStep by step, from Tenable (10 Dec) and Help Net Security (11 Dec):\n→ Normal: a visitor asks for a protected page. The IIS access rule matches and sends them to the login page\n→ Unpatched: CVE-2026-105519 (CVSS 8.1) is a path-equivalence flaw. A crafted request asks for the same page spelled differently, the rule doesn't match, and no login is needed\n→ Who's exposed: apps using ASP.NET Forms authentication with configuration-based access restrictions. Censys sees about 72,000 IIS hosts showing a Forms-auth login (that alone doesn't confirm a host is vulnerable)\n→ Microsoft lists it as exploited and shipped an out-of-band update on 10 Dec. CISA added it to KEV with a 13 Dec deadline for federal agencies\n→ Tenable: it's separate from NemesIIS (CVE-2026-142748), patched on 8 Dec\n\nMy take: If you patched NemesIIS this week, you're not done: this is a separate IIS fix. I'd install it, actually restart, and rotate machine keys on any server that may already be compromised.\n\nDefences: install Microsoft's out-of-band update for your Windows version and restart (Microsoft says systems aren't protected until they restart, except hotpatch packages). An Azure Front Door WAF rule is only a stopgap. If a server may be compromised, rotate exposed machine keys and investigate, because rotation alone doesn't remove attacker access.\n\nSend this to the person who patches your IIS servers 👇\n\nDid your team restart after this week's IIS patches, or just install them?\n\nSource: Tenable, 10 Dec 2026; Help Net Security, 11 Dec 2026\n\n#ZeroDay #IIS #Microsoft #PatchNow #CISAKEV #CyberSecurity",
+   "diagram": {
+    "title": "IIS Zero-Day: Side Door",
+    "html": "claude-news/diagrams/2026-12-12-am-03.html",
+    "seconds": 8
+   }
   }
  ]
 }

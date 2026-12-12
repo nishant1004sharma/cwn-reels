@@ -1773,13 +1773,13 @@
    "id": "2026-12-12-am-03",
    "date": "2026-12-12",
    "slot": "2026-12-12T12:00:00",
-   "kind": "reel",
+   "kind": "diagram",
    "networks": [
     "instagram",
     "youtube"
    ],
-   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
-   "title": "Exploited. CISA deadline: three days.",
+   "voice": null,
+   "title": "IIS Zero-Day: Side Door",
    "typefully_draft_id": null
   }
  ]

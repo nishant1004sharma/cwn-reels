@@ -141,9 +141,12 @@ def main(path):
                     probs.append(f"{i}: segment {n} 'say' reads a CVE id aloud; keep CVE ids in 'show'/'card' only")
     kinds = [it.get("kind") for it in items]
     if len(items) > 3:
-        probs.append(f"a run is now 3 items (2 reels + 1 carousel or diagram), got {len(items)}")
-    if len(items) == 3 and (kinds.count("reel") != 2 or kinds.count("carousel") + kinds.count("diagram") != 1):
-        probs.append(f"a full run is 2 reels + 1 carousel (or 1 diagram), got {kinds}")
+        probs.append(f"a run is now 3 items, got {len(items)}")
+    # Since 12 Dec 2026 the exploited flaw is an animated attack-and-defence diagram, so a full run is
+    # 1 reel + 1 carousel + 1 diagram, or 2 reels + 1 carousel or diagram when there's no flaw diagram.
+    if len(items) == 3 and (kinds.count("reel") < 1 or kinds.count("carousel") > 1 or kinds.count("diagram") > 1
+                            or kinds.count("reel") + kinds.count("carousel") + kinds.count("diagram") != 3):
+        probs.append(f"a full run is 1-2 reels + at most 1 carousel + at most 1 diagram, got {kinds}")
     li = [it for it in items if it.get("linkedin")]
     if len(li) > 1:
         probs.append("at most 1 LinkedIn item per run")
