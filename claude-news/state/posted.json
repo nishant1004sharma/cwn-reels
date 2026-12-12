@@ -1781,6 +1781,48 @@
    "voice": null,
    "title": "IIS Zero-Day: Side Door",
    "typefully_draft_id": null
+  },
+  {
+   "story_key": "github-may-breach-4300-repos-customer-data-2026-12",
+   "id": "2026-12-12-pm-01",
+   "date": "2026-12-12",
+   "slot": "2026-12-12T17:00:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "4,300 repos. One auto-updated extension.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "gitlab-19-2-hidden-ai-agent-instructions-2026-12",
+   "id": "2026-12-12-pm-02",
+   "date": "2026-12-12",
+   "slot": "2026-12-12T20:00:00",
+   "kind": "carousel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "Your GitLab pages now carry hidden instructions for AI agents. You didn't write them.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "CVE-2026-140097",
+   "id": "2026-12-12-pm-03",
+   "date": "2026-12-12",
+   "slot": "2026-12-12T21:00:00",
+   "kind": "diagram",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "Vite Flaw: Exposed Dev Server",
+   "typefully_draft_id": null
   }
  ]
 }
