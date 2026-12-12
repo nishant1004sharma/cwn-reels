@@ -33,19 +33,19 @@
       "card_style": "stat"
      },
      {
-      "say": "A U K firm says the hackers used an A I toolset called Artex.",
+      "say": "A U K firm says the hackers used an A I tool, Artex.",
       "show": "Infrawatch believes the attackers used Artex, an AI toolset that automates several stages of a break-in.",
       "card": "AI toolset: Artex",
       "card_style": "alert"
      },
      {
-      "say": "Federal agencies, courts, states and cities. Web shells left behind.",
+      "say": "Agencies, courts, cities. Web shells left behind.",
       "show": "Per CNN: 7 federal agencies, federal courts, 10 state agencies, 45 municipal bodies. A web shell and a backup way back in.",
       "card": "7 federal · 10 state · 45 local",
       "card_style": "fact"
      },
      {
-      "say": "It began after a Microsoft fix shipped. Patch public servers first. Hunt for web shells.",
+      "say": "Patch public servers first. Then hunt for web shells.",
       "show": "My take: the gap between patch and attack is now hours. Patch internet-facing servers first, then hunt for web shells.",
       "card": "Patch fast. Hunt web shells.",
       "card_style": "answer"
