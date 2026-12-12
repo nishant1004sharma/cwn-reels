@@ -33,19 +33,19 @@
       "card_style": "stat"
      },
      {
-      "say": "A poisoned extension update hit a GitHub employee's laptop and stole a token.",
+      "say": "A poisoned extension update stole a GitHub employee's token.",
       "show": "A malicious Nx Console 18.95.0 build auto-updated on an employee's laptop on 18 May and stole a GitHub CLI token.",
       "card": "Auto-update → stolen token",
       "card_style": "alert"
      },
      {
-      "say": "GitHub now says some customer names and business contacts were inside.",
+      "say": "Some held customer names and business contacts.",
       "show": "Dec 10 update: some repos held customer admin and support data, incl. names and business contacts. GitHub: no data hosted in customer enterprises, orgs or repos was hit.",
       "card": "Customer names · business contacts",
       "card_style": "fact"
      },
      {
-      "say": "Allowlist your extensions. Installed that version? Rotate every credential on that machine.",
+      "say": "Allowlist extensions. Installed that version? Rotate everything on that machine.",
       "show": "My take: auto-updating extensions run with your developers' tokens. Keep an allowlist. Installed Nx Console 18.95.0? Rotate every credential on that machine.",
       "card": "Allowlist extensions. Rotate.",
       "card_style": "answer"
