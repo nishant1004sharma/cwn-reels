@@ -1,0 +1,148 @@
+{
+ "date": "2026-12-13",
+ "run": "am",
+ "items": [
+  {
+   "id": "2026-12-13-am-01",
+   "kind": "reel",
+   "category": "AI THREAT",
+   "slot": "2026-12-13T08:30:00",
+   "story_key": "infrawatch-artex-80-us-gov-websites-2026-12",
+   "send_to": "whoever patches your public web servers",
+   "sources": [
+    {
+     "name": "Quartz (citing CNN)",
+     "url": "https://qz.com/chinese-speaking-hackers-ai-breach-80-us-government-websites-121126",
+     "date": "2026-12-11"
+    },
+    {
+     "name": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/which-us-government-websites-chinese-speaking-hackers-breach-ai-80-sites-infrawatch",
+     "date": "2026-12-11"
+    }
+   ],
+   "take": "When attackers can use a fix within hours, monthly patching of internet-facing servers is too slow. I'd patch those first, within days, and hunt for web shells on anything that was left exposed.",
+   "reel": {
+    "series": "AI Attack Explained",
+    "hook": "80+ government websites. Hours.",
+    "segments": [
+     {
+      "say": "Eighty government websites. Breached in hours.",
+      "show": "UK firm Infrawatch says Chinese-speaking hackers breached more than 80 US government websites within hours.",
+      "card": "80+|US government websites, in hours",
+      "card_style": "stat"
+     },
+     {
+      "say": "A U K firm says the hackers used an A I toolset called Artex.",
+      "show": "Infrawatch believes the attackers used Artex, an AI toolset that automates several stages of a break-in.",
+      "card": "AI toolset: Artex",
+      "card_style": "alert"
+     },
+     {
+      "say": "Federal agencies, courts, states and cities. Web shells left behind.",
+      "show": "Per CNN: 7 federal agencies, federal courts, 10 state agencies, 45 municipal bodies. A web shell and a backup way back in.",
+      "card": "7 federal · 10 state · 45 local",
+      "card_style": "fact"
+     },
+     {
+      "say": "It began after a Microsoft fix shipped. Patch public servers first. Hunt for web shells.",
+      "show": "My take: the gap between patch and attack is now hours. Patch internet-facing servers first, then hunt for web shells.",
+      "card": "Patch fast. Hunt web shells.",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever patches your public web servers.",
+      "show": "Send this to whoever patches your public web servers.",
+      "card": "↗ Send this to whoever patches your public web servers"
+     }
+    ]
+   },
+   "x_text": "Infrawatch says Chinese-speaking hackers used an AI toolset it believes is Artex to breach 80+ US government websites in hours: federal agencies, courts, states and cities. Web shells installed. It began after a Microsoft fix on 8 Dec.\n\n#AISecurity #CyberSecurity",
+   "ig_caption": "80+ government websites. Breached in hours. 🤖\n\nWhat Quartz (citing CNN) and Nacionale reported (11 Dec):\n→ UK cyber firm Infrawatch says Chinese-speaking hackers broke into more than 80 US government websites within a matter of hours\n→ Per CNN: 7 federal agencies (3 with national-security roles), multiple federal courts, 10 state agencies and 45 municipal bodies\n→ Infrawatch believes they used Artex, an AI toolset that automates several stages of a break-in\n→ They installed a web shell and a backup way back in. CNN could not determine whether they went deeper\n→ It began after Microsoft disclosed a flaw in widely used software and shipped a fix on 8 Dec. Infrawatch shared its findings with CISA; the findings have not been independently confirmed\n\nMy take: When attackers can use a fix within hours, monthly patching of internet-facing servers is too slow. I'd patch those first, within days, and hunt for web shells on anything that was left exposed.\n\nWhat to do: patch internet-facing servers first, check them for web shells and unexpected new accounts or scheduled tasks, and watch CISA and Microsoft guidance.\n\nSend this to whoever patches your public web servers 👇\n\nHow many days does it take your team to patch an internet-facing server?\n\nSource: Quartz (citing CNN) and Nacionale, 11 Dec 2026\n\n#AISecurity #AIThreats #PatchManagement #WebShell #ThreatIntel #CyberSecurity"
+  },
+  {
+   "id": "2026-12-13-am-02",
+   "kind": "carousel",
+   "category": "BREACH",
+   "slot": "2026-12-13T10:00:00",
+   "story_key": "eve-online-fenris-account-data-breach-2026-12",
+   "send_to": "your friend who plays EVE Online",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+     "date": "2026-12-12"
+    }
+   ],
+   "take": "The real loss is the link between real names and characters, and nobody can rotate that. I'd keep service credentials off public-facing websites and alert on any use from an unexpected host.",
+   "cover": {
+    "hook": "EVE Online players: your separate characters may now be linked to your real name.",
+    "sub": "Fenris Creations says an attacker used a stolen internal credential to pull account data (BleepingComputer, 12 Dec)."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "What happened",
+     "body": "An attacker obtained an internal credential for the login service from one of Fenris Creations' websites on 5 Dec and used it to collect account information. Fenris found it on 9 Dec, revoked access and replaced the credential."
+    },
+    {
+     "type": "point",
+     "title": "What was taken",
+     "body": "Email addresses, usernames, character names, full names and dates of birth. Passwords and payment details were not exposed. Fenris says it has no evidence anyone accessed characters, assets or ISK."
+    },
+    {
+     "type": "stat",
+     "big": "4 days",
+     "label": "from the credential's first use (5 Dec) to discovery (9 Dec)",
+     "note": "Fenris has not said how many players are affected"
+    },
+    {
+     "type": "actions",
+     "title": "If you play EVE",
+     "items": [
+      "Turn on two-factor authentication for EVE and your email",
+      "Change any password you reused elsewhere",
+      "Expect phishing that uses your character names",
+      "Assume links between your characters are now known"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "The real loss is the link between real names and characters, and nobody can rotate that. I'd keep service credentials off public-facing websites and alert on any use from an unexpected host."
+    }
+   ],
+   "question": "Do you know every place your web apps store an internal service credential?",
+   "x_text": "EVE Online breach: Fenris Creations says an attacker used an internal login-service credential to collect emails, usernames, character names, full names and dates of birth. No passwords or payment data. Players' alts may now be linkable.\n\n#DataBreach #CyberSecurity",
+   "ig_caption": "EVE Online players: your separate characters may now be linked to your real name. 🎮\n\nWhat BleepingComputer reported (12 Dec):\n→ Fenris Creations (formerly CCP Games) says an attacker obtained an internal credential for its login service from one of its websites on 5 Dec\n→ It was used to collect email addresses, usernames, character names, full names and dates of birth\n→ Passwords and payment details were not exposed. Fenris says it has no evidence anyone accessed characters, assets or ISK\n→ Found on 9 Dec; access revoked, credential replaced, the Icelandic Data Protection Authority notified\n→ Fenris: if you keep characters separate, \"please assume those links are now known\"\n\nMy take: The real loss is the link between real names and characters, and nobody can rotate that. I'd keep service credentials off public-facing websites and alert on any use from an unexpected host.\n\nWhat to do: turn on two-factor authentication for EVE and your email, change any reused password, and expect phishing that uses your character names.\n\nSend this to your friend who plays EVE Online 👇\n\nDo you know every place your web apps store an internal service credential?\n\nSource: BleepingComputer, 12 Dec 2026\n\n#EVEOnline #DataBreach #GamingSecurity #Phishing #Privacy #CyberSecurity"
+  },
+  {
+   "id": "2026-12-13-am-03",
+   "kind": "diagram",
+   "category": "PATCH NOW",
+   "slot": "2026-12-13T12:00:00",
+   "story_key": "CVE-2026-0342",
+   "send_to": "whoever runs your Palo Alto firewalls",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+     "date": "2026-12-10"
+    },
+    {
+     "name": "SecurityOnline",
+     "url": "https://securityonline.info/cve-2026-0342-pan-os-saml-dos-actively-exploited/",
+     "date": "2026-12-10"
+    }
+   ],
+   "take": "A firewall stuck in maintenance mode is an outage you didn't plan. I'd patch SAML-enabled firewalls and Panorama first, and alert on every unexpected reboot, because that may be the only sign you get.",
+   "x_text": "PAN-OS CVE-2026-0342 (CVSS 8.3): Palo Alto sees exploit attempts on its SAML login flaw. No login needed; repeated attempts reboot the firewall into maintenance mode. PA-Series, VM-Series, Panorama with SAML. CISA KEV deadline 24 Dec.\n\n#PatchNow #CyberSecurity",
+   "diagram": {
+    "title": "PAN-OS Flaw: SAML Login Crash",
+    "html": "claude-news/diagrams/2026-12-13-am-03.html",
+    "seconds": 8
+   },
+   "ig_caption": "One unpatched login feature can knock your firewall offline. 🔥\n\nHow the diagram works (The Hacker News and SecurityOnline, 10 Dec):\n→ Normal: a user signs in through the firewall's SAML login. The firewall validates the SAML message and accepts or rejects it\n→ Unpatched: CVE-2026-0342 (CVSS 8.3) is an improper-validation flaw in PAN-OS SAML authentication. Someone with no login can send crafted input\n→ Repeated attempts make the firewall reboot and drop into maintenance mode: a denial of service\n→ Affects PA-Series, VM-Series and Panorama with an active SAML authentication profile. Cloud NGFW is not affected\n→ Palo Alto is aware of exploit attempts on unpatched devices; CISA added it to KEV with a 24 Dec deadline for US agencies\n\nMy take: A firewall stuck in maintenance mode is an outage you didn't plan. I'd patch SAML-enabled firewalls and Panorama first, and alert on every unexpected reboot, because that may be the only sign you get.\n\nDefences:\n① Install the fixed PAN-OS hotfix for your version\n② Can't patch yet? Switch logins to a non-SAML profile, or enable Palo Alto's Threat Prevention signatures for it\n③ Limit the management interface and Captive Portal to trusted IPs\n④ Alert on unexpected reboots or maintenance-mode events\n\nSend this to whoever runs your Palo Alto firewalls 👇\n\nWould you notice if a firewall rebooted itself at 3 a.m.?\n\nSource: The Hacker News and SecurityOnline, 10 Dec 2026\n\n#PaloAlto #PANOS #PatchNow #Firewall #NetworkSecurity #CyberSecurity"
+  }
+ ]
+}
