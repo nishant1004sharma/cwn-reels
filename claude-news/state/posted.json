@@ -1,160 +1,6 @@
 {
  "posted": [
   {
-   "story_key": "signdrop-windows-clfs-zero-day-poc-2026-11",
-   "id": "2026-11-13-am-01",
-   "date": "2026-11-13",
-   "slot": "2026-11-13T08:15:00",
-   "kind": "reel",
-   "networks": [
-    "instagram",
-    "youtube"
-   ],
-   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
-   "title": "No CVE. No patch. Public SYSTEM exploit.",
-   "typefully_draft_id": null
-  },
-  {
-   "story_key": "grok-built-apps-35k-exposed-claroc-2026-11",
-   "id": "2026-11-13-am-02",
-   "date": "2026-11-13",
-   "slot": "2026-11-13T10:00:00",
-   "kind": "carousel",
-   "networks": [
-    "instagram",
-    "youtube"
-   ],
-   "voice": null,
-   "title": "35,578 Grok-built apps open to anyone. Some leaking passwords.",
-   "typefully_draft_id": null
-  },
-  {
-   "story_key": "screenconnect-rogue-clients-288-endpoints-2026-11",
-   "id": "2026-11-13-am-03",
-   "date": "2026-11-13",
-   "slot": "2026-11-13T12:00:00",
-   "kind": "reel",
-   "networks": [
-    "instagram",
-    "youtube"
-   ],
-   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
-   "title": "288 endpoints. 48 orgs. One remote tool.",
-   "typefully_draft_id": null
-  },
-  {
-   "story_key": "antifox-ai-pentest-platform-aws-secrets-2026-11",
-   "id": "2026-11-13-am-04",
-   "date": "2026-11-13",
-   "slot": "2026-11-13T13:30:00",
-   "kind": "carousel",
-   "networks": [
-    "instagram",
-    "youtube"
-   ],
-   "voice": null,
-   "title": "An AI pentest platform. Linked to attacks that read AWS production secrets.",
-   "typefully_draft_id": null
-  },
-  {
-   "story_key": "cve-2026-108186",
-   "id": "2026-11-13-am-05",
-   "date": "2026-11-13",
-   "slot": "2026-11-13T14:30:00",
-   "kind": "reel",
-   "networks": [
-    "instagram",
-    "youtube"
-   ],
-   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
-   "title": "CVSS 9.6. In Zoom. No login needed.",
-   "typefully_draft_id": null
-  },
-  {
-   "story_key": "m365-exchange-online-outage-ex1550543-2026-11",
-   "id": "2026-11-13-extra-01",
-   "date": "2026-11-13",
-   "slot": "2026-11-13T10:10:00",
-   "kind": "reel",
-   "networks": [
-    "instagram",
-    "youtube"
-   ],
-   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
-   "title": "130,000+ Outlook outage reports at the peak.",
-   "typefully_draft_id": null
-  },
-  {
-   "story_key": "unit42-cairn-autonomous-ai-attacks-2026-11",
-   "id": "2026-11-13-pm-01",
-   "date": "2026-11-13",
-   "slot": "2026-11-13T16:00:00",
-   "kind": "reel",
-   "networks": [
-    "instagram",
-    "youtube"
-   ],
-   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
-   "title": "25 operations. Run by AI agents.",
-   "typefully_draft_id": null
-  },
-  {
-   "story_key": "tsmc-employee-data-cloud-provider-2026-11",
-   "id": "2026-11-13-pm-02",
-   "date": "2026-11-13",
-   "slot": "2026-11-13T17:00:00",
-   "kind": "carousel",
-   "networks": [
-    "instagram",
-    "youtube"
-   ],
-   "voice": null,
-   "title": "TSMC says it found no sign its systems were hacked. Employee data leaked anyway.",
-   "typefully_draft_id": null
-  },
-  {
-   "story_key": "cve-2026-123218",
-   "id": "2026-11-13-pm-03",
-   "date": "2026-11-13",
-   "slot": "2026-11-13T20:00:00",
-   "kind": "reel",
-   "networks": [
-    "instagram",
-    "youtube"
-   ],
-   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
-   "title": "CVSS 9.8. File transfer. Exploited.",
-   "typefully_draft_id": null
-  },
-  {
-   "story_key": "explainer-hijacked-github-account-ci-secrets",
-   "id": "2026-11-13-pm-04",
-   "date": "2026-11-13",
-   "slot": "2026-11-13T21:00:00",
-   "kind": "diagram",
-   "networks": [
-    "instagram",
-    "youtube"
-   ],
-   "voice": null,
-   "title": "Hijacked GitHub Login → Cloud",
-   "typefully_draft_id": null
-  },
-  {
-   "story_key": "cve-2026-119618",
-   "id": "2026-11-13-pm-05",
-   "date": "2026-11-13",
-   "slot": "2026-11-13T22:30:00",
-   "kind": "reel",
-   "networks": [
-    "instagram",
-    "youtube"
-   ],
-   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
-   "title": "Myth: you fixed Apache HTTP/2 in May.",
-   "typefully_draft_id": null
-  },
-  {
    "story_key": "fbi-facestealer-dprk-deepfake-calls-400m-2026-11",
    "id": "2026-11-14-am-01",
    "date": "2026-11-14",
@@ -1767,6 +1613,48 @@
    ],
    "voice": null,
    "title": "SharePoint: Patch Isn't Enough",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "mops-stealer-ai-coding-agent-folders-2026-12",
+   "id": "2026-12-14-am-01",
+   "date": "2026-12-14",
+   "slot": "2026-12-14T08:30:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "3,500 fake repos. After your .claude folder.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "czech-interior-ministry-cyberattack-2026-12",
+   "id": "2026-12-14-am-02",
+   "date": "2026-12-14",
+   "slot": "2026-12-14T10:00:00",
+   "kind": "carousel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "A cyberattack knocked the Czech Interior Ministry offline. ID and passport systems too.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "CVE-2026-144435",
+   "id": "2026-12-14-am-03",
+   "date": "2026-12-14",
+   "slot": "2026-12-14T12:00:00",
+   "kind": "diagram",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "F5 AI Guardrails: Reach Inside",
    "typefully_draft_id": null
   }
  ]
