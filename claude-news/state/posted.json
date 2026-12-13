@@ -1725,6 +1725,49 @@
    "voice": null,
    "title": "PAN-OS Flaw: SAML Login Crash",
    "typefully_draft_id": null
+  },
+  {
+   "story_key": "tracebit-ai-agents-video-game-decoys-2026-12",
+   "id": "2026-12-13-pm-01",
+   "date": "2026-12-13",
+   "slot": "2026-12-13T17:00:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "AI hackers. Distracted by NetHack.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "ukaea-cyber-incident-microsoft-services-2026-12",
+   "id": "2026-12-13-pm-02",
+   "date": "2026-12-13",
+   "slot": "2026-12-13T20:00:00",
+   "kind": "carousel",
+   "networks": [
+    "instagram",
+    "youtube",
+    "x"
+   ],
+   "voice": null,
+   "title": "The UK's fusion energy agency switched off some Microsoft services after a cyber incident.",
+   "typefully_draft_id": 12628828
+  },
+  {
+   "story_key": "CVE-2026-56164",
+   "id": "2026-12-13-pm-03",
+   "date": "2026-12-13",
+   "slot": "2026-12-13T21:00:00",
+   "kind": "diagram",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "SharePoint: Patch Isn't Enough",
+   "typefully_draft_id": null
   }
  ]
 }
