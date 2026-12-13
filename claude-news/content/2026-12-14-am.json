@@ -1,0 +1,148 @@
+{
+ "date": "2026-12-14",
+ "run": "am",
+ "items": [
+  {
+   "id": "2026-12-14-am-01",
+   "kind": "reel",
+   "category": "AI THREAT",
+   "slot": "2026-12-14T08:30:00",
+   "story_key": "mops-stealer-ai-coding-agent-folders-2026-12",
+   "send_to": "every dev using an AI coding agent",
+   "sources": [
+    {
+     "name": "Socket",
+     "url": "https://socket.dev/blog/github-mops-stealer",
+     "date": "2026-12-07"
+    },
+    {
+     "name": "StepSecurity",
+     "url": "https://www.stepsecurity.io/blog/mops-stealer-detection-claude-developer-machines",
+     "date": "2026-12-08"
+    }
+   ],
+   "take": "Your AI agent's config folder is now a credential store. I'd treat ~/.claude like ~/.ssh: no cracked tools on dev machines, short-lived tokens, and alert on anything else reading it.",
+   "reel": {
+    "series": "AI Attack Explained",
+    "hook": "3,500 fake repos. After your .claude folder.",
+    "segments": [
+     {
+      "say": "Thirty-five hundred fake GitHub projects.",
+      "show": "Socket found 3,500+ malicious GitHub repos across 350+ accounts pushing Mops Stealer.",
+      "card": "3,500+|fake GitHub repos",
+      "card_style": "stat"
+     },
+     {
+      "say": "The malware copies your Claude, Codex and Gemini folders.",
+      "show": "Per StepSecurity, citing Socket: it copies the entire .claude, .codex and .gemini folders from the user profile.",
+      "card": ".claude · .codex · .gemini",
+      "card_style": "alert"
+     },
+     {
+      "say": "Lures: game cheats, cracked apps, local A I tools.",
+      "show": "Lures: game cheats, cracked software, Roblox scripts, local AI tools. Password-protected ZIPs. GitHub counted 2,446+ downloads.",
+      "card": "Cheats. Cracks. 'AI tools'.",
+      "card_style": "fact"
+     },
+     {
+      "say": "Infected? Reimage, then rotate every token.",
+      "show": "My take: your agent's config folder is a credential store. Reimage, rotate every token and session.",
+      "card": "Reimage. Rotate every token.",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to every dev using an A I coding agent.",
+      "show": "Send this to every dev using an AI coding agent.",
+      "card": "↗ Send this to every dev using an AI coding agent"
+     }
+    ]
+   },
+   "x_text": "Mops Stealer: Socket found 3,500+ fake GitHub repos (350+ accounts) pushing an infostealer that, per StepSecurity, copies whole .claude, .codex and .gemini folders. Lures: game cheats, cracked apps, local AI tools.\n\n#Infostealer #CyberSecurity",
+   "ig_caption": "3,500 fake GitHub projects. One stealer that wants your AI coding agent's folder. 🤖\n\nWhat Socket (7 Dec) and StepSecurity (8 Dec) reported:\n→ Socket found more than 3,500 malicious GitHub repos across 350+ accounts distributing Mops Stealer. Most were created in a 22-hour window on 24-25 Nov\n→ Lures: game cheats, cracked software, Roblox scripts, local AI tools and crypto bots, shipped as password-protected ZIPs\n→ GitHub counted at least 2,446 downloads of the ZIPs. How many led to infections isn't known\n→ Per StepSecurity, citing Socket, its stealer plugin copies the entire .claude, .codex and .gemini folders from the user profile\n→ The same family was also spread through fake \"improved\" Claude Code skills, per AIR Security research cited by StepSecurity\n\nMy take: Your AI agent's config folder is now a credential store. I'd treat ~/.claude like ~/.ssh: no cracked tools on dev machines, short-lived tokens, and alert on anything else reading it.\n\nWhat to do: block TCP 406, 408 and 1488 outbound, review AI skills and plugins on developer machines (flag any that ship EXE or DLL files), and if a machine is infected, reimage it and rotate every credential, session and GitHub token.\n\nSend this to every dev using an AI coding agent 👇\n\nDo you know what can read your AI coding agent's config folder?\n\nSource: Socket, 7 Dec 2026, and StepSecurity, 8 Dec 2026\n\n#Infostealer #AICodingAgents #ClaudeCode #GitHub #SupplyChainSecurity #DevSecOps #CyberSecurity"
+  },
+  {
+   "id": "2026-12-14-am-02",
+   "kind": "carousel",
+   "category": "ATTACK",
+   "slot": "2026-12-14T10:00:00",
+   "story_key": "czech-interior-ministry-cyberattack-2026-12",
+   "send_to": "whoever owns your incident response plan",
+   "sources": [
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/205379/hacking/czech-interior-ministry-shuts-down-systems-after-serious-cyberattack.html",
+     "date": "2026-12-13"
+    },
+    {
+     "name": "Radio Prague International",
+     "url": "https://english.radio.cz/czech-interior-ministry-shuts-down-online-services-following-cyberattack-8904952",
+     "date": "2026-12-10"
+    }
+   ],
+   "take": "Pulling the plug fast is often the right call, but only if you've rehearsed it. I'd make sure every critical service has a written shutdown and restore order before the day you need one.",
+   "cover": {
+    "hook": "A cyberattack knocked the Czech Interior Ministry offline. ID and passport systems too.",
+    "sub": "Systems went offline on 10 Dec. No attacker named yet (Security Affairs, 13 Dec; Radio Prague, 10 Dec)."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "What happened",
+     "body": "On the evening of 10 Dec the Czech Interior Ministry took its systems offline after a cyberattack. Minister Lubomír Metnar called it \"very serious and forceful\" and said there was no concrete information on the source."
+    },
+    {
+     "type": "point",
+     "title": "What went down",
+     "body": "Ministry, police and fire service websites, the Citizen Portal, the Public Administration Portal, eDoklady, and ID card, passport and driving licence systems. Police said emergency line 158 stayed fully working."
+    },
+    {
+     "type": "stat",
+     "big": "2 days",
+     "label": "until ID, passport and driving licence systems were back (by Sat 12 Dec)",
+     "note": "Citizen Portal and eDoklady were still being restored"
+    },
+    {
+     "type": "actions",
+     "title": "Lessons for any org",
+     "items": [
+      "Write down which systems you'd shut off first, and who decides",
+      "Keep a manual fallback for citizen- or customer-facing services",
+      "Keep emergency lines separate from the main network",
+      "Pre-draft the public status update"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "Pulling the plug fast is often the right call, but only if you've rehearsed it. I'd make sure every critical service has a written shutdown and restore order before the day you need one."
+    }
+   ],
+   "question": "If you had to take your whole network offline tonight, who makes that call?",
+   "x_text": "Czech Interior Ministry took its systems offline on 10 Dec after a cyberattack the minister called \"very serious and forceful\". ID and passport systems back by 12 Dec. No attacker named; minister believes no personal data was stolen.\n\n#CyberAttack #CyberSecurity",
+   "ig_caption": "A cyberattack knocked the Czech Interior Ministry offline. ID and passport systems went with it. 🇨🇿\n\nWhat Security Affairs (13 Dec) and Radio Prague (10 Dec) reported:\n→ The ministry took its systems offline on the evening of 10 Dec after a cyberattack. Minister Lubomír Metnar called it \"very serious and forceful\"\n→ Down: ministry, police and fire service websites, the Citizen Portal, eDoklady, and ID card, passport and driving licence systems\n→ Police said emergency line 158 stayed fully working. The national cyber agency NÚKIB is supporting the response\n→ By 12 Dec, ID, passport and licence systems were restored. No attacker has been named, and Metnar believes citizens' personal data was not stolen\n→ It follows a late-November attack that took three government services down for about two days\n\nMy take: Pulling the plug fast is often the right call, but only if you've rehearsed it. I'd make sure every critical service has a written shutdown and restore order before the day you need one.\n\nWhat to do: write down which systems you'd shut off first and who decides, keep a manual fallback for public-facing services, and keep emergency lines separate from the main network.\n\nSend this to whoever owns your incident response plan 👇\n\nIf you had to take your whole network offline tonight, who makes that call?\n\nSource: Security Affairs, 13 Dec 2026, and Radio Prague International, 10 Dec 2026\n\n#CyberAttack #IncidentResponse #Government #CzechRepublic #BusinessContinuity #CyberSecurity"
+  },
+  {
+   "id": "2026-12-14-am-03",
+   "kind": "diagram",
+   "category": "PATCH NOW",
+   "slot": "2026-12-14T12:00:00",
+   "story_key": "CVE-2026-144435",
+   "send_to": "whoever runs your F5 AI tools",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+     "date": "2026-12-10"
+    }
+   ],
+   "take": "Two conditions here: admin access and a non-default setting. I'd check both today, because AI tooling often gets wide network reach and admin logins nobody reviews.",
+   "diagram": {
+    "title": "F5 AI Guardrails: Reach Inside",
+    "html": "claude-news/diagrams/2026-12-14-am-03.html",
+    "seconds": 8
+   },
+   "x_text": "F5 AI Guardrails / AI Red Team CVE-2026-144435 (CVSS v4 8.5) is exploited, F5 says: an admin on the web UI can send requests to internal services when a non-default private-URL setting is on. Fixed in 10.160.5.1. CISA KEV: 23 Dec.\n\n#AISecurity #CyberSecurity",
+   "ig_caption": "Your AI security tool can become a way into your internal network. 🛡️\n\nHow the diagram works (The Hacker News, 10 Dec):\n→ Normal: F5 AI Guardrails and AI Red Team run with the default setting, which leaves them outside this flaw\n→ Unpatched, with a non-default setting that allows private URLs in workflows: someone with high-level admin access to the web interface can make it send HTTP requests to services on the local network\n→ That's CVE-2026-144435 (CVSS v3 6.5, v4 8.5), affecting versions 10.102.0 to 10.160.5\n→ F5 says it has learned the flaw has been exploited, without details. CISA added it to KEV with a 23 Dec deadline for US agencies\n\nMy take: Two conditions here: admin access and a non-default setting. I'd check both today, because AI tooling often gets wide network reach and admin logins nobody reviews.\n\nDefences:\n① Update to 10.160.5.1\n② Check whether the private-URL workflow setting is on, and why\n③ Review and limit admin accounts on the web interface\n④ Look at outbound requests from the tool to internal services\n\nSend this to whoever runs your F5 AI tools 👇\n\nWho reviews the admin accounts on your AI security tools?\n\nSource: The Hacker News, 10 Dec 2026\n\n#F5 #AISecurity #PatchNow #SSRF #CVE #CyberSecurity"
+  }
+ ]
+}
