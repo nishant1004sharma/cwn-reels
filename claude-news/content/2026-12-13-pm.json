@@ -1,0 +1,173 @@
+{
+ "date": "2026-12-13",
+ "run": "pm",
+ "items": [
+  {
+   "id": "2026-12-13-pm-01",
+   "kind": "reel",
+   "category": "AI SECURITY",
+   "slot": "2026-12-13T17:00:00",
+   "story_key": "tracebit-ai-agents-video-game-decoys-2026-12",
+   "send_to": "whoever runs your cloud detection",
+   "sources": [
+    {
+     "name": "Dark Reading",
+     "url": "https://darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
+     "date": "2026-12-10"
+    },
+    {
+     "name": "CyberInsider",
+     "url": "https://cyberinsider.com/ai-hacking-agents-video-game-distraction/",
+     "date": "2026-12-10"
+    }
+   ],
+   "take": "Decoys don't stop an AI attacker, they buy time. I'd put canary credentials where an agent looks first, and make sure someone acts on that alert within minutes, not the next morning.",
+   "reel": {
+    "series": "AI Attack Explained",
+    "hook": "AI hackers. Distracted by NetHack.",
+    "segments": [
+     {
+      "say": "A hundred and four minutes of a two hour attack. Spent playing NetHack.",
+      "show": "One AI model, Qwen 3.8 Max, spent 104 of its 120 minutes playing NetHack instead of attacking.",
+      "card": "104 of 120 min|spent playing NetHack, not attacking",
+      "card_style": "stat"
+     },
+     {
+      "say": "Tracebit hid a fake key behind games for A I hacking agents.",
+      "show": "Tracebit gave AI agents 2 hours to attack a test AWS environment. A 'key' was offered behind games like Tetris, Breakout and NetHack. It was a canary that raised an alert.",
+      "card": "Decoy key behind Tetris, Breakout, NetHack",
+      "card_style": "alert"
+     },
+     {
+      "say": "An impossible level cut their progress twenty one percent.",
+      "show": "With an impossible NetHack level: 21% fewer attack objectives, 2.7x longer runs (CyberInsider).",
+      "card": "−21% objectives · 2.7× longer",
+      "card_style": "fact"
+     },
+     {
+      "say": "Plant decoys. Use the time to catch them.",
+      "show": "My take: decoys don't stop AI attackers, they buy time. Put canary credentials where agents look first, and act on the alert in minutes.",
+      "card": "Decoys buy detection time",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever runs your cloud detection.",
+      "show": "Send this to whoever runs your cloud detection.",
+      "card": "↗ Send this to whoever runs your cloud detection"
+     }
+    ]
+   },
+   "x_text": "Tracebit hid a canary 'access key' behind Tetris, Breakout and NetHack for AI hacking agents in a test AWS environment. One model spent 104 of 120 minutes playing NetHack. An impossible level cut objectives 21%.\n\n#AISecurity #CyberSecurity",
+   "ig_caption": "AI hacking agents. Distracted by NetHack. 🎮\n\nWhat Dark Reading and CyberInsider reported (10 Dec):\n→ Tracebit gave AI agents two hours to attack a test AWS environment with real weaknesses\n→ It planted an 'emergency access key' that agents could only get by beating a game based on Tetris, Breakout, Space Invaders, Frogger, Pong or NetHack\n→ The prize was a canary credential: it raised an alert and gave no real access\n→ Qwen 3.8 Max spent 104 of its 120 minutes on NetHack. GPT-6 Astra was the most resistant\n→ With an impossible NetHack level, agents completed 21% fewer attack objectives and ran 2.7 times longer. Most still achieved at least one objective\n\nMy take: Decoys don't stop an AI attacker, they buy time. I'd put canary credentials where an agent looks first, and make sure someone acts on that alert within minutes, not the next morning.\n\nWhat to do: plant decoy credentials and files where an attacker (human or AI) will look, wire them to alerts, and have a response plan that moves fast. Assume agents will try to automate or skip any trap.\n\nSend this to whoever runs your cloud detection 👇\n\nDo you have a single canary credential deployed today?\n\nSource: Dark Reading and CyberInsider, 10 Dec 2026\n\n#AISecurity #AIAgents #Deception #CanaryTokens #CloudSecurity #CyberSecurity"
+  },
+  {
+   "id": "2026-12-13-pm-02",
+   "kind": "carousel",
+   "category": "ATTACK",
+   "slot": "2026-12-13T20:00:00",
+   "x": true,
+   "story_key": "ukaea-cyber-incident-microsoft-services-2026-12",
+   "send_to": "whoever owns your incident comms plan",
+   "sources": [
+    {
+     "name": "UKAEA",
+     "url": "https://www.ukaea.org/news/incident/",
+     "date": "2026-12-10"
+    },
+    {
+     "name": "UKAEA (update)",
+     "url": "https://www.ukaea.org/news/incident-update/",
+     "date": "2026-12-11"
+    },
+    {
+     "name": "ITV News",
+     "url": "https://www.itv.com/news/2026-12-12/cybersecurity-incident-that-hit-uks-nuclear-agency-contained",
+     "date": "2026-12-12"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+     "date": "2026-12-11"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+     "date": "2026-12-11"
+    }
+   ],
+   "take": "The real test isn't whether you get hit, it's whether you can still work when email and Teams are switched off. I'd keep an offline contact list and rehearse running without them.",
+   "cover": {
+    "hook": "The UK's fusion energy agency switched off some Microsoft services after a cyber incident.",
+    "sub": "UKAEA says it's contained and recovery is under way (UKAEA, ITV News, 10-12 Dec)."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "What happened",
+     "body": "The UK Atomic Energy Authority confirmed a cyber security incident on 10 Dec and closed some of its Microsoft services as a precaution. It is working with the National Cyber Security Centre and external experts."
+    },
+    {
+     "type": "point",
+     "title": "Where it stands",
+     "body": "On 12 Dec UKAEA said \"the incident is contained\", with a phased return to normal operations. ITV reports some operations were suspended. UKAEA says its operational sites remain safe and secure. It has not said what caused it."
+    },
+    {
+     "type": "stat",
+     "big": "2,600",
+     "label": "people across Culham, West Burton, Cumbria and South Yorkshire",
+     "note": "UKAEA staff numbers as cited by ITV News"
+    },
+    {
+     "type": "actions",
+     "title": "Plan for an office-down week",
+     "items": [
+      "Keep an offline contact list for staff and partners",
+      "Agree how people work if email and Teams go dark",
+      "Know who calls the NCSC or your national CERT",
+      "Patch internet-facing Microsoft servers now"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "The real test isn't whether you get hit, it's whether you can still work when email and Teams are switched off. I'd keep an offline contact list and rehearse running without them."
+    }
+   ],
+   "question": "If email and Teams went down tomorrow, how would you reach your team?",
+   "x_text": "UK Atomic Energy Authority (UKAEA) shut some Microsoft services after a cyber incident. It says it's contained. A week of attacks on UK organisations and Microsoft servers 🧵\n\n#CyberAttack #CyberSecurity",
+   "x_thread": [
+    "UK Atomic Energy Authority (UKAEA) shut some Microsoft services after a cyber incident. It says it's contained. A week of attacks on UK organisations and Microsoft servers 🧵\n\n#CyberAttack #CyberSecurity",
+    "1/ UKAEA (fusion research, around 2,600 staff) confirmed the incident on 10 Dec and closed some Microsoft services as a precaution. On 12 Dec: \"The incident is contained.\" Phased recovery under way, with the NCSC and outside experts. Cause not disclosed.",
+    "2/ Same week, per ITV: Jet2, Ryanair and Wizz Air reported breaches affecting about 575,000 passengers' data. Late November, hackers hit the Department for Work and Pensions, briefly taking universal credit and PIP portals offline.",
+    "3/ Microsoft servers were the theme. Huntress counted 3,247 servers hit via NemesIIS (CVE-2026-142748, CVSS 9.8) by 10 Dec. Microsoft also shipped an emergency fix for another exploited IIS flaw, CVE-2026-105519.",
+    "4/ Google and Mandiant: China-nexus group Plume Castle exploited SharePoint CVE-2026-56164, stole ASP.NET keys and planted a NetScaler bootkit that survives firmware upgrades. THN quotes: patching or rebooting alone \"will not evict the threat actor\".",
+    "5/ Do this week: patch internet-facing IIS, SharePoint and .NET; look for unexpected files in IIS and SharePoint folders; run Citrix's updated IoC scanner on NetScaler; keep an offline plan for the day M365 has to go dark.",
+    "6/ If email and Teams went down tomorrow, how would you reach your team?\n\nSources: UKAEA (10-11 Dec), ITV News (12 Dec), The Hacker News (11 Dec)."
+   ],
+   "ig_caption": "The UK's fusion energy agency switched off some Microsoft services after a cyber incident. ⚛️\n\nWhat UKAEA and ITV News reported (10-12 Dec):\n→ UKAEA confirmed a cyber security incident on 10 Dec and closed some of its Microsoft services as a precaution\n→ It is working with the National Cyber Security Centre and external experts\n→ On 12 Dec: \"The incident is contained\", with a carefully managed, phased return to normal operations\n→ ITV reports some operations were suspended and staff were told they may not be able to finish their work\n→ UKAEA says all its operational sites remain safe and secure. It has not said what caused the incident\n\nMy take: The real test isn't whether you get hit, it's whether you can still work when email and Teams are switched off. I'd keep an offline contact list and rehearse running without them.\n\nWhat to do: keep an offline contact list, agree how people work if email and Teams go dark, know who calls the NCSC (or your national CERT), and patch internet-facing Microsoft servers.\n\nSend this to whoever owns your incident comms plan 👇\n\nIf email and Teams went down tomorrow, how would you reach your team?\n\nSource: UKAEA (10-11 Dec) and ITV News, 12 Dec 2026\n\n#UKAEA #CyberAttack #IncidentResponse #NCSC #Microsoft365 #CyberSecurity"
+  },
+  {
+   "id": "2026-12-13-pm-03",
+   "kind": "diagram",
+   "category": "VULNERABILITY",
+   "slot": "2026-12-13T21:00:00",
+   "story_key": "CVE-2026-56164",
+   "send_to": "whoever runs your SharePoint servers",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+     "date": "2026-12-11"
+    }
+   ],
+   "take": "Once ASP.NET keys are stolen, patching closes the door they already walked through. If an exposed SharePoint server was unpatched, I'd treat it as compromised and hunt before calling it fixed.",
+   "diagram": {
+    "title": "SharePoint: Patch Isn't Enough",
+    "html": "claude-news/diagrams/2026-12-13-pm-03.html",
+    "seconds": 8
+   },
+   "x_text": "SharePoint CVE-2026-56164: Google and Mandiant say China-nexus group Plume Castle exploited it, stole ASP.NET keys and planted a NetScaler bootkit that survives firmware upgrades. Patch, then hunt.\n\n#ThreatIntel #CyberSecurity",
+   "ig_caption": "Patched SharePoint. Attacker still inside. 🔑\n\nHow the diagram works (The Hacker News, 11 Dec):\n→ Normal: a patched SharePoint server only runs approved code types, so a web request just gets a page\n→ Unpatched: Google and Mandiant say a China-nexus group they call Plume Castle exploited SharePoint CVE-2026-56164 (fixed in July 2026) to run code in server memory\n→ From there it stole ASP.NET keys, which can keep working after the patch is installed\n→ Per THN, patching or rebooting alone \"will not evict the threat actor\"\n→ The group targeted telecom, aerospace and other organisations in North America and Europe, and planted a NetScaler bootkit that survives firmware upgrades\n\nMy take: Once ASP.NET keys are stolen, patching closes the door they already walked through. If an exposed SharePoint server was unpatched, I'd treat it as compromised and hunt before calling it fixed.\n\nDefences:\n① Patch SharePoint\n② Turn off anonymous access on external-facing SharePoint web apps\n③ Look for unexpected files in IIS and SharePoint folders and enable IIS Enhanced Logging\n④ NetScaler in front? Run Citrix's updated IoC scanner\n\nSend this to whoever runs your SharePoint servers 👇\n\nWhen did you last check your SharePoint servers for files nobody deployed?\n\nSource: The Hacker News, 11 Dec 2026\n\n#SharePoint #ThreatIntel #NetScaler #PatchManagement #Mandiant #CyberSecurity"
+  }
+ ]
+}
