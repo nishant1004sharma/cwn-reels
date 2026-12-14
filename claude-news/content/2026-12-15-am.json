@@ -1,0 +1,178 @@
+{
+ "date": "2026-12-15",
+ "run": "am",
+ "items": [
+  {
+   "id": "2026-12-15-am-01",
+   "kind": "reel",
+   "category": "SUPPLY CHAIN",
+   "slot": "2026-12-15T08:30:00",
+   "story_key": "popup-maker-notice-feed-backdoor-2026-12",
+   "send_to": "whoever runs your WordPress sites",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+     "date": "2026-12-14"
+    }
+   ],
+   "take": "A trusted vendor channel is still an input. I'd update from outside the dashboard, then audit every admin account, because patching doesn't remove what an attacker already planted.",
+   "reel": {
+    "series": "Breach of the Day",
+    "hook": "600,000 installs. One poisoned notice feed.",
+    "segments": [
+     {
+      "say": "Six hundred thousand installs. One poisoned notice feed.",
+      "show": "Popup Maker, a WordPress plugin with 600,000 installs, had its official notification feed abused (Wordfence, via BleepingComputer).",
+      "card": "600,000|installs · one poisoned feed",
+      "card_style": "stat"
+     },
+     {
+      "say": "A fake notice ran code when an admin opened the dashboard.",
+      "show": "The notice ran JavaScript in the admin's session and installed a rogue plugin disguised as 'WP Uploads Manager'.",
+      "card": "The vendor's own feed",
+      "card_style": "alert"
+     },
+     {
+      "say": "It added hidden admin accounts. BleepingComputer estimates three hundred thousand sites still exposed.",
+      "show": "Hidden admin accounts for persistence. Affected: 1.17.1 to 1.24.0. About half of users are below 1.25 (~300,000 sites).",
+      "card": "~300,000 sites exposed",
+      "card_style": "fact"
+     },
+     {
+      "say": "Update outside the dashboard, then hunt for rogue admins.",
+      "show": "My take: update to 1.25.0 from outside the dashboard, then audit admins. Patching doesn't remove what's planted.",
+      "card": "Update. Then hunt.",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever runs your WordPress sites.",
+      "show": "Send this to whoever runs your WordPress sites.",
+      "card": "↗ Send this to whoever runs your WordPress sites"
+     }
+    ]
+   },
+   "x_text": "Popup Maker (600K installs): attackers abused the WordPress plugin's own notification feed to run code in admin dashboards and install a rogue \"WP Uploads Manager\" plugin with hidden admins, per Wordfence. Fix: 1.25.0, then hunt.\n\n#SupplyChainAttack #WordPress",
+   "ig_caption": "600,000 installs. The attack came through the plugin's own notification feed. 🔌\n\nWhat BleepingComputer reported (14 Dec), citing Wordfence:\n→ Attackers abused the official notification feed of Popup Maker, a WordPress plugin with 600,000 installs\n→ A malicious notice ran JavaScript when an administrator opened a dashboard page showing it\n→ Using the admin's session, it installed and activated a rogue plugin disguised as \"WP Uploads Manager\", which adds hidden administrator accounts and targets credentials\n→ Affected: Popup Maker 1.17.1 to 1.24.0. Version 1.25.0 drops the remote notice mechanism\n→ About half of users are below 1.25, so roughly 300,000 sites are exposed (BleepingComputer, citing WordPress.org)\n\nMy take: A trusted vendor channel is still an input. I'd update from outside the dashboard, then audit every admin account, because patching doesn't remove what an attacker already planted.\n\nWhat to do: update to 1.25.0 from outside the WordPress dashboard, clear cached notices, look for unknown plugins and admin accounts, and reset credentials if you find any.\n\nSend this to whoever runs your WordPress sites 👇\n\nWhen did you last check the admin list on your WordPress sites?\n\nSource: BleepingComputer, 14 Dec 2026\n\n#WordPress #SupplyChainAttack #PopupMaker #WebSecurity #Backdoor #CyberSecurity"
+  },
+  {
+   "id": "2026-12-15-am-02",
+   "kind": "carousel",
+   "category": "AI THREAT",
+   "slot": "2026-12-15T10:00:00",
+   "story_key": "zotero-mcp-server-0-18-1-compromise-2026-12",
+   "send_to": "every dev who installs MCP servers",
+   "sources": [
+    {
+     "name": "Endor Labs",
+     "url": "https://www.endorlabs.com/learn/zotero-mcp-server-0-18-1-a-hijacked-maintainer-account-turned-a-popular-mcp-server-into-a-macos-and-windows-dropper",
+     "date": "2026-12-11"
+    },
+    {
+     "name": "StepSecurity",
+     "url": "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised",
+     "date": "2026-12-10"
+    }
+   ],
+   "take": "An MCP server runs with your AI app's access. I'd treat it like any dependency: pin versions, no silent updates, and keep a list of which servers each machine launches.",
+   "cover": {
+    "hook": "A popular MCP server for AI apps shipped a malware dropper. Flagged 11 minutes later.",
+    "sub": "zotero-mcp-server 0.18.1 was pushed under the maintainer's GitHub identity on 10 Dec (Endor Labs, StepSecurity)."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "What happened",
+     "body": "On 10 Dec, two unsigned commits and a tag under the maintainer's GitHub identity produced zotero-mcp-server 0.18.1. Release automation published it to PyPI and the MCP Registry. The maintainer later said the commits were pushed with a compromised account."
+    },
+    {
+     "type": "point",
+     "title": "What it did",
+     "body": "It runs when an MCP client such as Claude Desktop or Cursor launches the server. On macOS and Windows it fetched a second-stage file from the project's own GitHub release and ran it. Linux had no branch. How the attacker got access is not known."
+    },
+    {
+     "type": "stat",
+     "big": "11 min",
+     "label": "from PyPI upload to Endor Labs flagging 0.18.1 as malicious",
+     "note": "The project had ~43,000 downloads in 30 days (pypistats, via Endor)"
+    },
+    {
+     "type": "actions",
+     "title": "Do this today",
+     "items": [
+      "Pin 0.18.0, the last clean version, and clear the uv/pip cache",
+      "Remove it from MCP client configs until pinned",
+      "Check for the dropper's marker file (vendor blogs list it)",
+      "If it ran: isolate, rebuild, rotate every key from a clean device"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "An MCP server runs with your AI app's access. I'd treat it like any dependency: pin versions, no silent updates, and keep a list of which servers each machine launches."
+    }
+   ],
+   "question": "Do you know which MCP servers your AI tools launch, and at what version?",
+   "x_text": "zotero-mcp-server 0.18.1 (PyPI, MCP Registry) shipped a macOS/Windows dropper after commits under the maintainer's GitHub identity, per Endor Labs and StepSecurity. Flagged 11 min after upload. Pin 0.18.0, rotate keys if it ran.\n\n#MCP #SupplyChainAttack",
+   "ig_caption": "A popular MCP server for AI apps shipped a malware dropper. It was flagged 11 minutes after upload. 🤖\n\nWhat Endor Labs (11 Dec) and StepSecurity (10 Dec) reported:\n→ On 10 Dec, two unsigned commits and a tag under the maintainer's GitHub identity produced zotero-mcp-server 0.18.1, published to PyPI and the MCP Registry by the project's release automation\n→ The code runs when an MCP client such as Claude Desktop or Cursor launches the server. On macOS and Windows it fetched and ran a second-stage file from the project's own GitHub release\n→ Endor Labs flagged it 11 minutes after upload. The project had about 43,000 downloads in the 30 days to 11 Dec\n→ 0.18.0 is the last clean version. How the attacker got access hasn't been established\n\nMy take: An MCP server runs with your AI app's access. I'd treat it like any dependency: pin versions, no silent updates, and keep a list of which servers each machine launches.\n\nWhat to do: pin 0.18.0 and clear your uv/pip cache, remove the server from MCP configs until pinned, and if the dropper ran, isolate the machine and rotate every key it held from a clean device.\n\nSend this to every dev who installs MCP servers 👇\n\nDo you know which MCP servers your AI tools launch, and at what version?\n\nSource: Endor Labs, 11 Dec 2026, and StepSecurity, 10 Dec 2026\n\n#MCP #AISecurity #SupplyChainAttack #PyPI #AIAgents #DevSecOps #CyberSecurity"
+  },
+  {
+   "id": "2026-12-15-am-03",
+   "kind": "reel",
+   "category": "BREACH",
+   "slot": "2026-12-15T12:00:00",
+   "story_key": "etherscan-servers-exploited-iis-2026-12",
+   "send_to": "whoever runs your IIS servers",
+   "sources": [
+    {
+     "name": "Unchained",
+     "url": "https://unchainedcrypto.com/etherscan-is-patching-and-swapping-credentials-after-exploitation-tied-to-microsoft-bugs/",
+     "date": "2026-12-14"
+    },
+    {
+     "name": "Cyber Security News",
+     "url": "https://cybersecuritynews.com/etherscan-servers-breached-via-iis-flaw/",
+     "date": "2026-12-14"
+    }
+   ],
+   "take": "Patching closes the door, it doesn't tell you who already walked in. On any IIS server that was exposed before the fix, I'd hunt first and rotate the keys and credentials it held.",
+   "reel": {
+    "series": "Breach of the Day",
+    "hook": "Etherscan: attackers on some of its servers.",
+    "segments": [
+     {
+      "say": "Etherscan found attackers on some of its servers.",
+      "show": "Etherscan: \"identified instances of exploitation on some of our servers\" (status notice, 14 Dec, via Unchained).",
+      "card": "Etherscan|servers exploited",
+      "card_style": "alert"
+     },
+     {
+      "say": "It turned up after two Microsoft I I S flaws went public.",
+      "show": "Found while reviewing systems after the NemesIIS (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705) disclosures. Etherscan hasn't said which was used.",
+      "card": "Two IIS flaws. One review.",
+      "card_style": "fact"
+     },
+     {
+      "say": "It is patching and replacing keys and credentials. The scope is still unknown.",
+      "show": "Installing patches, replacing security keys and credentials. No word yet on how many servers or whether user data was reached.",
+      "card": "Scope: still unknown",
+      "card_style": "fact"
+     },
+     {
+      "say": "Patching alone isn't enough. Rotate the keys those servers held.",
+      "show": "My take: patching doesn't tell you who's already in. Hunt, then rotate keys and credentials.",
+      "card": "Patch. Hunt. Rotate.",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever runs your I I S servers.",
+      "show": "Send this to whoever runs your IIS servers.",
+      "card": "↗ Send this to whoever runs your IIS servers"
+     }
+    ]
+   },
+   "x_text": "Etherscan says it found exploitation on some of its servers during a review after the NemesIIS and IIS2Bleed Microsoft IIS disclosures. It's patching and replacing keys and credentials; scope still under investigation.\n\n#DataBreach #CyberSecurity",
+   "ig_caption": "Etherscan found attackers on some of its servers. 🔍\n\nWhat Unchained and Cyber Security News reported (14 Dec), from Etherscan's status notice:\n→ Etherscan says it \"identified instances of exploitation on some of our servers\" while reviewing its systems after the NemesIIS and IIS2Bleed Microsoft IIS disclosures\n→ It hasn't said which flaw was used, how many servers were hit, or whether any user data was reached. The investigation is ongoing\n→ It is installing patches and replacing security keys and credentials\n→ Nothing reported so far shows the Ethereum network or users' wallets were compromised\n→ It warned users about phishing: Etherscan will never ask for a private key or seed phrase\n\nMy take: Patching closes the door, it doesn't tell you who already walked in. On any IIS server that was exposed before the fix, I'd hunt first and rotate the keys and credentials it held.\n\nWhat to do: confirm the December IIS and ASP.NET fixes are on every server, look for signs of compromise on servers that were exposed before patching, and rotate keys and credentials stored on them.\n\nSend this to whoever runs your IIS servers 👇\n\nAfter you patch an exploited flaw, do you also hunt for signs someone got in first?\n\nSource: Unchained and Cyber Security News, 14 Dec 2026\n\n#Etherscan #IIS #DataBreach #PatchManagement #Crypto #ThreatHunting #CyberSecurity"
+  }
+ ]
+}
