@@ -1,0 +1,153 @@
+{
+ "date": "2026-12-14",
+ "run": "pm",
+ "items": [
+  {
+   "id": "2026-12-14-pm-01",
+   "kind": "reel",
+   "category": "BREACH",
+   "slot": "2026-12-14T17:00:00",
+   "story_key": "hcp-terraform-unauthorized-access-outage-2026-12",
+   "send_to": "whoever runs your Terraform",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+     "date": "2026-12-12"
+    },
+    {
+     "name": "Cloud Security Alliance",
+     "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-hcp-terraform-breach-state-credentials-202/",
+     "date": "2026-12-12"
+    }
+   ],
+   "take": "Your IaC platform holds keys to your whole cloud. I'd inventory every credential it can reach today, and prefer short-lived OIDC over static keys so the next incident isn't a rotation fire drill.",
+   "reel": {
+    "series": "Breach of the Day",
+    "hook": "HashiCorp pulled Terraform Cloud offline.",
+    "segments": [
+     {
+      "say": "HashiCorp pulled its Terraform cloud offline.",
+      "show": "HCP Terraform (formerly Terraform Cloud) suspended on 9 Dec after unauthorized access.",
+      "card": "OFFLINE|HCP Terraform, since 9 Dec",
+      "card_style": "stat"
+     },
+     {
+      "say": "Someone got unauthorized access inside it.",
+      "show": "9 Dec: HashiCorp reported unauthorized access within the HCP Terraform environment.",
+      "card": "Unauthorized access",
+      "card_style": "alert"
+     },
+     {
+      "say": "Two days later: a small subset of customers was affected. What data? Not said yet.",
+      "show": "11 Dec bulletin update (HCSEC-2026-64): a 'small subset' of customers impacted and notified. It doesn't say whether data or credentials were accessed.",
+      "card": "'Small subset' of customers",
+      "card_style": "fact"
+     },
+     {
+      "say": "Your cloud keys live there. List them, check audit logs, rotate if notified.",
+      "show": "My take: inventory every credential in workspaces and state, review cloud audit logs from 5 Dec, rotate if notified.",
+      "card": "Inventory. Audit. Rotate.",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever runs your Terraform.",
+      "show": "Send this to whoever runs your Terraform.",
+      "card": "↗ Send this to whoever runs your Terraform"
+     }
+    ]
+   },
+   "x_text": "HCP Terraform (Terraform Cloud) has been offline since 9 Dec after unauthorized access. HashiCorp now says a \"small subset\" of customers was affected; its bulletin doesn't say if data or credentials were accessed.\n\n#DataBreach #CyberSecurity",
+   "ig_caption": "HashiCorp pulled Terraform Cloud offline. Then said customers were affected. ☁️\n\nWhat The Hacker News (12 Dec) and the Cloud Security Alliance (12 Dec) reported:\n→ On 9 Dec HashiCorp reported unauthorized access within HCP Terraform (formerly Terraform Cloud) and suspended the service\n→ An 11 Dec update to bulletin HCSEC-2026-64 says a \"small subset\" of customers was impacted and notified directly\n→ The bulletin doesn't say whether any data or credentials were accessed, or how the access began\n→ HashiCorp says self-managed Vault, Terraform, Packer, Boundary, Consul and Nomad were not affected\n→ The same bulletin covers a separate 5 Dec compromise of HashiCorp's CI systems. HashiCorp hasn't said whether the two are connected\n\nMy take: Your IaC platform holds keys to your whole cloud. I'd inventory every credential it can reach today, and prefer short-lived OIDC over static keys so the next incident isn't a rotation fire drill.\n\nWhat to do: list credentials in workspace variables, variable sets and state, review cloud audit logs from 5 Dec, rotate immediately if you were notified, pin providers with lock files and pause automated upgrades.\n\nSend this to whoever runs your Terraform 👇\n\nIf your IaC platform went dark tomorrow, how fast could you rotate every key it holds?\n\nSource: The Hacker News, 12 Dec 2026, and Cloud Security Alliance, 12 Dec 2026\n\n#Terraform #HashiCorp #DataBreach #CloudSecurity #DevSecOps #InfrastructureAsCode #CyberSecurity"
+  },
+  {
+   "id": "2026-12-14-pm-02",
+   "kind": "carousel",
+   "category": "AI NEWS",
+   "slot": "2026-12-14T20:00:00",
+   "story_key": "github-bug-bounty-ai-hunting-967k-2026-12",
+   "send_to": "whoever triages your bug reports",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+     "date": "2026-12-12"
+    }
+   ],
+   "take": "AI makes finding bugs cheaper, so triage becomes the bottleneck. I'd require proof of impact before a human looks, and assume attackers are pointing the same tools at your code.",
+   "cover": {
+    "hook": "GitHub paid $967,280 in bug bounties this year. AI helped double the reports.",
+    "sub": "1 Jan to 30 Nov 2026, vs $756,278 in all of 2025 (SecurityWeek, 12 Dec)."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "What changed",
+     "body": "GitHub received 4,100 submissions across its public and VIP programs in 2026, more than double last year. GitHub says the surge was fuelled in part by researchers using AI to find weaknesses."
+    },
+    {
+     "type": "stat",
+     "big": "$100,000",
+     "label": "record single bounty, to the Wiz team, for CVE-2026-3854",
+     "note": "An RCE in the pipeline that processes git push operations"
+    },
+    {
+     "type": "point",
+     "title": "New rules",
+     "body": "Reports now need a working proof-of-concept and validated output. GitHub: \"use whatever tools help you do your best work, but validate your findings and demonstrate real impact.\""
+    },
+    {
+     "type": "actions",
+     "title": "If you run a bounty or VDP",
+     "items": [
+      "Require a working PoC before triage",
+      "Plan for more reports, not fewer",
+      "Track invalid and duplicate rates monthly",
+      "Run the same AI tools on your own code first"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "AI makes finding bugs cheaper, so triage becomes the bottleneck. I'd require proof of impact before a human looks, and assume attackers are pointing the same tools at your code."
+    }
+   ],
+   "question": "Has AI changed the volume or quality of the bug reports you get?",
+   "x_text": "GitHub bug bounty: $967,280 paid 1 Jan-30 Nov 2026 vs $756,278 in all of 2025. 4,100 submissions, more than double, driven partly by AI-assisted research. New rule: working PoC required.\n\n#BugBounty #AISecurity",
+   "ig_caption": "GitHub paid $967,280 in bug bounties this year. AI helped double the reports. 🤖\n\nWhat SecurityWeek reported (12 Dec):\n→ GitHub paid $967,280 between 1 Jan and 30 Nov 2026, up from $756,278 in all of 2025\n→ It got 4,100 submissions across its public and VIP programs, more than double last year. GitHub says AI-assisted research fuelled part of the surge\n→ Record single bounty: $100,000 to the Wiz team for CVE-2026-3854, an RCE in the pipeline that processes git push operations\n→ New rules: a working proof-of-concept and validated output before submission. Public program moves to fixed bounties (top $10,000); a permanent invite-only VIP program tops $30,000\n\nMy take: AI makes finding bugs cheaper, so triage becomes the bottleneck. I'd require proof of impact before a human looks, and assume attackers are pointing the same tools at your code.\n\nWhat to do: require a working PoC before triage, plan for more reports, and run AI-assisted review on your own code before someone else does.\n\nSend this to whoever triages your bug reports 👇\n\nHas AI changed the volume or quality of the bug reports you get?\n\nSource: SecurityWeek, 12 Dec 2026\n\n#BugBounty #AISecurity #GitHub #VulnerabilityManagement #AppSec #CyberSecurity"
+  },
+  {
+   "id": "2026-12-14-pm-03",
+   "kind": "diagram",
+   "category": "VULNERABILITY",
+   "slot": "2026-12-14T21:00:00",
+   "story_key": "ledger-taproot-nonce-signing-flaw-2026-12",
+   "send_to": "anyone holding bitcoin on a Ledger",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+     "date": "2026-12-12"
+    },
+    {
+     "name": "Bitcoin Magazine",
+     "url": "https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin",
+     "date": "2026-12-11"
+    },
+    {
+     "name": "The Block",
+     "url": "https://theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
+     "date": "2026-12-11"
+    }
+   ],
+   "take": "A hardware wallet protects the key at rest; the signing code still has to be right. I'd update first, then move funds, because updating doesn't protect a key that has already signed.",
+   "diagram": {
+    "title": "Ledger Taproot Flaw: Key Risk",
+    "html": "claude-news/diagrams/2026-12-14-pm-03.html",
+    "seconds": 8
+   },
+   "x_text": "Ledger Bitcoin app before 2.6.0: a small bias in Taproot signing randomness can let a key be recovered after enough signatures, Ledger says. ~1 BTC in transactions consistent with potential exploitation. Update, then move funds.\n\n#Bitcoin #CyberSecurity",
+   "ig_caption": "Your hardware wallet kept the key safe. The signatures may not have. 🔑\n\nHow the diagram works (The Hacker News, 12 Dec; Bitcoin Magazine and The Block, 11 Dec):\n→ Normal: Bitcoin app 2.6.0 makes the one-time signing number (nonce) the way Taproot's spec recommends, so signatures reveal nothing about the key\n→ Older app: Ledger says a small bias in how that randomness was produced means \"with enough signatures from the same key, it can be exploited to recover that key\"\n→ At risk: Taproot (bc1p) accounts that sent bitcoin with an app older than 2.6.0. Accounts that only received, and other address types, are not. Recovery phrase not affected\n→ Ledger says about 1 BTC has been identified in transactions \"consistent with potential exploitation\", a figure that may change. 7 other Ledger apps are also named\n→ Found by developer Robert Clarke, who warned publicly on 10 Dec\n\nMy take: A hardware wallet protects the key at rest; the signing code still has to be right. I'd update first, then move funds, because updating doesn't protect a key that has already signed.\n\nDefences:\n① Update to Bitcoin app 2.6.0, only through Ledger Wallet\n② Then move funds to a new recovery phrase, or at minimum a bc1q account\n③ The next address in the same Taproot account is not enough\n④ Nano S: move Taproot funds to a bc1q account now\n\nSend this to anyone holding bitcoin on a Ledger 👇\n\nDo you know which address type your own wallet uses?\n\nSource: The Hacker News, 12 Dec 2026; Bitcoin Magazine and The Block, 11 Dec 2026\n\n#Ledger #Bitcoin #Taproot #CryptoSecurity #HardwareWallet #CyberSecurity"
+  }
+ ]
+}
