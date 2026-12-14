@@ -1656,6 +1656,48 @@
    "voice": null,
    "title": "F5 AI Guardrails: Reach Inside",
    "typefully_draft_id": null
+  },
+  {
+   "story_key": "hcp-terraform-unauthorized-access-outage-2026-12",
+   "id": "2026-12-14-pm-01",
+   "date": "2026-12-14",
+   "slot": "2026-12-14T17:00:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "HashiCorp pulled Terraform Cloud offline.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "github-bug-bounty-ai-hunting-967k-2026-12",
+   "id": "2026-12-14-pm-02",
+   "date": "2026-12-14",
+   "slot": "2026-12-14T20:00:00",
+   "kind": "carousel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "GitHub paid $967,280 in bug bounties this year. AI helped double the reports.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "ledger-taproot-nonce-signing-flaw-2026-12",
+   "id": "2026-12-14-pm-03",
+   "date": "2026-12-14",
+   "slot": "2026-12-14T21:00:00",
+   "kind": "diagram",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "Ledger Taproot Flaw: Key Risk",
+   "typefully_draft_id": null
   }
  ]
 }
