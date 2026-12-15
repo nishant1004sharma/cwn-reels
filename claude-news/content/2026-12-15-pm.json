@@ -1,0 +1,163 @@
+{
+ "date": "2026-12-15",
+ "run": "pm",
+ "items": [
+  {
+   "id": "2026-12-15-pm-01",
+   "kind": "reel",
+   "category": "AI THREAT",
+   "slot": "2026-12-15T17:00:00",
+   "story_key": "deutz-serdia-updater-agentic-framework-2026-12",
+   "send_to": "whoever approves your vendor updaters",
+   "sources": [
+    {
+     "name": "GBHackers",
+     "url": "https://gbhackers.com/software-updater-hijacked/",
+     "date": "2026-12-15"
+    },
+    {
+     "name": "Cyberpress",
+     "url": "https://cyberpress.org/ai-assisted-hackers-compromise-updates/",
+     "date": "2026-12-15"
+    },
+    {
+     "name": "Field Effect",
+     "url": "https://fieldeffect.com/blog/credential-stealing-vbs-malware-deutz",
+     "date": "2026-12-04"
+    }
+   ],
+   "take": "An updater runs with trust nobody re-checks. I'd keep an inventory of every vendor auto-updater, suspend any one that misbehaves, and rotate credentials from a clean device, not the suspect one.",
+   "reel": {
+    "series": "AI Attack Explained",
+    "hook": "1,000+ devices. One trusted updater.",
+    "segments": [
+     {
+      "say": "More than a thousand devices. One trusted updater.",
+      "show": "Microsoft's 14 Dec report: more than 1,000 devices across hundreds of organisations (via GBHackers, Cyberpress).",
+      "card": "1,000+|devices · hundreds of organisations",
+      "card_style": "stat"
+     },
+     {
+      "say": "Malware came through the Deutz diagnostic software updater.",
+      "show": "Credential-stealing scripts arrived via DeutzUpdateTool.exe, the updater for DEUTZ SerDia engine diagnostics. First seen 2 Dec (Field Effect).",
+      "card": "The vendor's own updater",
+      "card_style": "alert"
+     },
+     {
+      "say": "Microsoft assesses an A I attack framework automated at least part of it. Seven script versions in under two hours.",
+      "show": "Microsoft: an agentic offensive framework, potentially derived from ARTEX, automated at least part of it. It cautions this isn't proof.",
+      "card": "7 versions · under 2 hours",
+      "card_style": "fact"
+     },
+     {
+      "say": "Suspend the updater, then rotate every credential from a clean device.",
+      "show": "My take: inventory every vendor auto-updater. Suspend this one, reimage, rotate creds from a clean device.",
+      "card": "Suspend. Reimage. Rotate.",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever approves your vendor updaters.",
+      "show": "Send this to whoever approves your vendor updaters.",
+      "card": "↗ Send this to whoever approves your vendor updaters"
+     }
+    ]
+   },
+   "x_text": "DEUTZ SerDia updater pushed credential-stealing scripts to 1,000+ devices across hundreds of orgs, per Microsoft. It assesses an agentic AI attack framework, possibly ARTEX-derived, automated part of it. Suspend the updater, rotate creds.\n\n#AISecurity #SupplyChainAttack",
+   "ig_caption": "More than 1,000 devices. The malware came through software they already trusted. 🤖\n\nWhat Microsoft reported on 14 Dec (via GBHackers and Cyberpress, 15 Dec) and Field Effect on 4 Dec:\n→ Credential-stealing scripts reached devices through DeutzUpdateTool.exe, the updater for DEUTZ SerDia engine diagnostic software. Microsoft calls the update path the likely vector\n→ They went after browser passwords and cookies, Windows Credential Manager, SSH keys, AWS and Git credentials\n→ First malicious files on 2 Dec; wide distribution from 3 Dec. More than 1,000 devices across hundreds of organisations\n→ Seven versions of the collection script in under two hours. Microsoft assesses an agentic offensive framework, potentially derived from ARTEX, automated at least part of it, and cautions the patterns alone don't prove an agent directed it\n\nMy take: An updater runs with trust nobody re-checks. I'd keep an inventory of every vendor auto-updater, suspend any one that misbehaves, and rotate credentials from a clean device, not the suspect one.\n\nWhat to do: suspend the SerDia updater (internal shares too), isolate and reimage affected PCs, search proxy logs for deutz-diagnose[.]de, and rotate every credential those PCs held, privileged ones first.\n\nSend this to whoever approves your vendor updaters 👇\n\nCould you list every auto-updater running in your estate today?\n\nSource: Microsoft via GBHackers and Cyberpress, 15 Dec 2026; Field Effect, 4 Dec 2026\n\n#SupplyChainAttack #AISecurity #AgenticAI #Infostealer #ThreatIntel #CyberSecurity"
+  },
+  {
+   "id": "2026-12-15-pm-02",
+   "kind": "carousel",
+   "category": "ATTACK",
+   "slot": "2026-12-15T20:00:00",
+   "story_key": "softseal-m365-spoofing-100-brands-2026-12",
+   "send_to": "whoever owns your email security",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+     "date": "2026-12-14"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+     "date": "2026-12-14"
+    }
+   ],
+   "take": "SPF and DMARC prove which servers sent a message, not who is behind it. Shared mail infrastructure is trust you inherit. I'd get DMARC to reject and teach users a 'pass' isn't a verdict on intent.",
+   "cover": {
+    "hook": "Phishing posing as GitHub and UBS passed SPF, DMARC and ARC. Via Microsoft 365.",
+    "sub": "Guardio's 'SoftSeal' campaign spoofed 100+ brands from October. Microsoft fixed it on 6 Dec (BleepingComputer, THN, 14 Dec)."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "How it worked",
+     "body": "Attackers opened a free Microsoft 365 tenant and added an inbound connector for their own mail server. Microsoft's shared outbound servers relayed and ARC-signed the forged mail, and the brands' SPF records already trust those servers."
+    },
+    {
+     "type": "stat",
+     "big": "100+",
+     "label": "brands impersonated, including GitHub, Cisco, Hilton and UBS",
+     "note": "Guardio estimates ~10 million emails and calls that conservative (BleepingComputer)"
+    },
+    {
+     "type": "point",
+     "title": "Microsoft's response",
+     "body": "Guardio reported it on 9 Nov. Microsoft shipped an out-of-band Defender for Office 365 fix on 6 Dec, added a global containment rule and acted on the tenants. It says there's no evidence of access to customer tenants or data."
+    },
+    {
+     "type": "actions",
+     "title": "Do this week",
+     "items": [
+      "Sign all outbound mail with DKIM",
+      "Move DMARC to quarantine or reject once senders are authenticated",
+      "Read your DMARC aggregate reports",
+      "Keep Enhanced Filtering for Connectors on"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "SPF and DMARC prove which servers sent a message, not who is behind it. Shared mail infrastructure is trust you inherit. I'd get DMARC to reject and teach users a 'pass' isn't a verdict on intent."
+    }
+   ],
+   "question": "Is your domain's DMARC policy at reject yet, or still at none?",
+   "x_text": "Microsoft 365 \"SoftSeal\": Guardio found phishing spoofing 100+ brands (GitHub, Cisco, UBS) that passed SPF, DMARC and ARC by abusing a tenant inbound connector. Microsoft fixed it 6 Dec. Sign with DKIM, push DMARC to reject.\n\n#Phishing #EmailSecurity",
+   "ig_caption": "The phishing emails said GitHub, Cisco and UBS. SPF, DMARC and ARC all said pass. 📧\n\nWhat BleepingComputer and The Hacker News reported (14 Dec), citing Guardio Labs:\n→ A campaign Guardio calls \"SoftSeal\" impersonated more than 100 brands, including GitHub, Cisco, Accenture, Hilton, American Airlines and UBS, starting in October\n→ Attackers opened a free Microsoft 365 tenant and added an inbound connector for their own mail server\n→ Microsoft's shared outbound servers relayed and ARC-signed the forged mail. The brands' SPF records already trust those servers, so checks passed and mail landed in inboxes\n→ Guardio estimates around 10 million emails and calls that conservative\n→ Reported 9 Nov. Microsoft shipped an out-of-band Defender for Office 365 fix on 6 Dec and says there's no evidence of access to customer tenants or data\n\nMy take: SPF and DMARC prove which servers sent a message, not who is behind it. Shared mail infrastructure is trust you inherit. I'd get DMARC to reject and teach users a 'pass' isn't a verdict on intent.\n\nWhat to do: sign all outbound mail with DKIM, move DMARC to quarantine or reject once your senders are authenticated, read your aggregate reports, and keep Enhanced Filtering for Connectors on.\n\nSend this to whoever owns your email security 👇\n\nIs your domain's DMARC policy at reject yet, or still at none?\n\nSource: BleepingComputer and The Hacker News, 14 Dec 2026\n\n#EmailSecurity #Phishing #Microsoft365 #DMARC #Spoofing #CyberSecurity"
+  },
+  {
+   "id": "2026-12-15-pm-03",
+   "kind": "diagram",
+   "category": "ZERO-DAY",
+   "slot": "2026-12-15T21:00:00",
+   "story_key": "mitel-micollab-misa-2026-0015",
+   "send_to": "whoever runs your Mitel phone system",
+   "sources": [
+    {
+     "name": "Mitel MISA-2026-0015",
+     "url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+     "date": "2026-12-10"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+     "date": "2026-12-14"
+    },
+    {
+     "name": "NHS England Digital CC-4908",
+     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4908",
+     "date": "2026-12-14"
+    }
+   ],
+   "take": "With no patch, the hardening script is the control, even if it breaks a feature. I'd take the outage over the exposure, then hunt on these boxes, because hardening doesn't remove someone already in.",
+   "diagram": {
+    "title": "MiCollab Zero-Day: No Patch Yet",
+    "html": "claude-news/diagrams/2026-12-15-pm-03.html",
+    "seconds": 8
+   },
+   "x_text": "Mitel MiCollab 10.3 (10.3.0.18) and earlier and MiVB SVI R2.1.0.9 and earlier: flaws are being actively exploited, Mitel says (MISA-2026-0015). No patch or CVE ids yet; only a hardening script, revised 10 Dec. Apply it now.\n\n#ZeroDay #CyberSecurity",
+   "ig_caption": "Actively exploited. Rated critical. No patch yet. 📞\n\nHow the diagram works (Mitel advisory MISA-2026-0015, updated 10 Dec; The Hacker News and NHS England, 14 Dec):\n→ Affected: Mitel MiCollab 10.3 (10.3.0.18) and earlier, and MiVoice Business Solution Virtual Instance R2.1.0.9 and earlier\n→ Exposed and not hardened: Mitel says the vulnerabilities \"are being actively exploited\". It hasn't disclosed the method, the attackers or the scale, and no CVE ids are published\n→ Hardened: Mitel's script restricts access to the affected services. It warns the mitigations impact some functionality. Revised on 10 Dec for wider compatibility\n→ Updates are \"in development\". NHS England rates further exploitation \"highly likely\"\n\nMy take: With no patch, the hardening script is the control, even if it breaks a feature. I'd take the outage over the exposure, then hunt on these boxes, because hardening doesn't remove someone already in.\n\nDefences:\n① Apply Mitel's hardening script now (KB000129466)\n② Start with systems reachable from untrusted networks\n③ Check for signs of compromise\n④ Patch the day Mitel ships updates\n\nSend this to whoever runs your Mitel phone system 👇\n\nDo you know which of your phone and collaboration servers face the internet?\n\nSource: Mitel MISA-2026-0015, 10 Dec 2026; The Hacker News and NHS England Digital, 14 Dec 2026\n\n#Mitel #MiCollab #ZeroDay #PatchNow #VoIP #CyberSecurity"
+  }
+ ]
+}
