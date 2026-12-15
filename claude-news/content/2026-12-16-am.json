@@ -1,0 +1,153 @@
+{
+ "date": "2026-12-16",
+ "run": "am",
+ "items": [
+  {
+   "id": "2026-12-16-am-01",
+   "kind": "reel",
+   "category": "BREACH",
+   "slot": "2026-12-16T08:30:00",
+   "story_key": "trend-micro-partner-portal-nemesiis-leak-2026-12",
+   "send_to": "whoever patches your IIS servers",
+   "sources": [
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/205642/cyber-crime/trend-micro-confirms-partner-portal-leak-after-nemesiis-attack.html",
+     "date": "2026-12-15"
+    }
+   ],
+   "take": "Nobody is too security-savvy to get hit by a mass-exploited bug. Once a vendor portal leaks, I'd treat that password as burned and check everywhere it was reused, admin accounts first.",
+   "reel": {
+    "series": "Breach of the Day",
+    "hook": "A security vendor. Hit by NemesIIS.",
+    "segments": [
+     {
+      "say": "A security vendor got hit by the I I S flaw everyone is patching.",
+      "show": "Trend Micro confirmed NemesIIS attacks reached its own systems (Security Affairs, 15 Dec).",
+      "card": "Trend Micro|hit by NemesIIS",
+      "card_style": "stat"
+     },
+     {
+      "say": "Data leaked from one server: partner names, emails, usernames and portal passwords.",
+      "show": "Leaked from one IIS server: partner portal names, company names, emails, usernames and passwords.",
+      "card": "Partner portal passwords leaked",
+      "card_style": "alert"
+     },
+     {
+      "say": "Trend Micro reset every affected password and says its products were not affected.",
+      "show": "All affected passwords reset. No unauthorised logins confirmed so far. Over 50,000 group assets reviewed.",
+      "card": "50,000+ assets checked",
+      "card_style": "fact"
+     },
+     {
+      "say": "Partners: change any reused password today.",
+      "show": "My take: treat a leaked vendor portal password as burned. Check where it was reused, admin accounts first.",
+      "card": "Reused it? Change it.",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever patches your I I S servers.",
+      "show": "Send this to whoever patches your IIS servers.",
+      "card": "↗ Send this to whoever patches your IIS servers"
+     }
+    ]
+   },
+   "x_text": "Trend Micro says NemesIIS (Microsoft IIS) attacks reached its own systems: partner portal names, emails, usernames and passwords leaked from one IIS server. Passwords reset, no products affected, it says.\n\n#DataBreach #CyberSecurity",
+   "ig_caption": "A security vendor got hit by the IIS flaw everyone is patching. 🛡️\n\nWhat Security Affairs reported (15 Dec), citing Trend Micro's notice:\n→ Trend Micro confirmed attacks exploiting NemesIIS, the Microsoft IIS flaw disclosed on 8 Dec, reached its own systems\n→ Information leaked from one IIS server: partner portal first and last names, company names, email addresses, usernames and portal passwords\n→ It identified over 50,000 assets across the group that could be affected, and says it detected and contained other attempts early\n→ All affected passwords have been reset, no unauthorised logins using the data are confirmed so far, and it says there is no impact on its products, services or contracts\n\nMy take: Nobody is too security-savvy to get hit by a mass-exploited bug. Once a vendor portal leaks, I'd treat that password as burned and check everywhere it was reused, admin accounts first.\n\nWhat to do: if you use Trend Micro's partner portal, change that password anywhere you reused it and watch for phishing posing as Trend Micro. If you run IIS, confirm the NemesIIS patch is installed and the server restarted.\n\nSend this to whoever patches your IIS servers 👇\n\nIf your vendor's portal leaked your password today, would you know where else you'd used it?\n\nSource: Security Affairs, 15 Dec 2026\n\n#TrendMicro #NemesIIS #DataBreach #IIS #PatchNow #CyberSecurity"
+  },
+  {
+   "id": "2026-12-16-am-02",
+   "kind": "carousel",
+   "category": "BREACH",
+   "slot": "2026-12-16T10:00:00",
+   "story_key": "metlife-group-benefits-portals-8k-2026-12",
+   "send_to": "whoever manages your employee benefits",
+   "sources": [
+    {
+     "name": "MetLife Form 8-K (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001099219/000109921926000069/met-20261118.htm",
+     "date": "2026-12-15"
+    }
+   ],
+   "take": "An 8-K tells you something happened, not what. I'd assume benefits data is in scope until told otherwise and warn employees now about phishing that uses it, rather than wait for the letters.",
+   "cover": {
+    "hook": "MetLife told the SEC: data in its US Group Benefits portals was exposed.",
+    "sub": "8-K signed 15 Dec. Detected 18 Nov. What the filing says, and what it doesn't."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "What MetLife says",
+     "body": "MetLife identified a security event affecting its U.S. Group Benefits portals on 18 Nov. It took certain systems down, added security measures, hired external forensic experts and notified law enforcement. Certain data in the portals was exposed."
+    },
+    {
+     "type": "point",
+     "title": "What it doesn't say",
+     "body": "The filing doesn't say what data was exposed, how many people are affected, who the attacker was or how they got in. MetLife says it isn't aware of fraudulent or attempted misuse and will notify customers and regulators as the law requires."
+    },
+    {
+     "type": "stat",
+     "big": "< 1 day",
+     "label": "the affected systems were offline",
+     "note": "No operational impact on other systems, per the 8-K"
+    },
+    {
+     "type": "actions",
+     "title": "Do this this week",
+     "items": [
+      "Ask your benefits provider if your staff's data is in scope",
+      "Warn employees about benefits-themed phishing",
+      "Check who in HR has portal admin access, and use MFA",
+      "Track the notification letters when they come"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "An 8-K tells you something happened, not what. I'd assume benefits data is in scope until told otherwise and warn employees now about phishing that uses it, rather than wait for the letters."
+    }
+   ],
+   "question": "If your benefits provider was breached, how fast would you hear about it?",
+   "x_text": "MetLife 8-K: a security event hit its U.S. Group Benefits portals on 18 Nov and certain data was exposed. Systems offline less than a day; data types and numbers not disclosed. Expect benefits-themed phishing.\n\n#DataBreach #CyberSecurity",
+   "ig_caption": "MetLife told the SEC that data in its US Group Benefits portals was exposed. 📄\n\nWhat MetLife's Form 8-K (signed 15 Dec) says:\n→ It identified a security event affecting its U.S. Group Benefits portals on 18 Nov 2026\n→ Certain systems were taken down and were offline for less than a day, with no operational impact on other systems\n→ Certain data within the portals was exposed. The filing doesn't say what data or how many people\n→ External forensic experts are engaged, law enforcement was notified, and MetLife says it isn't aware of fraudulent or attempted misuse of the data\n→ It doesn't expect a material impact on its finances, based on what it knows now\n\nMy take: An 8-K tells you something happened, not what. I'd assume benefits data is in scope until told otherwise and warn employees now about phishing that uses it, rather than wait for the letters.\n\nWhat to do: ask your benefits provider whether your employees are in scope, warn staff about benefits-themed phishing, and check MFA on your HR team's portal accounts.\n\nSend this to whoever manages your employee benefits 👇\n\nIf your benefits provider was breached, how fast would you hear about it?\n\nSource: MetLife Form 8-K (SEC), 15 Dec 2026\n\n#MetLife #DataBreach #SEC #EmployeeBenefits #Phishing #CyberSecurity"
+  },
+  {
+   "id": "2026-12-16-am-03",
+   "kind": "diagram",
+   "category": "PATCH NOW",
+   "slot": "2026-12-16T12:00:00",
+   "story_key": "CVE-2026-123903",
+   "send_to": "whoever runs your vCenter",
+   "sources": [
+    {
+     "name": "The Register (via TechNewsTube)",
+     "url": "https://technewstube.com/the-register/1893411/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack/",
+     "date": "2026-12-15"
+    },
+    {
+     "name": "Deepwatch CA-26-053",
+     "url": "https://www.deepwatch.com/labs/ca-26-053-critical-vmware-vcenter-authentication-bypass-cve-2026-123903/",
+     "date": "2026-11-25"
+    },
+    {
+     "name": "Threadlinqs TL-2026-8442",
+     "url": "https://intel.threadlinqs.com/threat/TL-2026-8442",
+     "date": "2026-12-15"
+    },
+    {
+     "name": "Kudelski Security",
+     "url": "https://kudelskisecurity.com/research/vmware-vcenter-authentication-bypass-in-vmware-directory-service---critical",
+     "date": "2026-11-24"
+    }
+   ],
+   "take": "Patching closes the bypass, but a stolen signing key still works. If your vCenter was reachable before patching, I'd rotate the signing cert and treat it as compromised until the hunt says otherwise.",
+   "diagram": {
+    "title": "vCenter Flaw: Login Skipped",
+    "html": "claude-news/diagrams/2026-12-16-am-03.html",
+    "seconds": 8
+   },
+   "x_text": "VMware vCenter CVE-2026-123903 (CVSS 9.8, vmdir auth bypass) is exploited; CISA added it to KEV on 15 Dec. Hive Pro says an AI-assisted attacker took SSO admin and the SAML signing key. Patch, then rotate.\n\n#PatchNow #CyberSecurity",
+   "ig_caption": "No credentials. SSO admin anyway. 🔑\n\nHow the diagram works (The Register, Threadlinqs, 15 Dec; Deepwatch and Kudelski, Nov):\n→ Patched vCenter: the SSO directory service (vmdir) checks who you are before any privileged directory access\n→ Unpatched: CVE-2026-123903 (CVSS 9.8, VMSA-2026-0011) lets an unauthenticated attacker with network access bypass that check\n→ Hive Pro, reported by The Register, says an AI-assisted attacker hit an unpatched internet-facing vCenter 8.0 in Japan, created a rogue admin and extracted the SAML token-signing key\n→ CISA added it to its Known Exploited Vulnerabilities catalog on 15 Dec. Broadcom has no workaround\n\nMy take: Patching closes the bypass, but a stolen signing key still works. If your vCenter was reachable before patching, I'd rotate the signing cert and treat it as compromised until the hunt says otherwise.\n\nDefences:\n① Patch to 9.1.2, 9.0.2.0300 or 8.0 U3m\n② Keep vCenter and its directory service off the internet\n③ Exposed before patching? Rotate the STS signing cert and reset SSO admin passwords\n④ Hunt for new SSO admins and logins from unfamiliar IPs\n\nSend this to whoever runs your vCenter 👇\n\nCould you tell today whether someone added an SSO admin to your vCenter last month?\n\nSource: The Register, 15 Dec 2026; Deepwatch CA-26-053; Kudelski Security\n\n#VMware #vCenter #PatchNow #AIThreats #IdentitySecurity #CyberSecurity"
+  }
+ ]
+}
