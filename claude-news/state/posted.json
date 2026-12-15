@@ -1600,6 +1600,48 @@
    "voice": "edge-tts:en-US-AndrewMultilingualNeural",
    "title": "Etherscan: attackers on some of its servers.",
    "typefully_draft_id": null
+  },
+  {
+   "story_key": "deutz-serdia-updater-agentic-framework-2026-12",
+   "id": "2026-12-15-pm-01",
+   "date": "2026-12-15",
+   "slot": "2026-12-15T17:00:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "1,000+ devices. One trusted updater.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "softseal-m365-spoofing-100-brands-2026-12",
+   "id": "2026-12-15-pm-02",
+   "date": "2026-12-15",
+   "slot": "2026-12-15T20:00:00",
+   "kind": "carousel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "Phishing posing as GitHub and UBS passed SPF, DMARC and ARC. Via Microsoft 365.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "mitel-micollab-misa-2026-0015",
+   "id": "2026-12-15-pm-03",
+   "date": "2026-12-15",
+   "slot": "2026-12-15T21:00:00",
+   "kind": "diagram",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "MiCollab Zero-Day: No Patch Yet",
+   "typefully_draft_id": null
   }
  ]
 }
