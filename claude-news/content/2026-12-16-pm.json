@@ -1,0 +1,154 @@
+{
+ "date": "2026-12-16",
+ "run": "pm",
+ "items": [
+  {
+   "id": "2026-12-16-pm-01",
+   "kind": "reel",
+   "category": "BREACH",
+   "slot": "2026-12-16T17:00:00",
+   "story_key": "radnet-deephealth-three-incidents-2026-12",
+   "send_to": "whoever owns your vendor integrations",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/",
+     "date": "2026-12-14"
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/radnet-radiology-company-reports-cyberattacks",
+     "date": "2026-12-15"
+    }
+   ],
+   "take": "Three incidents in three months tells me the first fix didn't close every door. I'd list every vendor server that touches patient data and check who still holds credentials to it.",
+   "reel": {
+    "series": "Breach of the Day",
+    "hook": "Three intrusions in three months.",
+    "segments": [
+     {
+      "say": "Three intrusions. Three months. One imaging giant.",
+      "show": "RadNet disclosed three cybersecurity incidents in an SEC filing (SecurityWeek, 14 Dec).",
+      "card": "3 incidents|Oct · Nov · Dec",
+      "card_style": "stat"
+     },
+     {
+      "say": "October: a flaw in older e R A D software. November: a third-party data transfer server.",
+      "show": "Oct: older eRAD releases exploited, one DeepHealth customer's data accessed. Nov: a third-party server for eRAD data transfers; patient records may be exposed.",
+      "card": "Patient data may be exposed",
+      "card_style": "alert"
+     },
+     {
+      "say": "December: its DeepHealth cloud. Services still being restored.",
+      "show": "Dec: DeepHealth's cloud environment, disrupting some customers and RadNet centres. Still restoring as of 11 Dec.",
+      "card": "400+ imaging centres|11 US states",
+      "card_style": "fact"
+     },
+     {
+      "say": "Patch old releases. Audit every third-party server.",
+      "show": "My take: list every vendor server that touches patient data and check who still holds credentials to it.",
+      "card": "Patch old. Audit vendors.",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever owns your vendor integrations.",
+      "show": "Send this to whoever owns your vendor integrations.",
+      "card": "↗ Send this to whoever owns your vendor integrations"
+     }
+    ]
+   },
+   "x_text": "RadNet (DeepHealth, eRAD) disclosed three cyber incidents in three months: an older eRAD flaw in Oct, a third-party transfer server in Nov, its cloud in Dec. Patient data may be exposed; numbers not disclosed.\n\n#DataBreach #CyberSecurity",
+   "ig_caption": "Three intrusions in three months. One medical imaging giant. 🏥\n\nWhat RadNet's SEC filing says (SecurityWeek, 14 Dec; The Record, 15 Dec):\n→ October: attackers exploited a flaw in older releases of eRAD, DeepHealth's imaging workflow software, and reached one customer's data\n→ November: a third-party server used for eRAD data transfers was breached. Patient records may have been exposed; RadNet moved the service and disabled potentially exposed credentials\n→ December: DeepHealth's cloud environment was hit, disrupting some customers and RadNet imaging centres. Still restoring as of 11 Dec\n→ RadNet says it has seen an increase in AI-assisted intrusion attempts, but has not attributed these incidents to AI. No patient numbers disclosed, no group has claimed it\n\nMy take: Three incidents in three months tells me the first fix didn't close every door. I'd list every vendor server that touches patient data and check who still holds credentials to it.\n\nWhat to do: patch old releases of clinical software, inventory the third-party servers that move your data, and rotate credentials they hold after any incident.\n\nSend this to whoever owns your vendor integrations 👇\n\nCould you name every third-party server that moves your patient or customer data?\n\nSource: SecurityWeek, 14 Dec 2026; The Record, 15 Dec 2026\n\n#RadNet #DataBreach #HealthcareSecurity #ThirdPartyRisk #SupplyChainSecurity #CyberSecurity"
+  },
+  {
+   "id": "2026-12-16-pm-02",
+   "kind": "carousel",
+   "category": "AI THREAT",
+   "slot": "2026-12-16T20:00:00",
+   "story_key": "krebs-ai-attack-tools-tech-debt-2026-12",
+   "send_to": "whoever owns your exposed servers",
+   "sources": [
+    {
+     "name": "Krebs on Security",
+     "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+     "date": "2026-12-15"
+    }
+   ],
+   "take": "AI attackers don't need new tricks; they find old debt faster. I'd start with what's exposed to the internet that nobody owns, and alert on behaviour like disabled security tools, not just known indicators.",
+   "cover": {
+    "hook": "One AI attack agent ran 270+ commands in under an hour. Your tech debt is the target.",
+    "sub": "Krebs on Security, 15 Dec: what the FBI, Huntress, Hunt Intelligence and Censys are seeing."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "The FBI warning",
+     "body": "The FBI warned (PSA261205) about automated attacks from ARTEX, an AI pentest tool first released on GitHub in July 2026. Its developer pulled the code in October, but it was forked into copycats such as CyberStrikeAI and Cairn."
+    },
+    {
+     "type": "stat",
+     "big": "270+",
+     "label": "commands one agent ran in under an hour",
+     "note": "82 of them in a single 10-minute window (Huntress, 7 Dec)"
+    },
+    {
+     "type": "point",
+     "title": "How often it works",
+     "body": "Hunt Intelligence estimates 5 to 10 percent of ARTEX targets are breached, and ties nearly 12,000 unique IPs to active ARTEX platforms in the past 30 days. One vendor's estimate, but the direction is clear."
+    },
+    {
+     "type": "point",
+     "title": "Why it's tech debt",
+     "body": "Censys counted nearly 1.5 million internet-facing Microsoft servers vulnerable to one recent flaw, with only a low single-digit percentage patched the day after the fix. Agents find the unpatched ones first."
+    },
+    {
+     "type": "actions",
+     "title": "Do this this week",
+     "items": [
+      "Cut internet exposure you don't need",
+      "Alert on behaviour: account spikes, disabled security tools",
+      "Watch for unusual outbound traffic",
+      "Remove single points of failure"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "AI attackers don't need new tricks; they find old debt faster. I'd start with what's exposed to the internet that nobody owns, and alert on behaviour like disabled security tools, not just known indicators."
+    }
+   ],
+   "question": "What's the oldest internet-facing server in your estate that nobody owns?",
+   "x_text": "ARTEX and its forks (CyberStrikeAI, Cairn): Huntress saw one AI agent run 270+ commands in under an hour; Hunt Intelligence estimates 5-10% of targets get breached. The fix is old: cut exposure, patch fast.\n\n#AISecurity #CyberSecurity",
+   "ig_caption": "One AI attack agent ran more than 270 commands in under an hour. 🤖\n\nWhat Krebs on Security reported (15 Dec):\n→ The FBI warned (PSA261205) about automated attacks from ARTEX, an AI pentest tool released on GitHub in July 2026, pulled in October and forked into copycats such as CyberStrikeAI and Cairn\n→ Huntress: in one incident an agent ran over 270 commands in under an hour, 82 in one 10-minute interval\n→ Hunt Intelligence estimates 5 to 10 percent of ARTEX targets are breached, with nearly 12,000 unique IPs tied to active ARTEX platforms in 30 days\n→ Censys: nearly 1.5 million internet-facing Microsoft servers were vulnerable to one recent flaw, and only a low single-digit percentage were patched the day after the fix\n\nMy take: AI attackers don't need new tricks; they find old debt faster. I'd start with what's exposed to the internet that nobody owns, and alert on behaviour like disabled security tools, not just known indicators.\n\nWhat to do: remove internet exposure you don't need, detect on behaviour (account activity spikes, disabled security tools, unusual outbound traffic) and avoid single points of failure.\n\nSend this to whoever owns your exposed servers 👇\n\nWhat's the oldest internet-facing server in your estate that nobody owns?\n\nSource: Krebs on Security, 15 Dec 2026\n\n#AISecurity #ARTEX #AgenticAI #TechDebt #PatchManagement #CyberSecurity"
+  },
+  {
+   "id": "2026-12-16-pm-03",
+   "kind": "diagram",
+   "category": "PATCH NOW",
+   "slot": "2026-12-16T21:00:00",
+   "story_key": "CVE-2026-141110",
+   "send_to": "whoever runs your NetScaler",
+   "x": true,
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+     "date": "2026-12-15"
+    },
+    {
+     "name": "SecurityOnline CVE Watchtower",
+     "url": "https://securityonline.info/cve-watchtower/cve-2026-141110/",
+     "date": "2026-12-15"
+    }
+   ],
+   "take": "Management interfaces should never be reachable from networks you don't trust, patched or not. If yours was exposed before this fix, I'd assume the config was read and rotate any secrets stored in it.",
+   "diagram": {
+    "title": "NetScaler SVM: AI Agent Got In",
+    "html": "claude-news/diagrams/2026-12-16-pm-03.html",
+    "seconds": 8
+   },
+   "x_text": "Citrix NetScaler SVM CVE-2026-141110 (CVSS 9.4 auth bypass) is exploited. Defused Cyber says a suspected AI pentest agent on 3 rotating IPs spent six hours on recon and config theft. Patch to 14.1-73.64 / 13.1-64.43.\n\n#PatchNow #CyberSecurity",
+   "ig_caption": "A suspected AI agent. Six hours inside a NetScaler. 🔓\n\nHow the diagram works (The Hacker News, 15 Dec; SecurityOnline):\n→ Patched NetScaler SVM: the management interface checks who you are before giving access to restricted resources\n→ Unpatched: CVE-2026-141110 (CVSS 9.4) lets an unauthenticated attacker with access to the SVM management interface bypass that check\n→ Defused Cyber says a single suspected AI pentest agent, rotating across three IPs, used the public exploit, then spent six hours on recon, config theft, egress tests and tampering\n→ Citrix patched it last week. Affected: NetScaler SVM before 14.1-73.64 and before 13.1-64.43\n\nMy take: Management interfaces should never be reachable from networks you don't trust, patched or not. If yours was exposed before this fix, I'd assume the config was read and rotate any secrets stored in it.\n\nDefences:\n① Update SVM to 14.1-73.64 or 13.1-64.43 and later\n② Restrict access to the SVM management interface\n③ Keep it off untrusted networks\n④ Review logs and exposed services for earlier access\n\nSend this to whoever runs your NetScaler 👇\n\nWho in your team can say today which networks reach your appliance management interfaces?\n\nSource: The Hacker News, 15 Dec 2026; SecurityOnline CVE Watchtower\n\n#Citrix #NetScaler #PatchNow #AgenticAI #ZeroTrust #CyberSecurity"
+  }
+ ]
+}
