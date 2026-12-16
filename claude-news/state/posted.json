@@ -1544,6 +1544,49 @@
    "voice": null,
    "title": "vCenter Flaw: Login Skipped",
    "typefully_draft_id": null
+  },
+  {
+   "story_key": "radnet-deephealth-three-incidents-2026-12",
+   "id": "2026-12-16-pm-01",
+   "date": "2026-12-16",
+   "slot": "2026-12-16T17:00:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "Three intrusions in three months.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "krebs-ai-attack-tools-tech-debt-2026-12",
+   "id": "2026-12-16-pm-02",
+   "date": "2026-12-16",
+   "slot": "2026-12-16T20:00:00",
+   "kind": "carousel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "One AI attack agent ran 270+ commands in under an hour. Your tech debt is the target.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "CVE-2026-141110",
+   "id": "2026-12-16-pm-03",
+   "date": "2026-12-16",
+   "slot": "2026-12-16T21:00:00",
+   "kind": "diagram",
+   "networks": [
+    "instagram",
+    "youtube",
+    "x"
+   ],
+   "voice": null,
+   "title": "NetScaler SVM: AI Agent Got In",
+   "typefully_draft_id": 12714210
   }
  ]
 }
