@@ -1,0 +1,138 @@
+{
+ "date": "2026-12-17",
+ "run": "am",
+ "items": [
+  {
+   "id": "2026-12-17-am-01",
+   "kind": "reel",
+   "category": "AI THREAT",
+   "slot": "2026-12-17T08:30:00",
+   "story_key": "allstate-ai-driven-attack-insurer-wave-2026-12",
+   "send_to": "whoever owns your incident response plan",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
+     "date": "2026-12-16"
+    }
+   ],
+   "take": "Containment that takes the business offline for weeks is an incident of its own. I'd rehearse how to isolate systems while agents can still sell and serve, before the next attack forces the choice.",
+   "reel": {
+    "series": "Breach of the Day",
+    "hook": "Allstate says A.I. drove the attack.",
+    "segments": [
+     {
+      "say": "Allstate says its attack was likely driven by A I.",
+      "show": "Allstate: suspicious activity detected 18 Nov is believed to have been AI-driven. It hasn't explained AI's role (SecurityWeek, 16 Dec).",
+      "card": "Allstate|AI-driven attack, it says",
+      "card_style": "stat"
+     },
+     {
+      "say": "Containing it disrupted service, agent support and new policy sales.",
+      "show": "Containment disrupted service to customers, support for agents and sales of new policies. Nationwide outages began 23 Nov.",
+      "card": "Nationwide outages from 23 Nov",
+      "card_style": "alert"
+     },
+     {
+      "say": "Athene, hit separately, credits A I tools with helping detect its intrusion.",
+      "show": "Athene detected an intrusion on 9 Dec and credits its AI tools with helping detect it. No evidence links the attacks.",
+      "card": "Athene: AI helped detect it",
+      "card_style": "fact"
+     },
+     {
+      "say": "Plan how you contain without going dark.",
+      "show": "My take: containment that takes the business offline for weeks is an incident of its own. Rehearse it.",
+      "card": "Contain without going dark",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever owns your incident response plan.",
+      "show": "Send this to whoever owns your incident response plan.",
+      "card": "↗ Send this to whoever owns your incident response plan"
+     }
+    ]
+   },
+   "x_text": "Allstate says suspicious activity detected 18 Nov is believed to have been AI-driven; containment caused nationwide outages from 23 Nov. Athene and MetLife also disclosed incidents. No evidence links them.\n\n#AISecurity #CyberSecurity",
+   "ig_caption": "Allstate says its attack was likely driven by AI. 🤖\n\nWhat SecurityWeek reported (16 Dec):\n→ Allstate says suspicious activity detected on 18 Nov is believed to have been driven by AI. It hasn't explained AI's role\n→ Its containment measures disrupted service to customers, support for agents and sales of new policies, with nationwide outages from 23 Nov\n→ Allstate hasn't said whether any information was compromised\n→ Athene detected a separate intrusion on 9 Dec and credits its own AI tools with helping detect it. MetLife and Principal also disclosed incidents\n→ SecurityWeek says no evidence links the attacks\n\nMy take: Containment that takes the business offline for weeks is an incident of its own. I'd rehearse how to isolate systems while agents can still sell and serve, before the next attack forces the choice.\n\nWhat to do: test how fast you can isolate a compromised segment without stopping sales and support, and decide in advance who signs off on taking systems down.\n\nSend this to whoever owns your incident response plan 👇\n\nIf you had to contain an attack today, what would stay running?\n\nSource: SecurityWeek, 16 Dec 2026\n\n#Allstate #AIThreats #IncidentResponse #Insurance #CyberAttack #CyberSecurity"
+  },
+  {
+   "id": "2026-12-17-am-02",
+   "kind": "carousel",
+   "category": "THREAT INTEL",
+   "slot": "2026-12-17T10:00:00",
+   "story_key": "eu-sanctions-shahid-kaveh-irgc-fridge-attacks-2026-12",
+   "send_to": "whoever runs your building systems",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/",
+     "date": "2026-12-15"
+    }
+   ],
+   "take": "Fridges and freezers are OT, even if facilities owns them. I'd find every refrigeration and HVAC controller reachable from the internet and pull it off this week. Sanctions don't patch anything.",
+   "cover": {
+    "hook": "Supermarket fridges heated to 50°C. The EU just sanctioned the unit it blames.",
+    "sub": "EU Council, 14 Dec: 3 Iranians and IRGC cyber unit Shahid Kaveh. What happened, and what it means for your OT."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "What happened in October",
+     "body": "On 11-12 October, refrigerators and freezers across more than 700 European supermarkets were affected. Hackers exploited controller vulnerabilities and raised temperatures to 50°C (122°F)."
+    },
+    {
+     "type": "point",
+     "title": "Who the EU blames",
+     "body": "On 14 Dec the Council of the EU sanctioned Shahid Kaveh, a cyber unit in the IRGC Electronic and Cyber Centre, and three Iranians, including the centre's leader. Asset freezes for all four, travel bans for the three individuals."
+    },
+    {
+     "type": "stat",
+     "big": "15+",
+     "label": "fires, per the EU Council",
+     "note": "From the October refrigeration attacks and attacks on small hydro plants, plus stock losses"
+    },
+    {
+     "type": "actions",
+     "title": "Do this this week",
+     "items": [
+      "List every refrigeration and HVAC controller reachable from the internet",
+      "Take them off the internet or put them behind a VPN",
+      "Change default passwords and update controller firmware",
+      "Alert on setpoint changes outside business hours"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "Fridges and freezers are OT, even if facilities owns them. I'd find every refrigeration and HVAC controller reachable from the internet and pull it off this week. Sanctions don't patch anything."
+    }
+   ],
+   "question": "Who in your organisation owns the controllers on your fridges and HVAC?",
+   "x_text": "EU sanctions Shahid Kaveh, an IRGC cyber unit, and 3 Iranians over attacks on industrial control systems. In October, fridges in 700+ European supermarkets were pushed to 50°C via controller flaws.\n\n#OTSecurity #CyberSecurity",
+   "ig_caption": "Supermarket fridges heated to 50°C. The EU just sanctioned the unit it blames. 🧊\n\nWhat SecurityWeek reported (15 Dec):\n→ On 11-12 October, refrigerators and freezers in more than 700 European supermarkets were affected: hackers exploited controller vulnerabilities and raised temperatures to 50°C\n→ On 14 Dec the Council of the EU sanctioned Shahid Kaveh, a cyber unit in the IRGC Electronic and Cyber Centre, plus three Iranians, including the centre's leader\n→ The Council lists it for large-scale campaigns against industrial control systems for sabotage against France and other countries\n→ Per the Council, the refrigeration attacks and attacks on small hydro plants caused financial damage, stock losses and at least 15 fires\n→ A second wave in November was claimed by pro-Russian hacktivists and isn't attributed to a known actor\n\nMy take: Fridges and freezers are OT, even if facilities owns them. I'd find every refrigeration and HVAC controller reachable from the internet and pull it off this week. Sanctions don't patch anything.\n\nWhat to do: find internet-reachable refrigeration and HVAC controllers, take them off the internet, change default passwords and alert on setpoint changes.\n\nSend this to whoever runs your building systems 👇\n\nWho in your organisation owns the controllers on your fridges and HVAC?\n\nSource: SecurityWeek, 15 Dec 2026, citing the Council of the EU\n\n#OTSecurity #ICS #Iran #Sanctions #CriticalInfrastructure #CyberSecurity"
+  },
+  {
+   "id": "2026-12-17-am-03",
+   "kind": "diagram",
+   "category": "PATCH NOW",
+   "slot": "2026-12-17T12:00:00",
+   "story_key": "CVE-2026-120017",
+   "send_to": "whoever runs your SAP basis team",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
+     "date": "2026-12-16"
+    }
+   ],
+   "take": "A month from patch to automated attacks is the new normal for SAP. If your SAML endpoints were reachable while unpatched, I'd check for new admin logons and role changes, not just install the fix.",
+   "diagram": {
+    "title": "SAP SAML Flaw: Unsigned Login",
+    "html": "claude-news/diagrams/2026-12-17-am-03.html",
+    "seconds": 8
+   },
+   "x_text": "SAP NetWeaver CVE-2026-120017 (max severity, SAML SSO) is exploited: Onapsis saw automated forged, unsigned SAML responses naming SAP* and DDIC, about a month after SAP's November patch.\n\n#PatchNow #CyberSecurity",
+   "ig_caption": "No password. No IdP account. Just a username. 🔓\n\nHow the diagram works (SecurityWeek, 16 Dec, citing Onapsis):\n→ Patched SAP NetWeaver AS ABAP: a SAML 2.0 login is only accepted if the identity provider's signature checks out\n→ Unpatched: CVE-2026-120017 means the signature on incoming SAML assertions isn't verified\n→ An unauthenticated attacker with network access and an existing username can forge a login response and impersonate ABAP users, privileged ones included. No IdP account needed\n→ Onapsis saw automated in-the-wild exploitation last week, about a month after SAP's November patches, with unsigned responses naming SAP* and DDIC. It doesn't mention successful logons\n\nMy take: A month from patch to automated attacks is the new normal for SAP. If your SAML endpoints were reachable while unpatched, I'd check for new admin logons and role changes, not just install the fix.\n\nDefences:\n① Apply SAP's latest NetWeaver patches now\n② Not using SAML SSO? Keep SAML endpoints off the internet\n③ Secure standard users like SAP* and DDIC\n④ Hunt for SAML logins with no IdP round trip, and unknown accounts or role changes\n\nSend this to whoever runs your SAP basis team 👇\n\nWould you spot a login that never touched your identity provider?\n\nSource: SecurityWeek, 16 Dec 2026, citing Onapsis\n\n#SAP #NetWeaver #SAML #PatchNow #ERPSecurity #CyberSecurity"
+  }
+ ]
+}
