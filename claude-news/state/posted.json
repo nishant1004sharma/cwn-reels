@@ -1,146 +1,6 @@
 {
  "posted": [
   {
-   "story_key": "maileva-la-poste-22m-names-addresses-2026-11",
-   "id": "2026-11-16-am-01",
-   "date": "2026-11-16",
-   "slot": "2026-11-16T08:30:00",
-   "kind": "reel",
-   "networks": [
-    "instagram",
-    "youtube"
-   ],
-   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
-   "title": "22 million names and home addresses.",
-   "typefully_draft_id": null
-  },
-  {
-   "story_key": "project-zero-full-x-disclosure-policy-2026-11",
-   "id": "2026-11-16-am-02",
-   "date": "2026-11-16",
-   "slot": "2026-11-16T10:00:00",
-   "kind": "carousel",
-   "networks": [
-    "instagram",
-    "youtube"
-   ],
-   "voice": null,
-   "title": "90 days. Then 60. Then 30. Google's bug clock is speeding up.",
-   "typefully_draft_id": null
-  },
-  {
-   "story_key": "epoch-ai-trajectory-agents-live-site-2026-11",
-   "id": "2026-11-16-am-03",
-   "date": "2026-11-16",
-   "slot": "2026-11-16T12:00:00",
-   "kind": "reel",
-   "networks": [
-    "instagram",
-    "youtube"
-   ],
-   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
-   "title": "36,411 calls in 3 hours. From AI agents.",
-   "typefully_draft_id": null
-  },
-  {
-   "story_key": "wfx-loot-github-4837-accounts-2026-11",
-   "id": "2026-11-16-am-04",
-   "date": "2026-11-16",
-   "slot": "2026-11-16T13:30:00",
-   "kind": "carousel",
-   "networks": [
-    "instagram",
-    "youtube"
-   ],
-   "voice": null,
-   "title": "4,837 hijacked GitHub accounts. One fake \"dependency audit\" PR.",
-   "typefully_draft_id": null
-  },
-  {
-   "story_key": "jpcert-1000-servers-ai-attacks-artex-2026-11",
-   "id": "2026-11-16-am-05",
-   "date": "2026-11-16",
-   "slot": "2026-11-16T14:30:00",
-   "kind": "reel",
-   "networks": [
-    "instagram",
-    "youtube"
-   ],
-   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
-   "title": "~1,000 servers. Suspected AI attack bases.",
-   "typefully_draft_id": null
-  },
-  {
-   "story_key": "ms-outage-hotel-chlorine-alarm-email-2026-11",
-   "id": "2026-11-16-pm-01",
-   "date": "2026-11-16",
-   "slot": "2026-11-16T16:00:00",
-   "kind": "reel",
-   "networks": [
-    "instagram",
-    "youtube"
-   ],
-   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
-   "title": "15 guests poisoned. The alarm ran on email.",
-   "typefully_draft_id": null
-  },
-  {
-   "story_key": "meta-italy-garante-805m-gallery-2026-11",
-   "id": "2026-11-16-pm-02",
-   "date": "2026-11-16",
-   "slot": "2026-11-16T17:00:00",
-   "kind": "carousel",
-   "networks": [
-    "instagram",
-    "youtube"
-   ],
-   "voice": null,
-   "title": "€805 million. For one default setting in Facebook's app.",
-   "typefully_draft_id": null
-  },
-  {
-   "story_key": "apify-compromised-credential-customer-accounts-2026-11",
-   "id": "2026-11-16-pm-03",
-   "date": "2026-11-16",
-   "slot": "2026-11-16T20:00:00",
-   "kind": "reel",
-   "networks": [
-    "instagram",
-    "youtube"
-   ],
-   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
-   "title": "One credential. Then customer accounts.",
-   "typefully_draft_id": null
-  },
-  {
-   "story_key": "explainer-mcp-dependency-drift",
-   "id": "2026-11-16-pm-04",
-   "date": "2026-11-16",
-   "slot": "2026-11-16T21:00:00",
-   "kind": "diagram",
-   "networks": [
-    "instagram",
-    "youtube"
-   ],
-   "voice": null,
-   "title": "Pinned Isn't Frozen: MCP Servers",
-   "typefully_draft_id": null
-  },
-  {
-   "story_key": "cve-2026-120869",
-   "id": "2026-11-16-pm-05",
-   "date": "2026-11-16",
-   "slot": "2026-11-16T22:30:00",
-   "kind": "reel",
-   "networks": [
-    "instagram",
-    "youtube"
-   ],
-   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
-   "title": "10 critical NetScaler flaws. Patch now.",
-   "typefully_draft_id": null
-  },
-  {
    "story_key": "bo-team-log4shell-vcenter-code-signing-2026-11",
    "id": "2026-11-17-am-01",
    "date": "2026-11-17",
@@ -1587,6 +1447,48 @@
    "voice": null,
    "title": "NetScaler SVM: AI Agent Got In",
    "typefully_draft_id": 12714210
+  },
+  {
+   "story_key": "allstate-ai-driven-attack-insurer-wave-2026-12",
+   "id": "2026-12-17-am-01",
+   "date": "2026-12-17",
+   "slot": "2026-12-17T08:30:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "Allstate says A.I. drove the attack.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "eu-sanctions-shahid-kaveh-irgc-fridge-attacks-2026-12",
+   "id": "2026-12-17-am-02",
+   "date": "2026-12-17",
+   "slot": "2026-12-17T10:00:00",
+   "kind": "carousel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "Supermarket fridges heated to 50°C. The EU just sanctioned the unit it blames.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "CVE-2026-120017",
+   "id": "2026-12-17-am-03",
+   "date": "2026-12-17",
+   "slot": "2026-12-17T12:00:00",
+   "kind": "diagram",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "SAP SAML Flaw: Unsigned Login",
+   "typefully_draft_id": null
   }
  ]
 }
