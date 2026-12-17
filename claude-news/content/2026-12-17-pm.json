@@ -1,0 +1,143 @@
+{
+ "date": "2026-12-17",
+ "run": "pm",
+ "items": [
+  {
+   "id": "2026-12-17-pm-01",
+   "kind": "reel",
+   "category": "BREACH",
+   "slot": "2026-12-17T17:00:00",
+   "story_key": "doj-emergency-comms-nemesiis-gambit-2026-12",
+   "send_to": "whoever owns your legacy servers",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+     "date": "2026-12-16"
+    }
+   ],
+   "take": "A system waiting to be switched off is still a way in. I'd list every legacy server due for decommissioning and patch or unplug it this week, not on the retirement date.",
+   "reel": {
+    "series": "Breach of the Day",
+    "hook": "The attackers exposed their own logs.",
+    "segments": [
+     {
+      "say": "The attackers exposed their own logs.",
+      "show": "Gambit Security found the breach after attackers mistakenly exposed logs from ARTEX, an AI-powered pentest framework (BleepingComputer, 16 Dec).",
+      "card": "US DOJ|Found via the attackers' own logs",
+      "card_style": "stat"
+     },
+     {
+      "say": "That's how Gambit Security found an A I-powered attack on the Justice Department's emergency communications system.",
+      "show": "Hackers compromised the DOJ system that notifies personnel during emergencies, in what's reported as an AI-powered attack.",
+      "card": "DOJ emergency comms system hit",
+      "card_style": "alert"
+     },
+     {
+      "say": "The way in: NemesIIS, an I I S flaw Microsoft patched December eighth.",
+      "show": "NemesIIS = CVE-2026-142748, patched 8 Dec. DOJ: \"It has been taken offline. The matter is under investigation.\"",
+      "card": "NemesIIS · CVE-2026-142748",
+      "card_style": "fact"
+     },
+     {
+      "say": "Systems waiting for shutdown still need patching.",
+      "show": "My take: a system waiting to be switched off is still a way in. Patch or unplug it now.",
+      "card": "Retiring ≠ safe: patch or unplug",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever owns your legacy servers.",
+      "show": "Send this to whoever owns your legacy servers.",
+      "card": "↗ Send this to whoever owns your legacy servers"
+     }
+    ]
+   },
+   "x_text": "US Justice Department confirms a legacy emergency communications system was taken offline after an AI-powered attack via the NemesIIS IIS flaw (CVE-2026-142748). Found through the attackers' own exposed logs.\n\n#DataBreach #CyberSecurity",
+   "ig_caption": "The attackers exposed their own logs. That's how the breach was found. 🧾\n\nWhat BleepingComputer reported (16 Dec):\n→ Hackers compromised the US Justice Department's emergency communications system, used to notify DOJ personnel during emergencies, in what's reported as an AI-powered attack (Forbes first reported it)\n→ Gambit Security found it after the attackers mistakenly exposed logs from ARTEX, described as an AI-powered penetration-testing framework\n→ The way in: NemesIIS (CVE-2026-142748), a critical unauthenticated IIS flaw Microsoft patched on 8 Dec\n→ DOJ told Reuters: \"It has been taken offline. The matter is under investigation.\" It says it was a legacy system already being decommissioned, with no significant service disruptions\n→ Attacker logs reportedly show access to databases believed to hold employees' phone numbers and text messages. DOJ hasn't confirmed what was taken\n\nMy take: A system waiting to be switched off is still a way in. I'd list every legacy server due for decommissioning and patch or unplug it this week, not on the retirement date.\n\nWhat to do: patch every IIS server for NemesIIS, including the ones you're about to retire, and hunt for webshells on any that sat unpatched after 8 Dec.\n\nSend this to whoever owns your legacy servers 👇\n\nHow many systems on your network are 'about to be decommissioned'?\n\nSource: BleepingComputer, 16 Dec 2026, citing Forbes and Reuters\n\n#DataBreach #NemesIIS #IIS #LegacySystems #AIThreats #CyberSecurity"
+  },
+  {
+   "id": "2026-12-17-pm-02",
+   "kind": "carousel",
+   "category": "AI SECURITY",
+   "slot": "2026-12-17T20:00:00",
+   "story_key": "google-gemini-titanium-cyber-model-2026-12",
+   "send_to": "whoever sets your patching SLAs",
+   "sources": [
+    {
+     "name": "Google blog",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+     "date": "2026-12-16"
+    },
+    {
+     "name": "Neowin",
+     "url": "https://www.neowin.net/news/google-unveils-gemini-titanium-its-most-powerful-ai-cybersecurity-model-yet/",
+     "date": "2026-12-16"
+    }
+   ],
+   "take": "Defender-only access buys time, not safety: attackers will get models like this too. I'd measure how many days our internet-facing patches take today, because that number has to shrink.",
+   "cover": {
+    "hook": "5 research groups. 48 hours. 100+ zero-days. Google's new cyber AI is invite-only.",
+    "sub": "Google DeepMind's Gemini Titanium, 16 Dec: what it is, who gets it, and what it means for your patch window."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "What Google launched",
+     "body": "Gemini Titanium (16 Dec) is Google DeepMind's frontier model for cyber defence: vulnerability discovery, exploitation, pen testing, patching, malware reverse engineering, SOC assistance and AI red teaming."
+    },
+    {
+     "type": "stat",
+     "big": "100+",
+     "label": "zero-days on critical systems",
+     "note": "Reported by 5 research groups given 48 hours with the model. All going through responsible disclosure, per Google"
+    },
+    {
+     "type": "point",
+     "title": "Who gets it",
+     "body": "Not generally available. The new Fairwind Beacon tier is reserved for approved critical infrastructure operators, allied governments and authorised red-team and research providers. Testers include CrowdStrike, Palo Alto Networks and Zscaler."
+    },
+    {
+     "type": "actions",
+     "title": "Do this this week",
+     "items": [
+      "Measure how many days your internet-facing patches take today",
+      "Rank flaws by whether they're exploitable, not CVSS alone",
+      "Fix root causes, not just the one bug report",
+      "Ask your security vendors how they use AI-found bugs"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "Defender-only access buys time, not safety: attackers will get models like this too. I'd measure how many days our internet-facing patches take today, because that number has to shrink."
+    }
+   ],
+   "question": "If bugs get found 10x faster, what breaks first in your patch process?",
+   "x_text": "Google DeepMind's Gemini Titanium: 5 research groups given 48 hours reported 100+ zero-days on critical systems. Access is limited to approved critical infrastructure, allied governments and red teams via Fairwind Beacon.\n\n#AISecurity #CyberSecurity",
+   "ig_caption": "5 research groups. 48 hours. 100+ zero-days. Google's new cyber AI is invite-only. 🔐\n\nWhat Google announced (16 Dec):\n→ Gemini Titanium is Google DeepMind's frontier cybersecurity model, built for vulnerability discovery, exploitation, pen testing, patching, malware reverse engineering, SOC work and AI red teaming\n→ Five researchers and research groups given 48 hours with it reported more than 100 zero-days on critical systems, now in responsible disclosure\n→ Chrome's security team says it found 140 previously unknown vulnerabilities with it\n→ It's not generally available: the new Fairwind Beacon tier is for approved critical infrastructure operators, allied governments and authorised red-team and research providers\n→ Google says core CBRN and anti-distillation safeguards stay on; cyber-misuse controls are configurable for authorised testing\n\nMy take: Defender-only access buys time, not safety: attackers will get models like this too. I'd measure how many days our internet-facing patches take today, because that number has to shrink.\n\nWhat to do: measure your patch time for internet-facing systems, rank flaws by exploitability, and fix root causes rather than single bugs.\n\nSend this to whoever sets your patching SLAs 👇\n\nIf bugs get found 10x faster, what breaks first in your patch process?\n\nSource: Google blog and Neowin, 16 Dec 2026\n\n#GeminiTitanium #AISecurity #ZeroDay #VulnerabilityManagement #GoogleDeepMind #CyberSecurity"
+  },
+  {
+   "id": "2026-12-17-pm-03",
+   "kind": "diagram",
+   "category": "PATCH NOW",
+   "slot": "2026-12-17T21:00:00",
+   "story_key": "CVE-2026-131524",
+   "send_to": "the person who patches your firewalls",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+     "date": "2026-12-16"
+    }
+   ],
+   "take": "A quiet fix in September and a CVE in December means version checks matter more than advisory feeds. I'd confirm every ASA and FTD release by hand, then review any box that sat exposed.",
+   "diagram": {
+    "title": "Cisco VPN Flaw: Root, No Login",
+    "html": "claude-news/diagrams/2026-12-17-pm-03.html",
+    "seconds": 8
+   },
+   "x_text": "Cisco ASA and FTD CVE-2026-131524 (CVSS 10.0) is exploited: unauthenticated code as root via the VPN web server. Fix shipped 16 Sept; own advisory only 15 Dec; added to CISA KEV. No workaround.\n\n#PatchNow #CyberSecurity",
+   "ig_caption": "No password. Code runs as root on your firewall. 🔥\n\nHow the diagram works (The Hacker News, 16 Dec):\n→ Patched Cisco ASA / FTD: the remote-access VPN web server lets a user in only after a valid login\n→ Unpatched, with SSL VPN or IKEv2 remote access with client services on: CVE-2026-131524 (CVSS 10.0) lets a remote attacker with no login run code as root, or crash the device\n→ Cisco became aware of exploitation in November. The fix shipped on 16 Sept inside a hardening release; the flaw got its own CVE and advisory on 15 Dec\n→ CISA added it to its Known Exploited Vulnerabilities list and flagged it for forensic triage. The attacker isn't named\n→ There's no workaround. ASA 9.18 and older, and FTD 7.2 and older, need migration to a fixed release\n\nMy take: A quiet fix in September and a CVE in December means version checks matter more than advisory feeds. I'd confirm every ASA and FTD release by hand, then review any box that sat exposed.\n\nDefences:\n① Upgrade ASA / FTD to a fixed release now (use Cisco's Software Checker)\n② On an old train with no fix? Migrate\n③ Exposed while unpatched? Review the device for compromise\n④ A patch removes the flaw, not an intruder already inside\n\nSend this to the person who patches your firewalls 👇\n\nWould your version check have caught a fix shipped under a different CVE?\n\nSource: The Hacker News, 16 Dec 2026, citing Cisco and CISA\n\n#Cisco #ASA #FirePower #VPN #PatchNow #CyberSecurity"
+  }
+ ]
+}
