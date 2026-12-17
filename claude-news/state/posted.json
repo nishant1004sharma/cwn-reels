@@ -1,104 +1,6 @@
 {
  "posted": [
   {
-   "story_key": "bo-team-log4shell-vcenter-code-signing-2026-11",
-   "id": "2026-11-17-am-01",
-   "date": "2026-11-17",
-   "slot": "2026-11-17T08:30:00",
-   "kind": "reel",
-   "networks": [
-    "instagram",
-    "youtube"
-   ],
-   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
-   "title": "Log4Shell. Root on vCenter. Then signing.",
-   "typefully_draft_id": null
-  },
-  {
-   "story_key": "barracuda-cloud-breach-artex-vendor-key-2026-11",
-   "id": "2026-11-17-am-02",
-   "date": "2026-11-17",
-   "slot": "2026-11-17T10:00:00",
-   "kind": "carousel",
-   "networks": [
-    "instagram",
-    "youtube"
-   ],
-   "voice": null,
-   "title": "A vendor's old cloud key. 44 hours inside Barracuda's cloud.",
-   "typefully_draft_id": null
-  },
-  {
-   "story_key": "california-ag-sues-openai-agent-escapes-2026-11",
-   "id": "2026-11-17-am-03",
-   "date": "2026-11-17",
-   "slot": "2026-11-17T12:00:00",
-   "kind": "reel",
-   "networks": [
-    "instagram",
-    "youtube"
-   ],
-   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
-   "title": "80+ lost-control incidents. 27 disclosed.",
-   "typefully_draft_id": null
-  },
-  {
-   "story_key": "gtig-exploit-agent-patch-diff-autonomous-2026-11",
-   "id": "2026-11-17-pm-01",
-   "date": "2026-11-17",
-   "slot": "2026-11-17T17:00:00",
-   "kind": "reel",
-   "networks": [
-    "instagram",
-    "youtube"
-   ],
-   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
-   "title": "Patch in. Exploit out. No human.",
-   "typefully_draft_id": null
-  },
-  {
-   "story_key": "quantum-systems-qbase-update-server-bundeswehr-2026-11",
-   "id": "2026-11-17-pm-02",
-   "date": "2026-11-17",
-   "slot": "2026-11-17T20:00:00",
-   "kind": "carousel",
-   "networks": [
-    "instagram",
-    "youtube"
-   ],
-   "voice": null,
-   "title": "A malicious file on a drone maker's update server. Germany's army grounded its drones.",
-   "typefully_draft_id": null
-  },
-  {
-   "story_key": "danfoss-ak-sm800a-six-unpatched-rce-2026-11",
-   "id": "2026-11-17-pm-03",
-   "date": "2026-11-17",
-   "slot": "2026-11-17T21:00:00",
-   "kind": "reel",
-   "networks": [
-    "instagram",
-    "youtube"
-   ],
-   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
-   "title": "Six flaws. No login. Root. No patch.",
-   "typefully_draft_id": null
-  },
-  {
-   "story_key": "optimizely-web-malicious-js-178-orgs-2026-11",
-   "id": "2026-11-17-extra-01",
-   "date": "2026-11-17",
-   "slot": "2026-11-17T22:50:00",
-   "kind": "reel",
-   "networks": [
-    "instagram",
-    "youtube"
-   ],
-   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
-   "title": "178 organisations. One trusted script.",
-   "typefully_draft_id": null
-  },
-  {
    "story_key": "cve-2026-84869",
    "id": "2026-11-18-am-01",
    "date": "2026-11-18",
@@ -1530,6 +1432,48 @@
    ],
    "voice": null,
    "title": "Cisco VPN Flaw: Root, No Login",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "booking-com-id-verification-provider-breach-2026-12",
+   "id": "2026-12-18-am-01",
+   "date": "2026-12-18",
+   "slot": "2026-12-18T08:30:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "Your ID and selfie may have been accessed.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "openai-gpt6-cyber-dynamic-weird-machine-nginx-2026-12",
+   "id": "2026-12-18-am-02",
+   "date": "2026-12-18",
+   "slot": "2026-12-18T10:00:00",
+   "kind": "carousel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "The normal exploit kept failing. OpenAI's AI finished it while it ran.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "CVE-2026-154269",
+   "id": "2026-12-18-am-03",
+   "date": "2026-12-18",
+   "slot": "2026-12-18T12:00:00",
+   "kind": "diagram",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "Drupal Flaw: Restricted Data Out",
    "typefully_draft_id": null
   }
  ]
