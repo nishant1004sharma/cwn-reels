@@ -1489,6 +1489,48 @@
    "voice": null,
    "title": "SAP SAML Flaw: Unsigned Login",
    "typefully_draft_id": null
+  },
+  {
+   "story_key": "doj-emergency-comms-nemesiis-gambit-2026-12",
+   "id": "2026-12-17-pm-01",
+   "date": "2026-12-17",
+   "slot": "2026-12-17T17:00:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "The attackers exposed their own logs.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "google-gemini-titanium-cyber-model-2026-12",
+   "id": "2026-12-17-pm-02",
+   "date": "2026-12-17",
+   "slot": "2026-12-17T20:00:00",
+   "kind": "carousel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "5 research groups. 48 hours. 100+ zero-days. Google's new cyber AI is invite-only.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "CVE-2026-131524",
+   "id": "2026-12-17-pm-03",
+   "date": "2026-12-17",
+   "slot": "2026-12-17T21:00:00",
+   "kind": "diagram",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "Cisco VPN Flaw: Root, No Login",
+   "typefully_draft_id": null
   }
  ]
 }
