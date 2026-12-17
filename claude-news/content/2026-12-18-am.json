@@ -30,7 +30,7 @@
       "say": "Your passport scan and selfie may have been accessed.",
       "show": "Booking.com notice: an unauthorised third party may have accessed ID verification data, from an outside provider's systems.",
       "card": "Booking.com|ID scans + selfies",
-      "card_style": "alert"
+      "card_style": "stat"
      },
      {
       "say": "Booking dot com says an outside I D check provider it uses was breached.",
@@ -42,7 +42,7 @@
       "say": "Only people who verified their I D got the notice.",
       "show": "Data may include details from ID documents, the images submitted, and the verification result. How many people: not disclosed.",
       "card": "ID details · images · result",
-      "card_style": "stat"
+      "card_style": "fact"
      },
      {
       "say": "Expect scams. Never resend your I D by link or message.",
