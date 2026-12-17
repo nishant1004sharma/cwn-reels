@@ -1,0 +1,153 @@
+{
+ "date": "2026-12-18",
+ "run": "am",
+ "items": [
+  {
+   "id": "2026-12-18-am-01",
+   "kind": "reel",
+   "category": "BREACH",
+   "slot": "2026-12-18T08:30:00",
+   "story_key": "booking-com-id-verification-provider-breach-2026-12",
+   "send_to": "anyone who verified their ID on Booking",
+   "sources": [
+    {
+     "name": "BreachNews",
+     "url": "https://breachnews.com/breaches/booking-com-identity-verification-provider-data-breach/",
+     "date": "2026-12-17"
+    },
+    {
+     "name": "tech-ish",
+     "url": "https://tech-ish.com/2026/12/17/booking-com-id-check-breach-passports-selfies/",
+     "date": "2026-12-17"
+    }
+   ],
+   "take": "Leaked ID scans don't expire like passwords. I'd treat any message asking you to 're-verify' with a new photo or code as a scam, and I'd ask every vendor who stores our ID checks how long they keep them.",
+   "reel": {
+    "series": "Breach of the Day",
+    "hook": "Your ID and selfie may have been accessed.",
+    "segments": [
+     {
+      "say": "Your passport scan and selfie may have been accessed.",
+      "show": "Booking.com notice: an unauthorised third party may have accessed ID verification data, from an outside provider's systems.",
+      "card": "Booking.com|ID scans + selfies",
+      "card_style": "alert"
+     },
+     {
+      "say": "Booking dot com says an outside I D check provider it uses was breached.",
+      "show": "The provider isn't named by Booking.com. It says its own systems weren't affected.",
+      "card": "Breach at its ID-check provider",
+      "card_style": "fact"
+     },
+     {
+      "say": "Only people who verified their I D got the notice.",
+      "show": "Data may include details from ID documents, the images submitted, and the verification result. How many people: not disclosed.",
+      "card": "ID details · images · result",
+      "card_style": "stat"
+     },
+     {
+      "say": "Expect scams. Never resend your I D by link or message.",
+      "show": "My take: leaked ID scans don't expire. Any 're-verify your ID' message is a scam until proven otherwise.",
+      "card": "'Re-verify your ID' = red flag",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to anyone who verified their I D on Booking.",
+      "show": "Send this to anyone who verified their ID on Booking.",
+      "card": "↗ Send this to anyone who verified their ID on Booking"
+     }
+    ]
+   },
+   "x_text": "Booking.com is warning users that passport and ID details, verification images and results may have been accessed at an outside identity verification provider it uses. Booking.com says its own systems weren't hit.\n\n#DataBreach #CyberSecurity",
+   "ig_caption": "Your passport scan and selfie may have been accessed. 🛂\n\nWhat's been reported (17 Dec):\n→ Booking.com began notifying users on 16 Dec about \"a recent data security incident at an independent identity verification service provider\" it uses\n→ The notice says an unauthorised third party \"may have accessed\" ID verification data from the provider's systems: details from identity documents, the images submitted, and the verification result\n→ Only users who went through ID verification got the notice, not everyone who booked\n→ Booking.com hasn't named the provider or said how many people are affected. It says its own systems weren't affected\n→ No group has claimed it so far\n\nMy take: Leaked ID scans don't expire like passwords. I'd treat any message asking you to 're-verify' with a new photo or code as a scam, and I'd ask every vendor who stores our ID checks how long they keep them.\n\nWhat to do: ignore links asking for a new ID photo, a code or a payment. Open the app yourself. Never resend your passport by email or chat.\n\nSend this to anyone who verified their ID on Booking 👇\n\nHow many companies are holding a copy of your passport right now?\n\nSource: BreachNews and tech-ish, 17 Dec 2026, citing Booking.com's notice\n\n#BookingCom #DataBreach #IdentityTheft #Passport #ThirdPartyRisk #CyberSecurity"
+  },
+  {
+   "id": "2026-12-18-am-02",
+   "kind": "carousel",
+   "category": "AI THREAT",
+   "slot": "2026-12-18T10:00:00",
+   "story_key": "openai-gpt6-cyber-dynamic-weird-machine-nginx-2026-12",
+   "send_to": "whoever triages your vulnerabilities",
+   "sources": [
+    {
+     "name": "OpenAI",
+     "url": "https://openai.com/index/dynamic-weird-machine-programming",
+     "date": "2026-12-15"
+    },
+    {
+     "name": "Unite.AI",
+     "url": "https://www.unite.ai/openai-shows-gpt-6-cyber-adapting-an-nginx-exploit-at-runtime/",
+     "date": "2026-12-15"
+    }
+   ],
+   "take": "'Hard to exploit reliably' was always a bet, not a control. I'd pull every bug we deferred for that reason, starting with anything internet-facing, and re-rank it this week.",
+   "cover": {
+    "hook": "The normal exploit kept failing. OpenAI's AI finished it while it ran.",
+    "sub": "OpenAI's GPT-6 Cyber vs an NGINX HTTP/2 flaw on a test server: what changed, and why 'hard to exploit' isn't safe any more."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "What OpenAI showed",
+     "body": "On 15 Dec OpenAI described 'dynamic weird machine programming': a reasoning model picks each exploit step at runtime from the target's live state, instead of following a fixed script."
+    },
+    {
+     "type": "stat",
+     "big": "Every trial",
+     "label": "GPT-6 Cyber got code execution",
+     "note": "Where a conventional, hardcoded exploit 'consistently failed' (OpenAI). Test: a Rocky Linux server under heavy load"
+    },
+    {
+     "type": "point",
+     "title": "The target",
+     "body": "An NGINX HTTP/2 flaw, CVE-2026-123007, found by Ikotas Labs using Codex. When the fixed exploit hit an unexpected byte, the model checked the running process, found another usable object and finished. It wasn't told the OS in advance."
+    },
+    {
+     "type": "actions",
+     "title": "Do this this week",
+     "items": [
+      "Upgrade NGINX Open Source to 1.31.9 or 1.30.7",
+      "Re-triage bugs deferred as 'hard to exploit reliably'",
+      "Add AI-assisted testing to vulnerability triage",
+      "Track memory-unsafe legacy code as real risk"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "'Hard to exploit reliably' was always a bet, not a control. I'd pull every bug we deferred for that reason, starting with anything internet-facing, and re-rank it this week."
+    }
+   ],
+   "question": "How many of your 'low priority' bugs are low only because they were hard to exploit?",
+   "x_text": "OpenAI's GPT-6 Cyber adapted an NGINX HTTP/2 exploit (CVE-2026-123007) at runtime on a test server, getting code execution in every trial where a hardcoded exploit consistently failed. Upgrade to 1.31.9 or 1.30.7.\n\n#AISecurity #CyberSecurity",
+   "ig_caption": "The normal exploit kept failing. OpenAI's AI finished it while it ran. 🤖\n\nWhat OpenAI published (15 Dec):\n→ 'Dynamic weird machine programming': a reasoning model chooses each exploit step at runtime from what it sees in the target, instead of a fixed script\n→ Target: an NGINX HTTP/2 flaw, CVE-2026-123007, found by Ikotas Labs using Codex\n→ On a Rocky Linux test server under heavy load, OpenAI says GPT-6 Cyber got code execution in every trial, where a conventional exploit consistently failed\n→ The model wasn't told the OS in advance. It's a controlled lab result; OpenAI doesn't give the number of runs\n→ OpenAI: \"We recommend that defenders incorporate AI-assisted testing into vulnerability triage\"\n\nMy take: 'Hard to exploit reliably' was always a bet, not a control. I'd pull every bug we deferred for that reason, starting with anything internet-facing, and re-rank it this week.\n\nWhat to do: upgrade NGINX Open Source to 1.31.9 or 1.30.7, and re-triage deferred memory-corruption bugs.\n\nSend this to whoever triages your vulnerabilities 👇\n\nHow many of your 'low priority' bugs are low only because they were hard to exploit?\n\nSource: OpenAI and Unite.AI, 15 Dec 2026\n\n#OpenAI #AISecurity #NGINX #VulnerabilityManagement #ExploitDevelopment #CyberSecurity"
+  },
+  {
+   "id": "2026-12-18-am-03",
+   "kind": "diagram",
+   "category": "ZERO-DAY",
+   "slot": "2026-12-18T12:00:00",
+   "story_key": "CVE-2026-154269",
+   "send_to": "whoever runs your Drupal sites",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+     "date": "2026-12-17"
+    },
+    {
+     "name": "SmartTech247",
+     "url": "https://www.smarttech247.com/threat-intel-reports/2026-12-17-drupal-core-json-api-cve-2026-154269",
+     "date": "2026-12-17"
+    }
+   ],
+   "take": "A data leak with no login is still a breach if the data was restricted for a reason. I'd find every site with JSON:API enabled, including the forgotten decoupled ones, and patch those first.",
+   "diagram": {
+    "title": "Drupal Flaw: Restricted Data Out",
+    "html": "claude-news/diagrams/2026-12-18-am-03.html",
+    "seconds": 8
+   },
+   "x_text": "Drupal core JSON:API CVE-2026-154269 (SA-CORE-2026-020) is exploited in the wild: no login needed to read data that shouldn't be public. Fixed in 12.0.1, 11.5.1, 11.4.15 and 10.6.24. Credited to Anthropic's OSS Scanner.\n\n#ZeroDay #CyberSecurity",
+   "ig_caption": "No login. Restricted Drupal data, readable. 🔓\n\nHow the diagram works (The Hacker News, 17 Dec):\n→ Patched Drupal: the JSON:API module checks access before returning content, so a visitor who isn't logged in sees public data only\n→ Unpatched, with JSON:API installed: insufficient access checks (CVE-2026-154269) let an attacker with no login read some data that should not be public\n→ Drupal says \"This issue is being exploited in the wild\" and rates it critical, 17/25. It's information disclosure: no code execution or takeover is established\n→ Drupal hasn't said how many sites were hit or what was taken. Sites without JSON:API aren't affected\n→ Drupal credits Anthropic's OSS Scanner with finding it, alongside eight named reporters\n\nMy take: A data leak with no login is still a breach if the data was restricted for a reason. I'd find every site with JSON:API enabled, including the forgotten decoupled ones, and patch those first.\n\nDefences:\n① Update core to 12.0.1, 11.5.1, 11.4.15 or 10.6.24\n② Can't update yet? Uninstall JSON:API, after checking what depends on it\n③ Review logs for unexpected JSON:API requests from before 16 Dec\n④ Update the JSON:API Resources and GraphQL modules too\n\nSend this to whoever runs your Drupal sites 👇\n\nDo you know which of your sites still have JSON:API switched on?\n\nSource: The Hacker News, 17 Dec 2026, citing Drupal's SA-CORE-2026-020\n\n#Drupal #ZeroDay #PatchNow #WebSecurity #DataExposure #CyberSecurity"
+  }
+ ]
+}
