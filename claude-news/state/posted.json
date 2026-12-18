@@ -1475,6 +1475,49 @@
    "voice": null,
    "title": "Drupal Flaw: Restricted Data Out",
    "typefully_draft_id": null
+  },
+  {
+   "story_key": "redis-dev-infra-breach-signing-key-2026-12",
+   "id": "2026-12-18-pm-01",
+   "date": "2026-12-18",
+   "slot": "2026-12-18T17:00:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "27 commits. 9 repos. 15 minutes.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "us-banks-ai-cyberattacks-high-alert-wsj-2026-12",
+   "id": "2026-12-18-pm-02",
+   "date": "2026-12-18",
+   "slot": "2026-12-18T20:00:00",
+   "kind": "carousel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "PNC's CEO: \"I'm scared to death of this stuff.\" US banks are on alert over AI attacks.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "CVE-2026-142383",
+   "id": "2026-12-18-pm-03",
+   "date": "2026-12-18",
+   "slot": "2026-12-18T21:00:00",
+   "kind": "diagram",
+   "networks": [
+    "instagram",
+    "youtube",
+    "x"
+   ],
+   "voice": null,
+   "title": "FortiWeb Flaw: Rogue Admins",
+   "typefully_draft_id": 12770464
   }
  ]
 }
