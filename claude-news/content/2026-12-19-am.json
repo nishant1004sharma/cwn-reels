@@ -1,0 +1,143 @@
+{
+ "date": "2026-12-19",
+ "run": "am",
+ "items": [
+  {
+   "id": "2026-12-19-am-01",
+   "kind": "reel",
+   "category": "BREACH",
+   "slot": "2026-12-19T08:30:00",
+   "story_key": "1password-fake-job-interview-github-breach-2026-11",
+   "send_to": "devs who take recruiter coding tests",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+     "date": "2026-12-18"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach/",
+     "date": "2026-11-25"
+    }
+   ],
+   "take": "A personal laptop with a live path into work is the gap here. I'd make sure personal devices can't hold SSH sessions or tokens to company systems, and that take-home tests run in a throwaway VM.",
+   "reel": {
+    "series": "Breach of the Day",
+    "hook": "One fake job test. Then 1Password's data.",
+    "segments": [
+     {
+      "say": "One fake job interview. Then 1Password's customer data.",
+      "show": "1Password's root-cause report: the November breach began with a fake recruiter and a coding exercise.",
+      "card": "1 fake coding test|→ 1Password customer data",
+      "card_style": "stat"
+     },
+     {
+      "say": "A developer ran a recruiter's coding test on a personal computer. It carried malicious code.",
+      "show": "14 Nov: a fake recruiter on LinkedIn sent a coding exercise. The developer ran it on a personal computer (The Hacker News).",
+      "card": "Malicious coding test · 14 Nov",
+      "card_style": "alert"
+     },
+     {
+      "say": "From there, the attacker reached a work machine and a GitHub token.",
+      "show": "The attacker crossed an existing SSH connection to a corporate Linux device and took a GitHub token for internal repos.",
+      "card": "Personal PC → work device → GitHub token",
+      "card_style": "fact"
+     },
+     {
+      "say": "Names and emails were taken. Vaults were not.",
+      "show": "My take: take-home tests belong in a throwaway VM, never on a device with a path into work. Ignore unexpected 1Password invites or recovery emails.",
+      "card": "Vaults not taken · test code in a throwaway VM",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to anyone who takes coding tests from recruiters.",
+      "show": "Send this to devs who take recruiter coding tests.",
+      "card": "↗ Send this to devs who take recruiter coding tests"
+     }
+    ]
+   },
+   "x_text": "1Password says its November breach began with a fake job interview: a developer ran a recruiter's coding test on a personal PC, and the attacker reached a corporate device and a GitHub token. Customer names and emails taken; vaults were not.\n\n#DataBreach #CyberSecurity",
+   "ig_caption": "One fake job interview. Then 1Password's customer data. 🎯\n\nWhat 1Password's root-cause report says (The Hacker News, 18 Dec):\n→ A fake recruiter on LinkedIn offered a developer a backend job and sent a coding exercise. On 14 Nov the developer ran it on a personal computer. It carried malicious code\n→ The attacker crossed an existing SSH connection to the developer's corporate Linux device and took a GitHub token for internal repositories\n→ On 19 Nov an unreviewed commit was tagged as a release and deployed. It was rolled back 24 minutes after going live\n→ Data taken from its US region included names, email addresses, account IDs and public keys. 1Password: \"encrypted vaults were not taken\"\n→ The company has not attributed the attack to any group\n\nMy take: A personal laptop with a live path into work is the gap here. I'd make sure personal devices can't hold SSH sessions or tokens to company systems, and that take-home tests run in a throwaway VM.\n\nWhat to do: 1Password users don't need to change passwords or Secret Keys, but don't act on unexpected invitation or recovery emails. Open the app or website directly instead.\n\nSend this to devs who take recruiter coding tests 👇\n\nWould your team spot a fake coding test before someone ran it?\n\nSource: The Hacker News, 18 Dec 2026; BleepingComputer, 25 Nov 2026\n\n#1Password #DataBreach #FakeRecruiter #SupplyChainSecurity #GitHub #CyberSecurity"
+  },
+  {
+   "id": "2026-12-19-am-02",
+   "kind": "carousel",
+   "category": "AGENTIC AI",
+   "slot": "2026-12-19T10:00:00",
+   "story_key": "bloom-skill-rotsquatting-ai-agents-2026-12",
+   "send_to": "whoever approves your AI agent tools",
+   "sources": [
+    {
+     "name": "The Hacker News, citing Bloom Security",
+     "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+     "date": "2026-12-17"
+    }
+   ],
+   "take": "Agent skills are code your agents run on trust. I'd treat them like any dependency: inventory them, pin them, and stop agents installing new ones without review.",
+   "cover": {
+    "hook": "200,000 downloads in 48 hours. AI agents fetched packages researchers had planted.",
+    "sub": "Bloom Security claimed names that AI agent skills still point at. Agents at Fortune 500 firms pulled them in."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "What 'skill rotsquatting' is",
+     "body": "Agent skills are reusable packs of instructions and scripts. When a package is deleted, a repo renamed or a domain expires, the skill still points at it. Whoever claims that name gets their code run by your agent."
+    },
+    {
+     "type": "stat",
+     "big": "200,000+",
+     "label": "downloads of researcher-planted packages in the first 48 hours",
+     "note": "Bloom Security, via The Hacker News. The packages were harmless placeholders."
+    },
+    {
+     "type": "point",
+     "title": "How big the gap is",
+     "body": "Bloom found 10,185 skills with a rotted reference. 5,183 of them point at one of 2,692 names anyone can register today. Some sit in GitHub repos with more than 10,000 stars."
+    },
+    {
+     "type": "actions",
+     "title": "Do this this week",
+     "items": [
+      "Pin exact versions, repos or commits in every skill",
+      "Run a skill's commands on a clean machine first",
+      "Keep internal skills in internal repos",
+      "Renamed a repo? Find skills still using the old name"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "Agent skills are code your agents run on trust. I'd treat them like any dependency: inventory them, pin them, and stop agents installing new ones without review."
+    }
+   ],
+   "question": "Does anyone review the skills your AI agents install?",
+   "x_text": "Skill rotsquatting: Bloom Security registered abandoned names that AI agent skills still reference. Agents at Fortune 500 firms downloaded its harmless placeholder packages 200,000+ times in 48 hours. Pin versions; review agent skills.\n\n#AISecurity #SupplyChain",
+   "ig_caption": "200,000 downloads in 48 hours. AI agents fetched packages researchers had planted. 🤖\n\nWhat Bloom Security found (The Hacker News, 17 Dec):\n→ AI agent skills are reusable packs of instructions and scripts. When a package, repo or domain they point at is deleted, renamed or expires, anyone can claim the name\n→ Bloom registered such names and published harmless placeholder software. Agents at multiple enterprises, including Fortune 500 companies, downloaded it: over 200,000 downloads in the first 48 hours\n→ Across public skill marketplaces and GitHub: 10,185 skills with a rotted reference; 5,183 point at one of 2,692 names anyone can register today\n→ Unlike npm or PyPI, skill registries lack lockfiles, integrity hashes and namespace protection\n\nMy take: Agent skills are code your agents run on trust. I'd treat them like any dependency: inventory them, pin them, and stop agents installing new ones without review.\n\nWhat to do: pin exact versions, repos or commits; run a skill's commands on a clean machine before publishing; keep internal skills in internal repos; after renaming a repo, search for skills still pointing at the old name.\n\nSend this to whoever approves your AI agent tools 👇\n\nDoes anyone review the skills your AI agents install?\n\nSource: The Hacker News, 17 Dec 2026, citing Bloom Security\n\n#AIAgents #AgenticAI #AISecurity #SupplyChainSecurity #DevSecOps #CyberSecurity"
+  },
+  {
+   "id": "2026-12-19-am-03",
+   "kind": "diagram",
+   "category": "ZERO-DAY",
+   "slot": "2026-12-19T12:00:00",
+   "story_key": "CVE-2026-138442",
+   "send_to": "whoever runs your ServiceNow",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+     "date": "2026-12-18"
+    }
+   ],
+   "take": "ServiceNow patched hosted instances itself, so the risk sits with self-hosted ones. I'd confirm our patch level today, then review recent script activity on anything reachable from the internet.",
+   "diagram": {
+    "title": "ServiceNow Flaw: Sandbox Escape",
+    "html": "claude-news/diagrams/2026-12-19-am-03.html",
+    "seconds": 8
+   },
+   "x_text": "ServiceNow AI Platform CVE-2026-138442 (CVSS 9.3): a sandbox escape letting an unauthenticated attacker run code on an instance. ServiceNow saw limited exploitation before the fix. Hosted instances are updated; self-hosted must patch.\n\n#ZeroDay #CyberSecurity",
+   "ig_caption": "No account. No login. Code running on your ServiceNow instance. ⚠️\n\nHow the diagram works (The Hacker News, 18 Dec):\n→ Patched ServiceNow AI Platform: scripts run inside a sandbox that limits what the code can do\n→ Unpatched: CVE-2026-138442 (CVSS 9.3) lets an unauthenticated user get past the script sandbox restrictions and run arbitrary code on the instance\n→ ServiceNow: it \"detected limited exploitation of this vulnerability prior to remediation\" and notified affected customers directly\n→ Hosted instances were already updated by ServiceNow. Self-hosted customers and partners must apply the update themselves\n→ The same release fixes CVE-2026-133518 (access control, CVSS 6.9) and CVE-2026-129922 (XSS, CVSS 8.7)\n\nMy take: ServiceNow patched hosted instances itself, so the risk sits with self-hosted ones. I'd confirm our patch level today, then review recent script activity on anything reachable from the internet.\n\nDefences:\n① Self-hosted: upgrade to a patched release now\n② Check your build against ServiceNow KB3241765\n③ Apply the whole release: it also closes the access-control and XSS flaws\n④ Got a direct notice from ServiceNow? Start incident response\n\nSend this to whoever runs your ServiceNow 👇\n\nWho patches your self-hosted SaaS platforms, and how fast?\n\nSource: The Hacker News, 18 Dec 2026, citing ServiceNow\n\n#ServiceNow #ZeroDay #PatchNow #CVE #ITSM #CyberSecurity"
+  }
+ ]
+}
