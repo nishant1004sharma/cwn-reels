@@ -1,0 +1,154 @@
+{
+ "date": "2026-12-18",
+ "run": "pm",
+ "items": [
+  {
+   "id": "2026-12-18-pm-01",
+   "kind": "reel",
+   "category": "SUPPLY CHAIN",
+   "slot": "2026-12-18T17:00:00",
+   "story_key": "redis-dev-infra-breach-signing-key-2026-12",
+   "send_to": "whoever installs Redis from APT or RPM",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+     "date": "2026-12-17"
+    }
+   ],
+   "take": "Rotating a signing key only protects you once you trust the new one. I'd check every server that pulls Redis packages for the old key today, and audit who can add workflows to our own repos.",
+   "reel": {
+    "series": "Breach of the Day",
+    "hook": "27 commits. 9 repos. 15 minutes.",
+    "segments": [
+     {
+      "say": "Twenty-seven commits. Nine repos. Fifteen minutes.",
+      "show": "Per StepSecurity: two compromised Redis engineer accounts, one pushing 27 commits across nine repositories in 15 minutes.",
+      "card": "27 commits · 9 repos|15 minutes",
+      "card_style": "stat"
+     },
+     {
+      "say": "Redis says attackers got into its release systems and added malicious GitHub workflows.",
+      "show": "Initial compromise 13 Dec. On 14 Dec GitHub tokens were compromised and malicious workflows added (Redis, via BleepingComputer).",
+      "card": "Dev + release systems breached",
+      "card_style": "alert"
+     },
+     {
+      "say": "Backups from twenty-six small customer databases were stolen.",
+      "show": "Redis: 8.4 MB of backup data from 26 entry-level databases. No tampering seen in packages, images or official clients so far.",
+      "card": "26 databases · 8.4 MB of backups",
+      "card_style": "fact"
+     },
+     {
+      "say": "Using Redis A P T or R P M repos? Swap to the new signing key.",
+      "show": "My take: a rotated key only helps once you trust the new one. Installed or updated on or after 14 Dec? Follow Redis's incident guidance.",
+      "card": "Swap the old signing key today",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever installs Redis on your servers.",
+      "show": "Send this to whoever installs Redis from APT or RPM.",
+      "card": "↗ Send this to whoever installs Redis from APT or RPM"
+     }
+    ]
+   },
+   "x_text": "Redis says attackers breached its development and release infrastructure, added malicious GitHub workflows and stole 8.4 MB of backups from 26 entry-level customer databases. It has replaced its APT/RPM signing key.\n\n#SupplyChain #CyberSecurity",
+   "ig_caption": "27 commits. 9 repos. 15 minutes. 🔑\n\nWhat's been reported (BleepingComputer, 17 Dec):\n→ Redis disclosed that attackers got into its development and software release infrastructure. Initial compromise: 13 Dec\n→ On 14 Dec GitHub tokens were compromised and malicious workflows were added to public and internal Redis repos, including projects tied to Redis Search, RedisJSON and Redis Time Series\n→ Redis says the attacker \"retrieved 8.4 MB of backup data from a small set of 26 entry-level Redis databases\"\n→ StepSecurity says two engineer accounts were used, one pushing 27 commits across nine repos in 15 minutes, and that workflows targeted a build environment with access to the APT signing key. It saw no evidence the key was abused\n→ Redis says it has found no tampering with distributed packages, container images or official client libraries so far\n\nMy take: Rotating a signing key only protects you once you trust the new one. I'd check every server that pulls Redis packages for the old key today, and audit who can add workflows to our own repos.\n\nWhat to do: if you install Redis from its official APT or RPM repos, remove the old trusted key and configure the replacement. Installed or updated on or after 14 Dec? Follow Redis's incident guidance.\n\nSend this to whoever installs Redis from APT or RPM 👇\n\nWho in your org can add a GitHub workflow without a second review?\n\nSource: BleepingComputer, 17 Dec 2026, citing Redis and StepSecurity\n\n#Redis #SupplyChainAttack #GitHubActions #DevSecOps #DataBreach #CyberSecurity"
+  },
+  {
+   "id": "2026-12-18-pm-02",
+   "kind": "carousel",
+   "category": "AI THREAT",
+   "slot": "2026-12-18T20:00:00",
+   "story_key": "us-banks-ai-cyberattacks-high-alert-wsj-2026-12",
+   "send_to": "whoever runs security at your bank",
+   "sources": [
+    {
+     "name": "Newsmax Wires via Yahoo News, citing The Wall Street Journal",
+     "url": "https://www.yahoo.com/news/us/articles/ai-fueled-cyberattacks-put-us-012240802.html",
+     "date": "2026-12-17"
+    },
+    {
+     "name": "WJLA / The National News Desk",
+     "url": "https://wjla.com/news/connect-to-congress/banking-regulators-push-to-shore-up-security-of-financial-system-amid-mounting-threats",
+     "date": "2026-12-15"
+    }
+   ],
+   "take": "When an outage hits, 'cyberattack or bad patch?' is now the first question. I'd make sure our incident runbook answers that in the first hour, and that fixes get tested before they're rushed out.",
+   "cover": {
+    "hook": "PNC's CEO: \"I'm scared to death of this stuff.\" US banks are on alert over AI attacks.",
+    "sub": "What the WSJ reports, what regulators said on the record, and what a bank's security team can do this week."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "What's being reported",
+     "body": "The Wall Street Journal, citing people familiar with the matter, says bank executives believe AI-assisted hackers are 'largely seeking intelligence' on the US financial system. Some attacks appear to come from Russia and North Korea, it reports."
+    },
+    {
+     "type": "stat",
+     "big": "87%",
+     "label": "named AI and cyberattacks as the top risk to the financial system",
+     "note": "Federal Reserve survey from last month, per WJLA / The National News Desk"
+    },
+    {
+     "type": "point",
+     "title": "On the record",
+     "body": "OCC head Jonathan Gould to the Senate Banking Committee: banks are remediating 'a half-century worth of software bugs'. A FinCEN official said the intruder in its systems is gone. China's embassy says it doesn't 'condone hacking activities'."
+    },
+    {
+     "type": "actions",
+     "title": "Do this this week",
+     "items": [
+      "Decide in your runbook how to tell an attack from a bad patch",
+      "Test emergency fixes before rollout: rushed fixes cause outages too",
+      "Re-rank old, unpatched bugs in internet-facing systems",
+      "Start a post-quantum encryption inventory"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "When an outage hits, 'cyberattack or bad patch?' is now the first question. I'd make sure our incident runbook answers that in the first hour, and that fixes get tested before they're rushed out."
+    }
+   ],
+   "question": "When your systems go down, how long does it take you to know whether it's an attack?",
+   "x_text": "WSJ: US bank executives are on high alert over AI-fuelled cyberattacks probing the financial system. OCC's Gould told senators banks are fixing \"a half-century worth of software bugs\". PNC CEO: \"I'm scared to death of this stuff.\"\n\n#AISecurity #CyberSecurity",
+   "ig_caption": "PNC's CEO: \"I'm scared to death of this stuff.\" US banks are on alert over AI attacks. 🏦\n\nWhat's been reported (17 Dec):\n→ The Wall Street Journal, citing people familiar with the matter, says bank executives believe hackers using AI are \"largely seeking intelligence\" on the US financial system. Some attacks appear to come from Russia and North Korea, it reports\n→ PNC CEO Bill Demchak, at a Goldman Sachs conference: \"I'm scared to death of this stuff.\"\n→ OCC head Jonathan Gould told the Senate Banking Committee on 15 Dec that banks are remediating \"a half-century worth of software bugs\"\n→ A Fed survey last month: 87% named AI and cyberattacks as the leading risk to the financial system\n→ A FinCEN official said the intruder is no longer in its systems. China's embassy said it does \"not encourage, support or condone hacking activities\"\n→ JPMorgan said there was no evidence its recent problems were related to cyberattacks\n\nMy take: When an outage hits, 'cyberattack or bad patch?' is now the first question. I'd make sure our incident runbook answers that in the first hour, and that fixes get tested before they're rushed out.\n\nSend this to whoever runs security at your bank 👇\n\nWhen your systems go down, how long does it take you to know whether it's an attack?\n\nSource: Newsmax Wires citing The Wall Street Journal, 17 Dec 2026; WJLA / The National News Desk, 15 Dec 2026\n\n#AISecurity #Banking #FinancialServices #CyberThreats #FinCEN #CyberSecurity"
+  },
+  {
+   "id": "2026-12-18-pm-03",
+   "kind": "diagram",
+   "category": "ZERO-DAY",
+   "slot": "2026-12-18T21:00:00",
+   "story_key": "CVE-2026-142383",
+   "x": true,
+   "send_to": "whoever manages your WAF",
+   "sources": [
+    {
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383/",
+     "date": "2026-12-16"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+     "date": "2026-12-16"
+    },
+    {
+     "name": "Lava Security",
+     "url": "https://lava.security/blog/fortiweb-cve-2026-142383-exploited-in-the-wild",
+     "date": "2026-12-16"
+    }
+   ],
+   "take": "Patching closes the door but doesn't evict whoever already walked in. I'd upgrade, then list every FortiWeb admin account and ask who created each one before calling this done.",
+   "diagram": {
+    "title": "FortiWeb Flaw: Rogue Admins",
+    "html": "claude-news/diagrams/2026-12-18-pm-03.html",
+    "seconds": 8
+   },
+   "x_text": "Fortinet FortiWeb CVE-2026-142383 (CVSS 9.8) is being exploited to plant rogue admin accounts and steal configs, per Lava Security. Upgrade to 8.0.6, 7.6.10, 7.4.14 or 7.2.13, then remove admins nobody created.\n\n#ZeroDay #CyberSecurity",
+   "ig_caption": "Patched your FortiWeb? The attacker's admin account may still be there. 🛡️\n\nHow the diagram works (Help Net Security and SecurityWeek, 16 Dec):\n→ Patched FortiWeb: the admin GUI checks the login and trusted hosts, so only real admins get in\n→ Unpatched (8.0.2-8.0.5, 7.6.5-7.6.9, 7.4.10-7.4.13, 7.2.12): CVE-2026-142383, CVSS 9.8, lets a remote attacker with no login get past authentication and act as an administrator\n→ Lava Security put a FortiWeb honeypot online on 15 Dec. The first attempt came within two hours; attackers planted admin accounts, and one downloaded the config, which holds stored passwords and the TLS private keys of protected sites\n→ Fortinet patched on 9 Dec; public exploit code appeared about four days later\n→ It's a bypass of the fix for an earlier FortiWeb flaw, CVE-2025-64446\n\nMy take: Patching closes the door but doesn't evict whoever already walked in. I'd upgrade, then list every FortiWeb admin account and ask who created each one before calling this done.\n\nDefences:\n① Upgrade to 8.0.6, 7.6.10, 7.4.14 or 7.2.13\n② Take the admin GUI off the internet and set trusted hosts\n③ Remove admin accounts nobody created: upgrading leaves them in place\n④ Found one? Rotate the credentials stored on the device and reissue its TLS certificates\n\nSend this to whoever manages your WAF 👇\n\nWhen did you last check who has admin on your security appliances?\n\nSource: Help Net Security and SecurityWeek, 16 Dec 2026, citing Lava Security\n\n#Fortinet #FortiWeb #ZeroDay #PatchNow #WAF #CyberSecurity"
+  }
+ ]
+}
