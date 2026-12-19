@@ -24,11 +24,11 @@
      {
       "say": "Fifty fake fixes. Forty-five GitHub repos.",
       "show": "A researcher counted 50 malicious comments from 36 accounts across 45 repositories (BleepingComputer, 19 Dec).",
-      "card": "50 fake fixes on GitHub",
+      "card": "50 fake fixes",
       "card_style": "stat"
      },
      {
-      "say": "They answer real bug reports, even on Codex and Claude Code, with a one-line command to paste.",
+      "say": "They answer real bug reports, even on Codex and Claude Code, with one line to paste.",
       "show": "Hit: openai/codex, anthropics/claude-code, Bambu Studio, v2rayN. Each reply reuses the report's own error text.",
       "card": "Bug report → fake fix",
       "card_style": "alert"
