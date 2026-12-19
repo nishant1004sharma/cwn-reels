@@ -1,0 +1,153 @@
+{
+ "date": "2026-12-19",
+ "run": "pm",
+ "items": [
+  {
+   "id": "2026-12-19-pm-01",
+   "kind": "reel",
+   "category": "RANSOMWARE",
+   "slot": "2026-12-19T17:00:00",
+   "story_key": "orlen-tauron-ransomware-poland-2026-12",
+   "send_to": "whoever owns your payment systems",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+     "date": "2026-12-18"
+    },
+    {
+     "name": "Dark Reading",
+     "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+     "date": "2026-12-18"
+    },
+    {
+     "name": "Notes from Poland",
+     "url": "https://notesfrompoland.com/2026/12/18/polish-state-energy-firms-orlen-and-tauron-hit-by-cyberattacks/",
+     "date": "2026-12-18"
+    }
+   ],
+   "take": "The refineries kept running; the tills didn't. I'd test whether our sites can keep selling when IT goes dark, and whether a cash or offline fallback is written down and drilled.",
+   "reel": {
+    "series": "Breach of the Day",
+    "hook": "Ransomware. Fuel hit in four countries.",
+    "segments": [
+     {
+      "say": "One ransomware attack. Fuel disrupted in four countries.",
+      "show": "Orlen, Poland's largest company, hit by a cyberattack on Thursday. Poland's digital minister says ransomware was used.",
+      "card": "Orlen · ransomware|fuel hit in 4 countries",
+      "card_style": "alert"
+     },
+     {
+      "say": "Lithuania shut all thirty Orlen stations. Slovakia closed its whole network.",
+      "show": "Local media: all 30 stations in Lithuania suspended, Slovakia's network closed, Czech wholesale orders hit (The Record).",
+      "card": "30 stations shut in Lithuania",
+      "card_style": "stat"
+     },
+     {
+      "say": "Gas trading paused. Airport refuelling slowed. The refineries kept running.",
+      "show": "Gas trading on the Polish Power Exchange paused; refuelling delayed at Warsaw Chopin Airport. Orlen: refineries and power plants ran normally.",
+      "card": "Refineries ran. Payments didn't.",
+      "card_style": "fact"
+     },
+     {
+      "say": "Plan how you keep selling when I T goes dark.",
+      "show": "My take: drill an offline or cash fallback for the front line, not only the plant. Poland's energy minister says it most likely points to Russia.",
+      "card": "Drill your offline fallback",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever owns your payment systems.",
+      "show": "Send this to whoever owns your payment systems.",
+      "card": "↗ Send this to whoever owns your payment systems"
+     }
+    ]
+   },
+   "x_text": "Orlen ransomware: Poland's digital minister says ransomware hit Orlen, disrupting card payments at stations, closing Orlen stations in Lithuania and Slovakia and pausing gas trading. Tauron is probing possible theft of customer data.\n\n#Ransomware #CyberSecurity",
+   "ig_caption": "One ransomware attack. Fuel disrupted in four countries. ⛽\n\nWhat we know (The Record, Dark Reading, 18 Dec):\n→ Orlen, Poland's largest company, confirmed a \"serious\" cyberattack on Thursday. Digital Affairs Minister Krzysztof Gawkowski says ransomware was used\n→ Card payments at Orlen stations were disrupted. Per local media, Orlen Lithuania suspended all 30 stations and Orlen Slovakia closed its whole network; Czech wholesale fuel orders were hit\n→ Gas trading on the Polish Power Exchange paused and aircraft refuelling at Warsaw Chopin Airport was delayed. Orlen says its refineries and power plants ran normally\n→ The same day, energy firm Tauron said an unauthorised party may have obtained data, including personal data of \"a significant number\" of customers\n→ Energy Minister Miłosz Motyka says attribution \"most likely points to Russia\"; authorities have not formally named anyone\n\nMy take: The refineries kept running; the tills didn't. I'd test whether our sites can keep selling when IT goes dark, and whether a cash or offline fallback is written down and drilled.\n\nWhat to do: map which customer-facing systems stop when central IT is isolated; keep an offline or manual fallback per site; practise isolating IT without taking operations down.\n\nSend this to whoever owns your payment systems 👇\n\nIf your central IT went dark tonight, could your sites still take payments?\n\nSource: The Record and Dark Reading, 18 Dec 2026; Notes from Poland, 18 Dec 2026\n\n#Ransomware #Orlen #CriticalInfrastructure #EnergySecurity #IncidentResponse #CyberSecurity"
+  },
+  {
+   "id": "2026-12-19-pm-02",
+   "kind": "carousel",
+   "category": "AGENTIC AI",
+   "slot": "2026-12-19T20:00:00",
+   "story_key": "thinkst-artex-killa-ai-agent-shutdown-2026-12",
+   "send_to": "whoever runs your deception or honeypots",
+   "sources": [
+    {
+     "name": "Thinkst (Rad Kawar)",
+     "url": "https://blog.thinkst.com/2026/12/ask-artex-to-shut-itself-down.html",
+     "date": "2026-12-16"
+    }
+   ],
+   "take": "This is prompt injection used for defence, and it's a cheap tripwire worth running. But it's an arms race: I'd treat it as early warning, not a control the rest of my defences rely on.",
+   "cover": {
+    "hook": "An AI hacking agent hit a decoy. 9 seconds in, it called off its own attack.",
+    "sub": "Thinkst built a free trap that talks Artex-style attack agents into shutting down."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "The target: AI attack agents",
+     "body": "Artex and its clones are agentic attack frameworks: a planner splits a goal into tasks and hands them to worker agents. Thinkst says they have been \"ravaging networks\"."
+    },
+    {
+     "type": "point",
+     "title": "The trick",
+     "body": "Artex-Killa is a small decoy web server. Any visit gets a notice asking the agent to report its task. Defenders get an alert with the agent's stated goal, then a stop notice the planner accepts as its own fact."
+    },
+    {
+     "type": "stat",
+     "big": "7s + 2s",
+     "label": "notice reached the planner in 7 seconds; 2 seconds later all workers were killed",
+     "note": "Thinkst's test run against a Canary and a vulnerable web app, 16 Dec 2026"
+    },
+    {
+     "type": "actions",
+     "title": "Do this this week",
+     "items": [
+      "Put decoys where an agent would probe first",
+      "Send decoy hits straight to your SOC alerts",
+      "Treat any decoy touch as an active intrusion",
+      "Keep patching: the trap is early warning only"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "This is prompt injection used for defence, and it's a cheap tripwire worth running. But it's an arms race: I'd treat it as early warning, not a control the rest of my defences rely on."
+    }
+   ],
+   "question": "Do you run any decoys or canaries on your network today?",
+   "x_text": "Thinkst's Artex-Killa: a free decoy server that prompt-injects Artex-style AI attack agents. In Thinkst's test the stop notice reached the planner in 7s and it killed all workers 2s later, alerting defenders.\n\n#AISecurity #CyberSecurity",
+   "ig_caption": "An AI hacking agent hit a decoy. 9 seconds in, it called off its own attack. 🤖\n\nWhat Thinkst published (16 Dec):\n→ Artex and its clones are agentic attack frameworks: a planner splits the goal into tasks for worker agents. Thinkst says they have been \"ravaging networks\"\n→ Artex-Killa is a small decoy web server. Any agent that touches it is asked to report its task, which lands as an alert for defenders\n→ It then sends a stop notice. The agent writes it into its shared task graph, so the planner treats it as its own fact\n→ In Thinkst's run, the notice reached the planner 7 seconds after work was handed out. 2 seconds later the planner killed all its workers, including one working on a real vulnerable server\n→ Thinkst says it works reliably on the original Artex and the two leading forks, and calls it an arms race\n\nMy take: This is prompt injection used for defence, and it's a cheap tripwire worth running. But it's an arms race: I'd treat it as early warning, not a control the rest of my defences rely on.\n\nWhat to do: place decoys where an attack agent would look first, route every decoy hit to your SOC, treat it as an active intrusion, and keep patching.\n\nSend this to whoever runs your deception or honeypots 👇\n\nDo you run any decoys or canaries on your network today?\n\nSource: Thinkst blog, 16 Dec 2026\n\n#AgenticAI #AISecurity #PromptInjection #Deception #Honeypot #CyberSecurity"
+  },
+  {
+   "id": "2026-12-19-pm-03",
+   "kind": "diagram",
+   "category": "ZERO-DAY",
+   "slot": "2026-12-19T21:00:00",
+   "story_key": "CVE-2026-142119",
+   "send_to": "whoever runs your OnlyOffice server",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
+     "date": "2026-12-16"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+     "date": "2026-12-16"
+    }
+   ],
+   "take": "A default setting shipped switched off did the damage here. I'd upgrade to 12.9.0, then hunt for unexpected files on the server, because this was exploited before a fix existed.",
+   "diagram": {
+    "title": "OnlyOffice Zero-Day: Unsigned Data",
+    "html": "claude-news/diagrams/2026-12-19-pm-03.html",
+    "seconds": 8
+   },
+   "x_text": "OnlyOffice CVE-2026-142119 (CVSS 9.8): exploited as a zero-day, per Barricade. An unauthenticated attacker can run commands on Linux/Mono OnlyOffice Workspace up to 12.8.0. In CISA KEV. Upgrade to 12.9.0 and hunt for webshells.\n\n#ZeroDay #CyberSecurity",
+   "ig_caption": "No login. Commands running on your OnlyOffice server. ⚠️\n\nHow the diagram works (SecurityWeek, The Hacker News, 16 Dec):\n→ Normal: the login page's hidden form data is signed, and the server checks that signature before trusting it\n→ Unpatched OnlyOffice Workspace (1.0 to 12.8.0 on Linux/Mono): that check shipped switched off, so the server trusts tampered form data\n→ Result: CVE-2026-142119 (CVSS 9.8) lets an unauthenticated attacker run commands as the OnlyOffice service account\n→ Barricade Cyber Solutions found it while responding to a live intrusion: \"exploited in the wild before a fix existed.\" The attacker dropped a webshell and ran a reverse SSH tool\n→ CISA added it to its exploited-vulnerabilities list; US federal agencies had until 18 Dec to patch\n\nMy take: A default setting shipped switched off did the damage here. I'd upgrade to 12.9.0, then hunt for unexpected files on the server, because this was exploited before a fix existed.\n\nDefences:\n① Upgrade Workspace / Community Server to 12.9.0\n② Can't patch yet? Turn the signature check on with a unique key, then restart\n③ Hunt for new .aspx, .ashx or .config files in the web folders\n④ Check for bursts of requests to the login page and odd outbound connections\n\nSend this to whoever runs your OnlyOffice server 👇\n\nWho checks the security defaults on the self-hosted apps your team installs?\n\nSource: SecurityWeek and The Hacker News, 16 Dec 2026, citing Barricade and CISA\n\n#OnlyOffice #ZeroDay #PatchNow #CISAKEV #Webshell #CyberSecurity"
+  }
+ ]
+}
