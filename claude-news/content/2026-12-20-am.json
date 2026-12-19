@@ -1,0 +1,143 @@
+{
+ "date": "2026-12-20",
+ "run": "am",
+ "items": [
+  {
+   "id": "2026-12-20-am-01",
+   "kind": "reel",
+   "category": "ATTACK",
+   "slot": "2026-12-20T08:30:00",
+   "story_key": "github-issues-fake-fixes-codex-claude-code-malware-2026-12",
+   "send_to": "whoever triages your GitHub issues",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+     "date": "2026-12-19"
+    }
+   ],
+   "take": "The trick is speed and context: a reply that reuses your exact error looks like help. I'd make it a team rule that no fix from a stranger gets pasted into a shell, however helpful it reads.",
+   "reel": {
+    "series": "AI Attack Explained",
+    "hook": "50 fake fixes. 45 GitHub repos.",
+    "segments": [
+     {
+      "say": "Fifty fake fixes. Forty-five GitHub repos.",
+      "show": "A researcher counted 50 malicious comments from 36 accounts across 45 repositories (BleepingComputer, 19 Dec).",
+      "card": "50 fake fixes on GitHub",
+      "card_style": "stat"
+     },
+     {
+      "say": "They answer real bug reports, even on Codex and Claude Code, with a one-line command to paste.",
+      "show": "Hit: openai/codex, anthropics/claude-code, Bambu Studio, v2rayN. Each reply reuses the report's own error text.",
+      "card": "Bug report → fake fix",
+      "card_style": "alert"
+     },
+     {
+      "say": "That line pulls down a malware loader.",
+      "show": "The PowerShell one-liner fetches and runs a loader in memory, per BleepingComputer and ThreatFox. One issue author ran it.",
+      "card": "The fix is the malware",
+      "card_style": "fact"
+     },
+     {
+      "say": "Never paste a stranger's fix. If someone did, rotate their tokens.",
+      "show": "My take: no fix from a stranger goes into a shell. If it ran, treat the machine as compromised and rotate credentials from a clean device.",
+      "card": "Ran it? Rotate everything",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever triages your GitHub issues.",
+      "show": "Send this to whoever triages your GitHub issues.",
+      "card": "↗ Send this to whoever triages your GitHub issues"
+     }
+    ]
+   },
+   "x_text": "Fake fixes on GitHub: attackers reply to bug reports on openai/codex, anthropics/claude-code and others with a one-line PowerShell \"fix\" that pulls a malware loader. 50 comments, 36 accounts, 45 repos counted.\n\n#Malware #CyberSecurity",
+   "ig_caption": "50 fake fixes. 45 GitHub repos. 🪤\n\nWhat BleepingComputer reported (19 Dec):\n→ Attackers reply to real GitHub bug reports with a tailored \"fix\": paste this one-line PowerShell command\n→ Targets include openai/codex, anthropics/claude-code, Bambu Studio and v2rayN (123,000+ stars)\n→ Each reply reuses the report's own error strings and version numbers, sometimes within minutes\n→ The command fetches a loader and runs it in memory; one Claude Code issue author ran it before the thread was locked\n→ A researcher counted 50 malicious comments from 36 accounts across 45 repositories\n\nMy take: The trick is speed and context: a reply that reuses your exact error looks like help. I'd make it a team rule that no fix from a stranger gets pasted into a shell, however helpful it reads.\n\nWhat to do: never run commands from issue comments; report and hide those replies on your repos; if anyone ran one, treat the device as compromised and rotate credentials and tokens from a clean machine.\n\nSend this to whoever triages your GitHub issues 👇\n\nWould your developers spot a fake fix that quotes their own error message?\n\nSource: BleepingComputer, 19 Dec 2026\n\n#GitHub #Malware #DeveloperSecurity #AICodingAgents #SupplyChainSecurity #CyberSecurity"
+  },
+  {
+   "id": "2026-12-20-am-02",
+   "kind": "carousel",
+   "category": "AI SECURITY",
+   "slot": "2026-12-20T10:00:00",
+   "story_key": "litellm-proxy-five-advisories-2026-12",
+   "send_to": "whoever runs your AI gateway",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+     "date": "2026-12-18"
+    }
+   ],
+   "take": "An AI gateway is a vault of every provider key you own. I'd patch it like a VPN, keep it off the internet, and plan key rotation now rather than after a breach.",
+   "cover": {
+    "hook": "One low-level key could pull your real AI provider key. LiteLLM patched it.",
+    "sub": "Five advisories for the open-source AI gateway, two of them critical."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "Why LiteLLM matters",
+     "body": "LiteLLM is an open-source AI gateway. It holds your real provider API keys and hands teams \"virtual keys\" instead. That makes it a single place where every key lives."
+    },
+    {
+     "type": "stat",
+     "big": "9.9",
+     "label": "severity of the credential-exposure flaw: a caller with any valid virtual key could receive the provider API key",
+     "note": "The same path could read env vars, including the master key (The Hacker News, 18 Dec)"
+    },
+    {
+     "type": "point",
+     "title": "The escalation chain",
+     "body": "A second advisory (8.8) chains a crafted spend-log field into creating a proxy_admin user, then a custom_code guardrail escapes its sandbox and runs commands in the proxy process."
+    },
+    {
+     "type": "actions",
+     "title": "Do this this week",
+     "items": [
+      "Upgrade to 1.108.33, 1.112.9, 1.113.7 or 1.114.1",
+      "Can't yet? Use the stopgaps in the advisories",
+      "Avoid custom_code guardrails, drop untrusted MCP servers",
+      "Suspect abuse? Rotate master and provider keys"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "An AI gateway is a vault of every provider key you own. I'd patch it like a VPN, keep it off the internet, and plan key rotation now rather than after a breach."
+    }
+   ],
+   "question": "Does anyone on your team own the AI gateway, or did it just appear?",
+   "x_text": "LiteLLM proxy: five advisories, two critical. The 9.9 flaw let any valid virtual key pull the real AI provider API key. Fixed in 1.108.33, 1.112.9, 1.113.7, 1.114.1. No attacks reported so far.\n\n#AISecurity #CyberSecurity",
+   "ig_caption": "Any valid virtual key could walk away with your AI provider's API key. 🔑\n\nWhat The Hacker News reported (18 Dec):\n→ LiteLLM, the open-source AI gateway, published five security advisories, two critical\n→ The 9.9 flaw: a caller with any valid virtual key could redirect a request and receive the provider API key; the same path could read the master key and other env vars\n→ An 8.8 chain goes from a crafted spend-log field to a new proxy_admin user, then a custom_code guardrail escapes its sandbox\n→ Fixed in 1.108.33, 1.112.9, 1.113.7 and 1.114.1. No CVE ids yet; the article says no attacks in the wild were reported\n\nMy take: An AI gateway is a vault of every provider key you own. I'd patch it like a VPN, keep it off the internet, and plan key rotation now rather than after a breach.\n\nWhat to do: upgrade; if you can't, apply the advisories' stopgaps (disable spend and error logs, avoid custom_code guardrails, remove untrusted MCP servers); check logs and rotate the master and provider keys if you suspect abuse.\n\nSend this to whoever runs your AI gateway 👇\n\nDoes anyone on your team own the AI gateway, or did it just appear?\n\nSource: The Hacker News, 18 Dec 2026, citing LiteLLM's advisories\n\n#LiteLLM #AISecurity #LLMSecurity #APIKeys #AppSec #CyberSecurity"
+  },
+  {
+   "id": "2026-12-20-am-03",
+   "kind": "diagram",
+   "category": "PATCH NOW",
+   "slot": "2026-12-20T12:00:00",
+   "story_key": "CVE-2026-133146",
+   "send_to": "whoever runs your PingAM",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
+     "date": "2026-12-18"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+     "date": "2026-12-18"
+    }
+   ],
+   "take": "Self-registration on an identity platform is an attack surface, not a convenience feature. I'd switch it off where nobody needs it and audit who signed up recently before trusting any admin list.",
+   "diagram": {
+    "title": "PingAM Flaw: Reserved Names",
+    "html": "claude-news/diagrams/2026-12-20-am-03.html",
+    "seconds": 8
+   },
+   "x_text": "PingAM CVE-2026-133146 (CVSS 9.5) is exploited, per CISA KEV. On default self-hosted installs with self-registration in the top-level realm, a reserved username gives temporary elevated access.\n\n#PatchNow #CyberSecurity",
+   "ig_caption": "Sign up with the right name. Get access you shouldn't have. ⚠️\n\nHow the diagram works (SecurityWeek, The Hacker News, 18 Dec):\n→ Normal: self-service registration checks the username and creates a plain user\n→ Unpatched: the list of disallowed names is incomplete, so an attacker can register a username matching a reserved identity\n→ Result: CVE-2026-133146 (CVSS 9.5) gives temporary, unintended elevated access\n→ CISA: it affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm. Versions 7.0.0 to 8.1.1 are listed\n→ CISA added it to its exploited-vulnerabilities list; US federal agencies have until 20 Dec. No attacker has been named\n\nMy take: Self-registration on an identity platform is an attack surface, not a convenience feature. I'd switch it off where nobody needs it and audit who signed up recently before trusting any admin list.\n\nDefences:\n① Apply the fix from Ping Identity's advisory\n② Don't expose self-registration in the top-level realm\n③ Harden default installs before they go live\n④ Review recently self-registered accounts\n\nSend this to whoever runs your PingAM 👇\n\nIs self-service registration switched on anywhere in your identity stack?\n\nSource: SecurityWeek and The Hacker News, 18 Dec 2026, citing CISA\n\n#PingIdentity #PingAM #PatchNow #CISAKEV #IAM #CyberSecurity"
+  }
+ ]
+}
