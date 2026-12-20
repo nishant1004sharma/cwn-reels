@@ -42,7 +42,7 @@
       "say": "Myth: bot checks stop A I agents. Reality: it acts as you.",
       "show": "It got through sites that fight bots. Safeguards made testers log in themselves, and Amazon asked for a human.",
       "card": "Bot checks see you, not a bot",
-      "card_style": "stat"
+      "card_style": "fact"
      },
      {
       "say": "Close sensitive apps first, and set a policy before staff try it.",
