@@ -1476,6 +1476,49 @@
    "voice": null,
    "title": "PingAM Flaw: Reserved Names",
    "typefully_draft_id": null
+  },
+  {
+   "story_key": "fake-meta-muse-ai-apps-app-store-facebook-2fa-2026-12",
+   "id": "2026-12-20-pm-01",
+   "date": "2026-12-20",
+   "slot": "2026-12-20T17:00:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "5 fake AI apps. 2FA didn't help.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "azure-storage-outage-internal-security-scan-2026-12",
+   "id": "2026-12-20-pm-02",
+   "date": "2026-12-20",
+   "slot": "2026-12-20T20:00:00",
+   "kind": "carousel",
+   "networks": [
+    "instagram",
+    "youtube",
+    "x"
+   ],
+   "voice": null,
+   "title": "Microsoft's own security scan took down Azure storage. IndiGo cancelled 287 flights.",
+   "typefully_draft_id": 12822270
+  },
+  {
+   "story_key": "CVE-2026-152079",
+   "id": "2026-12-20-pm-03",
+   "date": "2026-12-20",
+   "slot": "2026-12-20T21:00:00",
+   "kind": "diagram",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "Acronis Backup Plugin: Privilege Jump",
+   "typefully_draft_id": null
   }
  ]
 }
