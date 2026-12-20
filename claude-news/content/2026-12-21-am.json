@@ -1,0 +1,158 @@
+{
+ "date": "2026-12-21",
+ "run": "am",
+ "items": [
+  {
+   "id": "2026-12-21-am-01",
+   "kind": "reel",
+   "category": "AGENTIC AI",
+   "slot": "2026-12-21T08:30:00",
+   "story_key": "openai-skydive-screen-agent-bank-bot-checks-2026-12",
+   "send_to": "whoever writes your AI policy",
+   "sources": [
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/19/openai-skydive-security-nightmare",
+     "date": "2026-12-19"
+    },
+    {
+     "name": "Digital Trends",
+     "url": "https://www.digitaltrends.com/computing/chatgpt-skydive-is-watching-your-whole-screen-live-leaving-zero-room-for-private-tabs/",
+     "date": "2026-12-20"
+    }
+   ],
+   "take": "An agent that acts inside your logged-in sessions is you, as far as every site can tell. I'd set the policy before the pilot: which machines, which accounts, and nothing sensitive open while it runs.",
+   "reel": {
+    "series": "Myth vs Reality",
+    "hook": "An AI agent sent money inside a bank site.",
+    "segments": [
+     {
+      "say": "An A I agent sent money from inside a bank website.",
+      "show": "In Axios tests, OpenAI's Skydive agent sent money from inside Bank of America's website (Axios, 19 Dec).",
+      "card": "Money sent inside a bank site",
+      "card_style": "alert"
+     },
+     {
+      "say": "OpenAI's Skydive watches your whole screen, live.",
+      "show": "It streams your desktop to OpenAI's models. OpenAI says it can't yet exclude individual apps from its view.",
+      "card": "Sees every open window",
+      "card_style": "fact"
+     },
+     {
+      "say": "Myth: bot checks stop A I agents. Reality: it acts as you.",
+      "show": "It got through sites that fight bots. Safeguards made testers log in themselves, and Amazon asked for a human.",
+      "card": "Bot checks see you, not a bot",
+      "card_style": "stat"
+     },
+     {
+      "say": "Close sensitive apps first, and set a policy before staff try it.",
+      "show": "My take: it's you as far as every site can tell. Set the policy before the pilot.",
+      "card": "Policy before the pilot",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever writes your A I policy.",
+      "show": "Send this to whoever writes your AI policy.",
+      "card": "↗ Send this to whoever writes your AI policy"
+     }
+    ]
+   },
+   "x_text": "OpenAI Skydive, the ChatGPT desktop agent, streams your whole screen live. In Axios tests it sent money from inside Bank of America's site and got through anti-bot defences, because it acts as you. No per-app exclusions yet.\n\n#AgenticAI #CyberSecurity",
+   "ig_caption": "An AI agent sent money from inside a bank website. 🏦\n\nWhat Axios found testing OpenAI's Skydive (19 Dec):\n→ Skydive is a ChatGPT desktop agent that watches your screen live and acts by voice or text\n→ A tester used it to send money from inside Bank of America's website; it also bought from Amazon and read New York Times stories\n→ It got through sites that work hard to block bots, because it acts in your own logged-in session\n→ OpenAI told VentureBeat it can see other visible windows, and there's no way yet to exclude individual apps\n→ Safeguards did kick in: testers had to log in themselves, it pauses before some sensitive actions, and Amazon asked for a human\n\nMy take: An agent that acts inside your logged-in sessions is you, as far as every site can tell. I'd set the policy before the pilot: which machines, which accounts, and nothing sensitive open while it runs.\n\nWhat to do: decide where desktop agents are allowed, keep sensitive apps closed while one runs, and keep work and personal accounts apart.\n\nSend this to whoever writes your AI policy 👇\n\nWould your audit trail show whether a person or an agent made that payment?\n\nSource: Axios, 19 Dec 2026; Digital Trends, 20 Dec 2026\n\n#OpenAI #Skydive #AgenticAI #AIAgents #AISecurity #CyberSecurity"
+  },
+  {
+   "id": "2026-12-21-am-02",
+   "kind": "carousel",
+   "category": "BREACH",
+   "slot": "2026-12-21T10:00:00",
+   "story_key": "deloitte-us-payroll-breach-389k-2026-12",
+   "send_to": "whoever owns your payroll system",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+     "date": "2026-12-18"
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/deloitte-breach-payroll-data-389450-people",
+     "date": "2026-12-18"
+    }
+   ],
+   "take": "Payroll holds everything a fraudster needs in one table. I'd check who and what can bulk-export it and alert on big exports, because a breach letter months later is too late to help anyone.",
+   "cover": {
+    "hook": "Deloitte: payroll records of 389,450 people accessed. SSNs and bank numbers included.",
+    "sub": "Internal payroll data of its US arm. No clients affected, Deloitte says."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "What happened",
+     "body": "Deloitte says an unauthorized third party gained access to internal data relating to personnel payroll records of its US arm. It identified the incident on 21 Sept 2026. Letters went out in December."
+    },
+    {
+     "type": "stat",
+     "big": "389,450",
+     "label": "people in Deloitte's filing with the Texas Attorney General, including 37,296 Texans",
+     "note": "BleepingComputer and The Next Web, 18 Dec"
+    },
+    {
+     "type": "point",
+     "title": "What was in it",
+     "body": "Names, Social Security numbers, dates of birth, compensation details, and bank account and routing numbers. Some corporate card numbers too, without expiry date or security code. No gang has claimed it, and Deloitte hasn't named who did it."
+    },
+    {
+     "type": "actions",
+     "title": "If you're affected",
+     "items": [
+      "Watch your bank account for odd debits",
+      "Freeze your credit with the bureaus",
+      "Distrust emails or calls about the breach",
+      "Report fraud to your bank fast"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "Payroll holds everything a fraudster needs in one table. I'd check who and what can bulk-export it and alert on big exports, because a breach letter months later is too late to help anyone."
+    }
+   ],
+   "question": "Could your team spot a bulk export of payroll data the day it happened?",
+   "x_text": "Deloitte breach: payroll records of 389,450 people in its US arm accessed, incl. SSNs and bank account and routing numbers, per its Texas AG filing. Found 21 Sept, letters out in December. No clients affected, Deloitte says.\n\n#DataBreach #CyberSecurity",
+   "ig_caption": "Deloitte: payroll records of 389,450 people accessed. 🧾\n\nWhat BleepingComputer and The Next Web reported (18 Dec):\n→ Deloitte says an unauthorized third party accessed internal payroll records of its US arm\n→ 389,450 people are in its Texas Attorney General filing, including 37,296 Texans\n→ Exposed: names, Social Security numbers, dates of birth, pay details, bank account and routing numbers\n→ Deloitte identified the incident on 21 Sept; letters went out in December. It says no clients or client systems were affected\n→ No ransomware gang has claimed it, and Deloitte hasn't said who did it or how\n\nMy take: Payroll holds everything a fraudster needs in one table. I'd check who and what can bulk-export it and alert on big exports, because a breach letter months later is too late to help anyone.\n\nIf you got a letter: watch your bank account, freeze your credit, and treat any breach-themed email or call as a likely scam.\n\nSend this to whoever owns your payroll system 👇\n\nCould your team spot a bulk export of payroll data the day it happened?\n\nSource: BleepingComputer and The Next Web, 18 Dec 2026, citing Deloitte's filings\n\n#Deloitte #DataBreach #Payroll #IdentityTheft #PrivacyBreach #CyberSecurity"
+  },
+  {
+   "id": "2026-12-21-am-03",
+   "kind": "diagram",
+   "category": "ZERO-DAY",
+   "slot": "2026-12-21T12:00:00",
+   "story_key": "CVE-2026-13403",
+   "send_to": "whoever runs your EDR console",
+   "sources": [
+    {
+     "name": "Trellix",
+     "url": "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/",
+     "date": "2026-12-16"
+    },
+    {
+     "name": "WindowsForum",
+     "url": "https://windowsforum.com/news/trellix-hx-zero-day-patch-cve-2026-13403-and-two-other-flaws-check-for-compromise.457485/",
+     "date": "2026-12-18"
+    },
+    {
+     "name": "NCSC-NL via Defcon Level",
+     "url": "https://www.defconlevel.com/alert/2026-12-15-ncsc-2026-0568-1-00-m-h-vulnerabilities-resolved-in-trellix-hx-console",
+     "date": "2026-12-15"
+    }
+   ],
+   "take": "When the security console itself is the way in, the attacker inherits your trust in it. I'd keep EDR consoles off the internet entirely and confirm the update landed, not assume the auto-push did it.",
+   "diagram": {
+    "title": "Trellix HX Zero-Day: No Login",
+    "html": "claude-news/diagrams/2026-12-21-am-03.html",
+    "seconds": 8
+   },
+   "x_text": "Trellix HX zero-day: CVE-2026-13403 plus two more HX Console flaws fixed after exploitation at a few customers. Unauthenticated access to an internet-facing console. Auto-update from 12 Dec; offline and HX-DMZ boxes need manual fixes.\n\n#ZeroDay #CyberSecurity",
+   "ig_caption": "The tool that manages your endpoint security could be reached without a login. 🛡️\n\nHow the diagram works (Trellix advisory, 14-16 Dec; NCSC-NL; WindowsForum):\n→ Normal: analysts sign in to the Trellix HX Console to manage endpoints\n→ Unpatched (HX Console 10.0.5 and earlier): CVE-2026-13403 lets an unauthenticated user reach a console feature that leads to running commands; Trellix says it can give control of an internet-facing appliance\n→ Two more flaws fixed: an authentication bypass (CVE-2026-107101) and an unauthenticated file upload (CVE-2026-107105)\n→ Trellix says a zero-day was exploited at a small number of HX customers; it hasn't said which of the three\n→ From 12 Dec Trellix pushed an automatic update; offline appliances and HX-DMZ need manual fixes\n\nMy take: When the security console itself is the way in, the attacker inherits your trust in it. I'd keep EDR consoles off the internet entirely and confirm the update landed, not assume the auto-push did it.\n\nDefences:\n① Confirm Security Content 999.108 or later on every HX appliance (999.109 on 5.3.0 to 5.3.2)\n② HX-DMZ: apply Hotfix 1 manually\n③ Restrict the web UI and SSH to trusted IPs\n④ Ask Trellix for IOCs; if found, rotate PKI keys and redeploy agents\n\nSend this to whoever runs your EDR console 👇\n\nIs your security tooling's admin console reachable from the internet right now?\n\nSource: Trellix advisory (14-16 Dec 2026), NCSC-NL (15 Dec), WindowsForum (18 Dec)\n\n#Trellix #ZeroDay #EDR #PatchNow #ThreatHunting #CyberSecurity"
+  }
+ ]
+}
