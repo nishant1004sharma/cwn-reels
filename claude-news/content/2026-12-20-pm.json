@@ -1,0 +1,168 @@
+{
+ "date": "2026-12-20",
+ "run": "pm",
+ "items": [
+  {
+   "id": "2026-12-20-pm-01",
+   "kind": "reel",
+   "category": "AI THREAT",
+   "slot": "2026-12-20T17:00:00",
+   "story_key": "fake-meta-muse-ai-apps-app-store-facebook-2fa-2026-12",
+   "send_to": "whoever runs your Facebook ads",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+     "date": "2026-12-19"
+    }
+   ],
+   "take": "2FA protects the login, not the session after it. I'd treat any app asking to log in to your ads or business accounts as a risk, check the publisher, and audit active sessions on accounts that spend money.",
+   "reel": {
+    "series": "AI Attack Explained",
+    "hook": "5 fake AI apps. 2FA didn't help.",
+    "segments": [
+     {
+      "say": "Five fake A I apps. Two-factor didn't help.",
+      "show": "Five fake 'Meta Muse' AI apps on Apple's App Store hijacked Facebook accounts despite 2FA (The Hacker News, 19 Dec).",
+      "card": "5 fake AI apps",
+      "card_style": "stat"
+     },
+     {
+      "say": "They passed App Store review, then switched to a Facebook login.",
+      "show": "Each passed review as a harmless AI tool. After listing, a remote server flipped it into a Meta login screen.",
+      "card": "Review passed → login swapped in",
+      "card_style": "alert"
+     },
+     {
+      "say": "The real login page. But the app keeps your session.",
+      "show": "The real Facebook page opens inside the app. The session is sent to the operator once you sign in, so 2FA is already spent.",
+      "card": "Session stolen after 2FA",
+      "card_style": "fact"
+     },
+     {
+      "say": "Got one? Uninstall it and sign out every other session.",
+      "show": "My take: 2FA protects the login, not the session. Uninstall, sign out other sessions from a trusted device, then change the password.",
+      "card": "Kill the sessions, not just the password",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever runs your Facebook ads.",
+      "show": "Send this to whoever runs your Facebook ads.",
+      "card": "↗ Send this to whoever runs your Facebook ads"
+     }
+    ]
+   },
+   "x_text": "Fake Meta Muse AI apps on Apple's App Store: 5 apps passed review as AI tools, then a server switched them to a Facebook login that captured the session, so 2FA didn't stop the hijack. All removed now.\n\n#AccountTakeover #CyberSecurity",
+   "ig_caption": "Five fake AI apps. Two-factor didn't help. 🎭\n\nWhat The Hacker News reported (19 Dec), from researcher Hussein Saleh:\n→ Five apps on Apple's App Store posed as Meta Muse or AI ad tools, some using Meta's real Muse logo\n→ Each passed App Store review as a harmless AI tool; after listing, a remote server switched it into a Facebook login\n→ The real Facebook login page opens inside the app, and the session is sent to the operator once you sign in\n→ Saleh: 2FA \"is spent before the session is taken\", so changing your password alone may not be enough\n→ At risk: Pages, ad accounts and budgets, plus linked Instagram and WhatsApp. All five are now removed from the App Store\n\nMy take: 2FA protects the login, not the session after it. I'd treat any app asking to log in to your ads or business accounts as a risk, check the publisher, and audit active sessions on accounts that spend money.\n\nWhat to do: uninstall any of these apps now, sign out of all other sessions from a trusted device, then change your password.\n\nSend this to whoever runs your Facebook ads 👇\n\nWould your team notice a login you approved yourself being used by someone else?\n\nSource: The Hacker News, 19 Dec 2026\n\n#MetaMuse #AppStore #AccountTakeover #Facebook #AIScams #CyberSecurity"
+  },
+  {
+   "id": "2026-12-20-pm-02",
+   "kind": "carousel",
+   "category": "CLOUD",
+   "slot": "2026-12-20T20:00:00",
+   "x": true,
+   "story_key": "azure-storage-outage-internal-security-scan-2026-12",
+   "send_to": "whoever signs off your security scans",
+   "sources": [
+    {
+     "name": "GeekWire",
+     "url": "https://geekwire.com/2026/microsoft-says-its-own-security-scan-set-off-sundays-azure-storage-outage",
+     "date": "2026-12-16"
+    },
+    {
+     "name": "GeekWire",
+     "url": "https://geekwire.com/2026/microsoft-restores-azure-storage-after-outage-disrupts-flights-school-software-and-business-apps",
+     "date": "2026-12-13"
+    },
+    {
+     "name": "UC Today",
+     "url": "https://uctoday.com/azure-storage-outage-security-scan-host-agent",
+     "date": "2026-12-17"
+    }
+   ],
+   "take": "Security tooling is production change too. I'd run new scans like any risky deploy: small scope first, a named owner, and a way to stop them fast. Then I'd check which of my systems quietly depend on one cloud region.",
+   "cover": {
+    "hook": "Microsoft's own security scan took down Azure storage. IndiGo cancelled 287 flights.",
+    "sub": "No attack, Microsoft found. A scan woke a dormant bug on its storage servers."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "What happened",
+     "body": "On 13 Dec an internal Microsoft security scan triggered a dormant bug in the Host Agent, software on Azure storage servers. When it quits, Azure takes the server offline until it's verified healthy. More than two dozen services depend on that storage."
+    },
+    {
+     "type": "stat",
+     "big": "18.5 h",
+     "label": "from first impact (17:20 UTC, 13 Dec) to full storage recovery (11:55 UTC, 14 Dec)",
+     "note": "The scan itself ended at about 18:25 UTC (UC Today, 17 Dec)"
+    },
+    {
+     "type": "point",
+     "title": "Who felt it",
+     "body": "VMs, Azure SQL, Cosmos DB, Key Vault, Logic Apps, Monitor and Fabric. IndiGo cancelled 287 flights on Monday. PowerSchool reported intermittent problems; Snowflake, MongoDB and Elastic warned of slowdowns (GeekWire)."
+    },
+    {
+     "type": "actions",
+     "title": "Lessons for your team",
+     "items": [
+      "Roll out new scans gradually, small scope first",
+      "Give every scan an owner and a stop switch",
+      "Map what depends on one cloud region",
+      "Practise recovery at scale, not just one server"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "Security tooling is production change too. I'd run new scans like any risky deploy: small scope first, a named owner, and a way to stop them fast. Then I'd check which of my systems quietly depend on one cloud region."
+    }
+   ],
+   "question": "Do your security scans go through change control, or do they just run?",
+   "x_text": "Azure outage root cause: Microsoft says its own internal security scan triggered a dormant Host Agent bug on storage servers. 18.5 hours to full recovery, 25 services hit, IndiGo cancelled 287 flights. No sign of attack 🧵\n\n#CloudSecurity #CyberSecurity",
+   "x_thread": [
+    "Azure outage root cause: Microsoft says its own internal security scan triggered a dormant Host Agent bug on storage servers. 18.5 hours to full recovery, 25 services hit, IndiGo cancelled 287 flights. No sign of attack 🧵\n\n#CloudSecurity #CyberSecurity",
+    "1/ What happened: on Sunday 13 Dec an internal Microsoft security scan triggered a dormant bug in the Host Agent, software that runs on Azure storage servers. When it quits, Azure takes the server offline until it's verified healthy.",
+    "2/ Timeline (UTC, per Microsoft's review via UC Today): impact from 17:20, scan ended about 18:25, global deployments paused 18:43, ~99% recovered by 04:30 on 14 Dec, storage fully back at 11:55. About 18.5 hours.",
+    "3/ Impact: VMs, Azure SQL, Cosmos DB, Key Vault, Logic Apps, Monitor, Fabric. IndiGo cancelled 287 flights on Monday. PowerSchool saw intermittent problems; Snowflake, MongoDB and Elastic warned customers.",
+    "4/ Microsoft's review: \"Scaling recovery took longer than we would like.\" Changes: new security scans roll out gradually from a limited scope, better recovery automation, a permanent Host Agent fix by April 2027.",
+    "5/ Do this week: treat security scans as production changes (small scope, owner, stop switch); map which apps rely on one cloud region; rehearse recovery for many servers at once, not one.",
+    "6/ Do your security scans go through change control, or do they just run?\n\nSources: GeekWire (13 and 16 Dec), UC Today (17 Dec)."
+   ],
+   "ig_caption": "Microsoft's own security scan took down Azure storage. ☁️\n\nWhat GeekWire and UC Today reported (13-17 Dec):\n→ On 13 Dec an internal security scan triggered a dormant bug in the Host Agent, software that runs on Azure storage servers\n→ When the Host Agent stops, Azure takes the server offline until it's verified healthy, so servers dropped out\n→ 25 dependent services were affected, including VMs, Azure SQL, Cosmos DB and Key Vault; IndiGo cancelled 287 flights on Monday\n→ About 18.5 hours from first impact to full storage recovery. Microsoft found no evidence of malicious activity\n→ Microsoft's fix: new scans roll out gradually from a limited scope; a permanent Host Agent fix is due April 2027\n\nMy take: Security tooling is production change too. I'd run new scans like any risky deploy: small scope first, a named owner, and a way to stop them fast. Then I'd check which of my systems quietly depend on one cloud region.\n\nWhat to do: put security scans through change control, start them small, and know which of your apps sit on a single cloud region.\n\nSend this to whoever signs off your security scans 👇\n\nDo your security scans go through change control, or do they just run?\n\nSource: GeekWire (13 and 16 Dec) and UC Today (17 Dec), citing Microsoft's incident review\n\n#Azure #Microsoft #CloudOutage #ChangeManagement #Resilience #CyberSecurity"
+  },
+  {
+   "id": "2026-12-20-pm-03",
+   "kind": "diagram",
+   "category": "PATCH NOW",
+   "slot": "2026-12-20T21:00:00",
+   "story_key": "CVE-2026-152079",
+   "send_to": "whoever runs your cPanel servers",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+     "date": "2026-12-19"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+     "date": "2026-12-19"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+     "date": "2026-12-18"
+    }
+   ],
+   "take": "Backup plugins run with high privilege on every hosting box, so a local bug there is a server-wide problem. I'd patch, then check backup jobs for commands nobody added, because the patch won't remove them.",
+   "diagram": {
+    "title": "Acronis Backup Plugin: Privilege Jump",
+    "html": "claude-news/diagrams/2026-12-20-pm-03.html",
+    "seconds": 8
+   },
+   "x_text": "Acronis Backup plugin for cPanel & WHM: CVE-2026-152070 and CVE-2026-152079 (CVSS 8.8) exploited in limited, targeted attacks and added to CISA KEV. Both lead to local privilege escalation. Fixed in 1.9.3 HF5.\n\n#PatchNow #CyberSecurity",
+   "ig_caption": "A low-level account on a hosting server. A backup plugin that lets it climb higher. ⚠️\n\nHow the diagram works (SecurityWeek, The Hacker News, 18-19 Dec):\n→ Normal: a low-privilege local user can only do what the Acronis Backup plugin for cPanel & WHM allows\n→ Unpatched: CVE-2026-152070 is an improper authorization flaw in system log collection; CVE-2026-152079 is an OS command injection\n→ Result: both (CVSS 8.8) can lead to local privilege escalation. Acronis says they were exploited in limited, targeted attacks\n→ CISA added both to its exploited-vulnerabilities list; US federal agencies have until 1 Jan 2027. No attacker has been named\n→ This follows CVE-2026-87887 in the same plugin, exploited earlier this month\n\nMy take: Backup plugins run with high privilege on every hosting box, so a local bug there is a server-wide problem. I'd patch, then check backup jobs for commands nobody added, because the patch won't remove them.\n\nDefences:\n① Update to 1.9.3 HF5 (build 1.9.3.1039); Acronis Cyber Cloud and the agent need C26.11 first\n② On 1.9.4? Downgrade to 1.9.3 until a fix lands\n③ Check protection plans for unknown pre- or post-commands\n④ Suspect compromise? Replace the plugin's API client credentials\n\nSend this to whoever runs your cPanel servers 👇\n\nWhen did you last check what your backup jobs actually run?\n\nSource: SecurityWeek and The Hacker News, 18-19 Dec 2026, citing Acronis and CISA\n\n#Acronis #cPanel #PatchNow #CISAKEV #WebHosting #CyberSecurity"
+  }
+ ]
+}
