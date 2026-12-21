@@ -1,0 +1,148 @@
+{
+ "date": "2026-12-22",
+ "run": "am",
+ "items": [
+  {
+   "id": "2026-12-22-am-01",
+   "kind": "reel",
+   "category": "AI THREAT",
+   "slot": "2026-12-22T08:30:00",
+   "story_key": "nadella-ai-finding-vulnerabilities-everywhere-2026-12",
+   "send_to": "whoever owns your patch backlog",
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/Business/microsoft-ceo-warns-ai-finding-vulnerabilities/story?id=139089388",
+     "date": "2026-12-21"
+    },
+    {
+     "name": "Reuters via CTV News",
+     "url": "https://ctvnews.ca/sci-tech/article/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences",
+     "date": "2026-12-21"
+    }
+   ],
+   "take": "When attackers find bugs faster, the backlog is the risk. I'd rank patching by what's internet-facing and known exploited, not CVSS alone, and track days-to-patch for those.",
+   "reel": {
+    "series": "AI Attack Explained",
+    "hook": "Broken faster than they can be fixed.",
+    "segments": [
+     {
+      "say": "Broken faster than they can be fixed. That's Microsoft's C E O, on A I.",
+      "show": "Satya Nadella on LinkedIn, 20 Dec: \"things are getting broken faster than they can be fixed\" (ABC News).",
+      "card": "Broken faster than fixed",
+      "card_style": "alert"
+     },
+     {
+      "say": "Nadella says A I is finding vulnerabilities everywhere.",
+      "show": "\"AI models are finding vulnerabilities everywhere.\" He calls it \"enormous fragility\".",
+      "card": "Bugs found everywhere",
+      "card_style": "fact"
+     },
+     {
+      "say": "One person with an A I agent can attack like a nation-state, he says.",
+      "show": "He says one person with an AI agent can attack with capabilities that once required a nation-state.",
+      "card": "One person, nation-state power",
+      "card_style": "fact"
+     },
+     {
+      "say": "Shrink your patch window. Know what faces the internet.",
+      "show": "My take: the backlog is the risk. Patch internet-facing and known-exploited first.",
+      "card": "Shrink the patch window",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever owns your patch backlog.",
+      "show": "Send this to whoever owns your patch backlog.",
+      "card": "↗ Send this to whoever owns your patch backlog"
+     }
+    ]
+   },
+   "x_text": "Satya Nadella, Microsoft CEO: \"AI models are finding vulnerabilities everywhere, and things are getting broken faster than they can be fixed.\" He wants defenders to get earlier, cheaper access to advanced AI.\n\n#AISecurity #CyberSecurity",
+   "ig_caption": "\"Things are getting broken faster than they can be fixed.\" That's Microsoft's CEO, on AI. ⚠️\n\nWhat Satya Nadella said (LinkedIn, 20 Dec; ABC News and Reuters, 21 Dec):\n→ \"AI models are finding vulnerabilities everywhere\", which he says adds \"enormous fragility\"\n→ One person with an AI agent can now attack with capabilities that once required a nation-state\n→ Every jump in AI capability raises what everyone else must spend on defence: \"a permanent tax on the world\"\n→ He wants defenders to get earlier and cheaper access to advanced AI tools\n\nMy take: When attackers find bugs faster, the backlog is the risk. I'd rank patching by what's internet-facing and known exploited, not CVSS alone, and track days-to-patch for those.\n\nWhat to do this week: list what you expose to the internet, patch known-exploited flaws there first, and measure how many days that takes.\n\nSend this to whoever owns your patch backlog 👇\n\nHow many days does it take your team to patch an internet-facing flaw?\n\nSource: ABC News and Reuters (via CTV News), 21 Dec 2026\n\n#AISecurity #Microsoft #VulnerabilityManagement #PatchManagement #AIAgents #CyberSecurity"
+  },
+  {
+   "id": "2026-12-22-am-02",
+   "kind": "carousel",
+   "category": "IDENTITY",
+   "slot": "2026-12-22T10:00:00",
+   "story_key": "lastpass-limolane-phishing-mfa-relay-2026-12",
+   "send_to": "whoever runs your password manager",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+     "date": "2026-12-21"
+    }
+   ],
+   "take": "A one-time code typed into a fake page only slows an attacker down. I'd move password manager and admin accounts to passkeys or security keys first, because they won't sign in to a look-alike site.",
+   "cover": {
+    "hook": "Fake LastPass alerts pass your master password and code to the real site, live.",
+    "sub": "LastPass calls it LimoLane. It started on 16 Dec, sent from real, compromised mailboxes."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "What lands in your inbox",
+     "body": "Emails posing as LastPass security alerts: a password change, account recovery, MFA disabled, an Emergency Access request or unauthorized vault access. They come from compromised email accounts, not spoofed addresses."
+    },
+    {
+     "type": "point",
+     "title": "Why your code doesn't save you",
+     "body": "The link goes through a fake Cloudflare check, then a fake LastPass login. The kit relays your master password and one-time code to the real LastPass service in real time."
+    },
+    {
+     "type": "stat",
+     "big": "16 Dec",
+     "label": "LimoLane started. LastPass links it, with moderate confidence, to the operator behind earlier campaigns",
+     "note": "BleepingComputer, 21 Dec"
+    },
+    {
+     "type": "actions",
+     "title": "What to do",
+     "items": [
+      "Never use links in security alerts: open the app yourself",
+      "Use passkeys or FIDO2 security keys",
+      "Typed it in? Change it from another device",
+      "Then end all sessions and check MFA settings"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "A one-time code typed into a fake page only slows an attacker down. I'd move password manager and admin accounts to passkeys or security keys first, because they won't sign in to a look-alike site."
+    }
+   ],
+   "question": "Which of your critical accounts would still fall to a real-time phishing relay?",
+   "x_text": "LastPass LimoLane phishing: fake security alerts from compromised mailboxes lead to a fake login that relays your master password and one-time code to the real LastPass in real time. LastPass advises phishing-resistant MFA.\n\n#Phishing #CyberSecurity",
+   "ig_caption": "Fake LastPass alerts that pass your master password and code to the real site, live. 🎣\n\nWhat LastPass warned about (BleepingComputer, 21 Dec):\n→ LastPass calls the campaign LimoLane; it started on 16 Dec\n→ The emails fake security alerts: password changes, account recovery, disabled MFA, Emergency Access requests\n→ They're sent from compromised email accounts, so the sender can look legitimate\n→ A fake Cloudflare check, then a fake login page that relays the master password and one-time code to the real LastPass in real time\n→ LastPass hasn't said whether any accounts were compromised\n\nMy take: A one-time code typed into a fake page only slows an attacker down. I'd move password manager and admin accounts to passkeys or security keys first, because they won't sign in to a look-alike site.\n\nWhat LastPass advises: open the app yourself instead of clicking alert links, and use FIDO2 keys or passkeys. Entered your details? Change the master password from another device, end all sessions and check your MFA settings.\n\nSend this to whoever runs your password manager 👇\n\nWhich of your critical accounts would still fall to a real-time phishing relay?\n\nSource: BleepingComputer, 21 Dec 2026, citing LastPass\n\n#LastPass #Phishing #MFA #Passkeys #PasswordManager #CyberSecurity"
+  },
+  {
+   "id": "2026-12-22-am-03",
+   "kind": "diagram",
+   "category": "ZERO-DAY",
+   "slot": "2026-12-22T12:00:00",
+   "story_key": "CVE-2026-145459",
+   "send_to": "whoever manages your company iPhones",
+   "sources": [
+    {
+     "name": "SecurityOnline",
+     "url": "https://securityonline.info/apple-ios-zero-day-cve-2026-145459-exploited/",
+     "date": "2026-12-21"
+    },
+    {
+     "name": "HOL",
+     "url": "https://hol.org/blog/ios-27-3-1-145459-mobilebackup-exploited",
+     "date": "2026-12-21"
+    }
+   ],
+   "take": "Targeted iPhone zero-days rarely hit everyone, but the fix costs one restart. I'd push 27.3.1 through MDM today and start with the people attackers pick first: execs, admins and travellers.",
+   "diagram": {
+    "title": "iPhone Zero-Day: Bad Backup Data",
+    "html": "claude-news/diagrams/2026-12-22-am-03.html",
+    "seconds": 8
+   },
+   "x_text": "Apple iOS 27.3.1 fixes CVE-2026-145459, a MobileBackup zero-day: a crafted SQLite database processed during backup may run code. Apple says it may have been exploited against specific targeted people. Update now.\n\n#ZeroDay #CyberSecurity",
+   "ig_caption": "An iPhone backup file that may run an attacker's code. Apple says it may already have been used. 📱\n\nHow the diagram works (SecurityOnline and HOL, 21 Dec, citing Apple's advisory):\n→ Normal: MobileBackup processes app databases during a backup, and they're treated as data\n→ Unpatched (before iOS / iPadOS 27.3.1): processing a maliciously crafted SQLite database may lead to arbitrary code execution (CVE-2026-145459)\n→ Apple says it's aware of a report it may have been exploited in an extremely sophisticated attack against specific targeted individuals\n→ Reported by Maddie Stone (OpenAI) and Bill Marczak (Citizen Lab)\n→ Apple's fix restricts the folders where SQLite databases are processed during backup\n\nMy take: Targeted iPhone zero-days rarely hit everyone, but the fix costs one restart. I'd push 27.3.1 through MDM today and start with the people attackers pick first: execs, admins and travellers.\n\nDefences:\n① Update to iOS / iPadOS 27.3.1 (iPhone 11 and later)\n② Restart after updating\n③ High-risk users: turn on Lockdown Mode\n④ There's no workaround: the update is the fix\n\nSend this to whoever manages your company iPhones 👇\n\nHow fast can you get an iOS update onto every company phone?\n\nSource: SecurityOnline and HOL, 21 Dec 2026, citing Apple\n\n#iPhone #ZeroDay #Apple #iOS #MobileSecurity #CyberSecurity"
+  }
+ ]
+}

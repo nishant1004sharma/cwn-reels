@@ -1,0 +1,101 @@
+<!doctype html>
+<!-- Exploited-flaw diagram: Apple iOS/iPadOS MobileBackup zero-day CVE-2026-145459 (crafted SQLite database during backup). Based on _template.html. -->
+<html><head><meta charset="utf-8">
+<style>
+  @font-face{font-family:Inter;font-weight:400 500;src:url('../../render/fonts/Inter-Medium.otf')}
+  @font-face{font-family:Inter;font-weight:600 900;src:url('../../render/fonts/Inter-SemiBold.otf')}
+  @font-face{font-family:'Inter Display';font-weight:700 900;src:url('../../render/fonts/InterDisplay-Bold.otf')}
+  :root{--ink:#111827;--muted:#4b5563;--blue:#2563eb;--green:#059669;--red:#dc2626;--line:#d1d5db}
+  html,body{margin:0;padding:0;background:#fff}
+  body{width:1080px;height:1350px;overflow:hidden}
+  svg{position:absolute;inset:0}
+  text{font-family:Inter,sans-serif;fill:var(--ink)}
+  .brand{font-size:22px;font-weight:800;letter-spacing:3px;fill:var(--blue)}
+  .title{font-family:'Inter Display',Inter,sans-serif;font-size:60px;font-weight:800}
+  .sub{font-size:28px;fill:var(--muted)}
+  .panelT{font-size:32px;font-weight:800}
+  .lbl{font-size:26px;font-weight:700;text-anchor:middle}
+  .small{font-size:21px;fill:var(--muted);text-anchor:middle}
+  .box{fill:#fff;stroke:#9ca3af;stroke-width:2.5}
+  .boxB{fill:#eff6ff;stroke:var(--blue);stroke-width:3}
+  .boxG{fill:#ecfdf5;stroke:var(--green);stroke-width:3}
+  .boxR{fill:#fef2f2;stroke:var(--red);stroke-width:3}
+  .flow,.flowG,.flowR{fill:none;stroke-width:4;stroke-dasharray:14 12;animation:dash 1s linear infinite}
+  .flow{stroke:var(--blue)} .flowG{stroke:var(--green)}
+  .flowR{stroke:var(--red);stroke-width:5;animation-duration:.5s}
+  @keyframes dash{from{stroke-dashoffset:26}to{stroke-dashoffset:0}}
+  .blink{animation:blink 1s ease-in-out infinite}
+  @keyframes blink{0%,100%{opacity:1}50%{opacity:.4}}
+  .pulse{animation:pulse 2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+  @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.03)}}
+</style></head>
+<body>
+<svg width="1080" height="1350" viewBox="0 0 1080 1350">
+  <defs>
+    <marker id="aB" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0L10,5L0,10z" fill="#2563eb"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0L10,5L0,10z" fill="#059669"/></marker>
+    <marker id="aR" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0L10,5L0,10z" fill="#dc2626"/></marker>
+  </defs>
+
+  <text class="brand" x="60" y="70">THE CYBER INTELLECT · ZERO-DAY</text>
+  <text class="title" x="60" y="146" style="font-size:56px">iPhone Zero-Day: Bad Backup Data</text>
+  <text class="sub" x="60" y="194">CVE-2026-145459 · Apple: may have been exploited · fix: iOS 27.3.1</text>
+
+  <!-- Panel 1: normal -->
+  <rect x="40" y="230" width="1000" height="330" rx="26" fill="#f9fafb" stroke="#059669" stroke-width="2.5"/>
+  <text class="panelT" x="70" y="282" style="fill:#059669">✓ Normal: backup data is just data</text>
+
+  <rect class="box" x="70" y="320" width="200" height="120" rx="18"/>
+  <text class="lbl" x="170" y="368">Backup</text>
+  <text class="small" x="170" y="400">app databases</text>
+
+  <rect class="boxB" x="380" y="310" width="300" height="140" rx="20"/>
+  <text class="lbl" x="530" y="362">MobileBackup</text>
+  <text class="small" x="530" y="396">processes the</text><text class="small" x="530" y="421">databases</text>
+
+  <rect class="boxG" x="790" y="320" width="220" height="120" rx="18"/>
+  <text class="lbl" x="900" y="366" style="fill:#059669">iPhone</text>
+  <text class="small" x="900" y="398">data restored</text><text class="small" x="900" y="421">safely</text>
+
+  <path class="flow" d="M270,380 L370,380" marker-end="url(#aB)"/>
+  <path class="flowG" d="M680,380 L780,380" marker-end="url(#aG)"/>
+  <text x="540" y="520" style="font-size:24px;font-weight:700;text-anchor:middle;fill:#059669">Databases are read, never treated as code</text>
+
+  <!-- Panel 2: unpatched -->
+  <rect x="40" y="590" width="1000" height="420" rx="26" fill="#f9fafb" stroke="#dc2626" stroke-width="2.5"/>
+  <text class="panelT" x="70" y="642" style="fill:#dc2626">✗ Unpatched: iOS / iPadOS before 27.3.1</text>
+
+  <rect class="boxR" x="70" y="680" width="200" height="140" rx="18"/>
+  <text class="lbl" x="170" y="725" style="fill:#dc2626">Crafted</text>
+  <text class="small" x="170" y="757">malicious SQLite</text><text class="small" x="170" y="782">database</text>
+
+  <g class="pulse">
+    <rect class="boxR" x="380" y="670" width="300" height="160" rx="20"/>
+    <text class="lbl" x="530" y="716">MobileBackup</text>
+    <text class="small" x="530" y="752">processes it during</text>
+    <text class="small" x="530" y="782">a backup</text>
+    <text class="small blink" x="530" y="814" style="fill:#dc2626;font-weight:800">folder not restricted</text>
+  </g>
+
+  <rect class="boxR" x="790" y="680" width="220" height="140" rx="18"/>
+  <text class="lbl" x="900" y="725" style="fill:#dc2626;font-size:24px">iPhone</text>
+  <text class="small" x="900" y="759">attacker code</text>
+  <text class="small" x="900" y="784">may run</text>
+
+  <path class="flowR" d="M270,750 L370,750" marker-end="url(#aR)"/>
+  <path class="flowR" d="M680,750 L780,750" marker-end="url(#aR)"/>
+  <text x="540" y="890" style="font-size:24px;font-weight:700;text-anchor:middle;fill:#dc2626">Apple: may have been used against specific targeted people</text>
+  <text x="540" y="935" style="font-size:22px;text-anchor:middle;fill:#4b5563">Reported by OpenAI's Maddie Stone and Citizen Lab's Bill Marczak</text>
+  <text x="540" y="972" style="font-size:22px;text-anchor:middle;fill:#4b5563">Fix: Apple restricts where backup databases are processed</text>
+
+  <!-- Defences -->
+  <rect x="40" y="1040" width="1000" height="240" rx="26" fill="#eff6ff" stroke="#2563eb" stroke-width="2.5"/>
+  <text class="panelT" x="70" y="1090" style="fill:#2563eb;font-size:30px">Defences</text>
+  <text x="70" y="1135" style="font-size:25px">① Update to iOS / iPadOS 27.3.1 now (iPhone 11 and later)</text>
+  <text x="70" y="1172" style="font-size:25px">② Restart the device after updating</text>
+  <text x="70" y="1209" style="font-size:25px">③ High-risk users: turn on Lockdown Mode</text>
+  <text x="70" y="1246" style="font-size:25px">④ No workaround: the update is the only fix</text>
+
+  <text x="540" y="1322" style="font-size:24px;font-weight:800;text-anchor:middle">↗ Send this to whoever manages your company iPhones</text>
+</svg>
+</body></html>
