@@ -1561,6 +1561,48 @@
    "voice": null,
    "title": "Barracuda ESG Zero-Day: Logs to Root",
    "typefully_draft_id": null
+  },
+  {
+   "story_key": "nadella-ai-finding-vulnerabilities-everywhere-2026-12",
+   "id": "2026-12-22-am-01",
+   "date": "2026-12-22",
+   "slot": "2026-12-22T08:30:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "Broken faster than they can be fixed.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "lastpass-limolane-phishing-mfa-relay-2026-12",
+   "id": "2026-12-22-am-02",
+   "date": "2026-12-22",
+   "slot": "2026-12-22T10:00:00",
+   "kind": "carousel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "Fake LastPass alerts pass your master password and code to the real site, live.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "CVE-2026-145459",
+   "id": "2026-12-22-am-03",
+   "date": "2026-12-22",
+   "slot": "2026-12-22T12:00:00",
+   "kind": "diagram",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "iPhone Zero-Day: Bad Backup Data",
+   "typefully_draft_id": null
   }
  ]
 }
