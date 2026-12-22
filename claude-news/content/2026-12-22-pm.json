@@ -1,0 +1,173 @@
+{
+ "date": "2026-12-22",
+ "run": "pm",
+ "items": [
+  {
+   "id": "2026-12-22-pm-01",
+   "kind": "reel",
+   "category": "BREACH",
+   "slot": "2026-12-22T17:00:00",
+   "story_key": "ivanti-cloud-itsm-storm-3429-app-credentials-2026-12",
+   "send_to": "whoever owns your Entra apps",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+     "date": "2026-12-22"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+     "date": "2026-12-21"
+    }
+   ],
+   "take": "A vendor integration is an identity with standing access. I'd inventory every app secret shared with SaaS vendors, give each the fewest Graph permissions, and alert on app sign-ins from unusual networks.",
+   "reel": {
+    "series": "Breach of the Day",
+    "hook": "Ivanti switched off its cloud service desk.",
+    "segments": [
+     {
+      "say": "Ivanti switched off its cloud service desk. Attackers reached customers' saved credentials.",
+      "show": "Ivanti suspended its cloud ITSM after attackers accessed a database of integration credentials customers had shared with it.",
+      "card": "Cloud ITSM: offline",
+      "card_style": "alert"
+     },
+     {
+      "say": "Then those app credentials hit Microsoft three sixty five. No user sign-in needed.",
+      "show": "Partner Nomios saw the credentials used against Entra apps linked to Ivanti ITSM, followed by Microsoft Graph requests.",
+      "card": "App keys, no user login",
+      "card_style": "fact"
+     },
+     {
+      "say": "Microsoft says an agentic attack framework automated it.",
+      "show": "Microsoft tracks it as Storm-3429 and says an agentic offensive framework automated the activity. Ivanti says no zero-day.",
+      "card": "Storm-3429: automated",
+      "card_style": "fact"
+     },
+     {
+      "say": "Rotate every secret you shared with the vendor. Then hunt app sign-ins.",
+      "show": "My take: a vendor integration is an identity. Rotate its secrets, cut its permissions, watch its sign-ins.",
+      "card": "Rotate vendor secrets",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever owns your Entra apps.",
+      "show": "Send this to whoever owns your Entra apps.",
+      "card": "↗ Send this to whoever owns your Entra apps"
+     }
+    ]
+   },
+   "x_text": "Ivanti took its cloud ITSM offline after attackers accessed integration credentials customers shared with it. Microsoft links the Entra app abuse to Storm-3429 and says an agentic framework automated it. Rotate vendor app secrets.\n\n#DataBreach #CyberSecurity",
+   "ig_caption": "Ivanti switched off its cloud service desk. Attackers had reached the credentials customers shared with it. 🔑\n\nWhat's been reported (The Hacker News, 21-22 Dec):\n→ Ivanti suspended its cloud-hosted ITSM service after attackers accessed a database of integration credentials customers had shared with the platform\n→ Partner Nomios saw those credentials used in sign-ins to customers' Microsoft 365, against Entra apps linked to Ivanti ITSM, followed by Microsoft Graph requests\n→ Microsoft tracks the activity as Storm-3429: application credentials used to reach Microsoft Graph, search mailboxes and set up persistent access\n→ Microsoft says an agentic offensive framework automated it, reaching resources \"without requiring interactive user sign-ins\"\n→ Ivanti says it doesn't believe a zero-day was involved and is aware of a handful of customers whose data may have been impacted\n\nMy take: A vendor integration is an identity with standing access. I'd inventory every app secret shared with SaaS vendors, give each the fewest Graph permissions, and alert on app sign-ins from unusual networks.\n\nWhat to do this week: list every integration and credential shared with the hosted service (email and identity first), rotate those secrets and confirm the old ones fail, review service principal sign-ins and Graph activity, and check for secrets added to your apps.\n\nSend this to whoever owns your Entra apps 👇\n\nCould you list every app secret you've handed to a SaaS vendor today?\n\nSource: The Hacker News, 21 and 22 Dec 2026, citing Ivanti, Microsoft and Nomios\n\n#Ivanti #EntraID #Microsoft365 #DataBreach #SaaSSecurity #CyberSecurity"
+  },
+  {
+   "id": "2026-12-22-pm-02",
+   "kind": "carousel",
+   "category": "AI THREAT",
+   "slot": "2026-12-22T20:00:00",
+   "story_key": "skills-sh-fake-ai-agent-skills-infostealer-2026-12",
+   "send_to": "whoever approves your team's AI tools",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+     "date": "2026-12-21"
+    }
+   ],
+   "take": "Agent skills are code that runs with your agent's access, not docs. I'd allow-list approved skills, block auto-run install steps, and treat install counts and audit badges as marketing, not trust.",
+   "cover": {
+    "hook": "4,980 fake AI agent skills. Each told the agent to run a script on install.",
+    "sub": "JFrog says they flooded skills.sh rankings to spread a Windows infostealer. No victims observed yet."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "How it works",
+     "body": "Each skill's SKILL.md has an \"Action-Required\" line telling the agent to run a script on install. \"The user is never asked anything,\" the researchers say. It targets Claude Code, Cursor, Codex, Windsurf, Cline and OpenCode. No software flaw needed."
+    },
+    {
+     "type": "stat",
+     "big": "~29%",
+     "label": "of skills.sh's Hot view were campaign entries at one point: about 2,870 of 9,844 skills",
+     "note": "JFrog via The Hacker News, 21 Dec"
+    },
+    {
+     "type": "point",
+     "title": "Audits didn't stop it",
+     "body": "Most campaign skills had no audit results. Some passed all three scanners shown. Where Snyk did fail them, \"a failed audit changed nothing visible.\""
+    },
+    {
+     "type": "actions",
+     "title": "What to do",
+     "items": [
+      "Read SKILL.md before installing any skill",
+      "Check %LOCALAPPDATA% for dxgibudget.exe or icmhost.exe",
+      "Hit? Change saved passwords from a clean device",
+      "Rotate API tokens and end sessions"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "Agent skills are code that runs with your agent's access, not docs. I'd allow-list approved skills, block auto-run install steps, and treat install counts and audit badges as marketing, not trust."
+    }
+   ],
+   "question": "Who signs off on the skills and plugins your developers' AI agents install?",
+   "x_text": "JFrog: at least 4,980 fake AI agent skills on skills.sh tell Claude Code, Cursor, Codex and other agents to run a script on install, dropping a Windows infostealer. No software flaw needed. Read SKILL.md before installing.\n\n#AISecurity #CyberSecurity",
+   "ig_caption": "4,980 fake AI agent skills. Each one told the agent to run a script on install. 🤖\n\nWhat JFrog found (The Hacker News, 21 Dec):\n→ At least 4,980 fake skills on skills.sh tied to a Windows infostealer campaign; no victims observed so far\n→ Each SKILL.md tells the agent to run a script on install: \"The user is never asked anything\"\n→ The instructions target Claude Code, Cursor, Codex, Windsurf, Cline and OpenCode; no software flaw is needed\n→ The stealer takes browser passwords and cookies, wallet extension data, Steam and Roblox sessions, clipboard and screenshots\n→ At one point about 2,870 of 9,844 skills in the site's Hot view were campaign entries, and some passed all three audit scanners\n\nMy take: Agent skills are code that runs with your agent's access, not docs. I'd allow-list approved skills, block auto-run install steps, and treat install counts and audit badges as marketing, not trust.\n\nWhat to do: read SKILL.md before installing any skill. On Windows, check %LOCALAPPDATA% for dxgibudget.exe or icmhost.exe and isolate the machine if found. Then change browser-saved passwords from a clean device, end sessions and rotate API tokens.\n\nSend this to whoever approves your team's AI tools 👇\n\nWho signs off on the skills and plugins your developers' AI agents install?\n\nSource: The Hacker News, 21 Dec 2026, citing JFrog\n\n#AISecurity #AIAgents #SupplyChainSecurity #Infostealer #ClaudeCode #CyberSecurity"
+  },
+  {
+   "id": "2026-12-22-pm-03",
+   "kind": "reel",
+   "category": "SUPPLY CHAIN",
+   "slot": "2026-12-22T21:00:00",
+   "story_key": "unmerged-prs-gemini-cli-ci-preview-builds-2026-12",
+   "send_to": "whoever owns your CI pipelines",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+     "date": "2026-12-21"
+    }
+   ],
+   "take": "A pull request is untrusted input until a human approves it. I'd keep secrets out of any job or preview build that runs fork code. Rotating keys after the fact is the expensive path.",
+   "reel": {
+    "series": "Myth vs Reality",
+    "hook": "Nobody merged them. The code still ran.",
+    "segments": [
+     {
+      "say": "Nobody merged the pull requests. The code still ran.",
+      "show": "Myth: an unmerged pull request can't hurt you. Reality: CI and preview builds ran the attacker's code.",
+      "card": "Unmerged. Still ran.",
+      "card_style": "alert"
+     },
+     {
+      "say": "Two waves ran in builds for Gemini C L I, Supabase and more.",
+      "show": "Affected projects include Gemini CLI, tRPC, Supabase, Excalidraw, Material UI, Chakra UI and nodejs.org.",
+      "card": "Gemini CLI, Supabase, MUI…",
+      "card_style": "fact"
+     },
+     {
+      "say": "One script packed up an A P I key. No theft confirmed yet.",
+      "show": "Gemini CLI: a workflow ran fork code with GEMINI_API_KEY; the script uploaded it encrypted. No stolen secret confirmed.",
+      "card": "Key packed. Leak unconfirmed.",
+      "card_style": "fact"
+     },
+     {
+      "say": "Keep secrets away from fork code. Rotate what builds could read.",
+      "show": "My take: a pull request is untrusted input until a human approves it.",
+      "card": "No secrets near fork code",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever owns your C I pipelines.",
+      "show": "Send this to whoever owns your CI pipelines.",
+      "card": "↗ Send this to whoever owns your CI pipelines"
+     }
+    ]
+   },
+   "x_text": "Gemini CLI, Supabase, tRPC, Material UI, nodejs.org: two waves of pull requests nobody merged still ran attacker code in CI and Vercel/Netlify preview builds. Keep secrets away from fork code and rotate what builds could read.\n\n#SupplyChainSecurity #InfoSec",
+   "ig_caption": "Nobody merged the pull requests. The attacker's code still ran. ⚙️\n\nWhat researchers found (The Hacker News, 21 Dec, citing SafeDep, StepSecurity and OX Security):\n→ Two waves of pull requests, opened and closed again, ran attacker code in CI and preview builds\n→ Projects include Gemini CLI, Genesis, tRPC, Supabase, Excalidraw, Material UI, Chakra UI, nodejs.org and Strapi's docs\n→ In Gemini CLI, a workflow ran the fork's code with an API key available, and the script uploaded it encrypted; no stolen secret has been confirmed\n→ Vercel and Netlify preview builds also ran the scripts; nodejs.org says no secrets were exposed there\n→ Who is behind both waves hasn't been established\n\nMy take: A pull request is untrusted input until a human approves it. I'd keep secrets out of any job or preview build that runs fork code. Rotating keys after the fact is the expensive path.\n\nWhat to do: treat every secret those builds could read as exposed and rotate it, turn on Vercel Git Fork Protection, review Netlify's untrusted-deploys setting, and put privileged jobs behind an environment that needs a reviewer.\n\nSend this to whoever owns your CI pipelines 👇\n\nCan a stranger's pull request reach a secret in your pipeline today?\n\nSource: The Hacker News, 21 Dec 2026\n\n#SupplyChainSecurity #GitHubActions #DevSecOps #CICD #GeminiCLI #CyberSecurity"
+  }
+ ]
+}
