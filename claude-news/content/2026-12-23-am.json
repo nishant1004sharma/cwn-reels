@@ -1,0 +1,148 @@
+{
+ "date": "2026-12-23",
+ "run": "am",
+ "items": [
+  {
+   "id": "2026-12-23-am-01",
+   "kind": "reel",
+   "category": "ATTACK",
+   "slot": "2026-12-23T08:30:00",
+   "story_key": "clickdimensions-app-secrets-abuse-18-tenants-2026-12",
+   "send_to": "whoever manages your Entra ID apps",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+     "date": "2026-12-22"
+    }
+   ],
+   "take": "App secrets are passwords nobody rotates. I'd list every app registration with a secret, flag the ones owned by password-only accounts, and move the critical ones to certificates.",
+   "reel": {
+    "series": "Breach of the Day",
+    "hook": "18 tenants. One app's secrets abused.",
+    "segments": [
+     {
+      "say": "Eighteen tenants. One app's secrets abused.",
+      "show": "Huntress saw ClickDimensions customer app secrets abused across 18 Microsoft 365 and Google Workspace tenants it monitors.",
+      "card": "18 tenants",
+      "card_style": "stat"
+     },
+     {
+      "say": "Attackers used Click Dimensions app secrets to get tokens as the app.",
+      "show": "With a stolen secret, an attacker can sign in as the app's service principal: tokens for Microsoft Graph, Dataverse and Azure Resource Manager.",
+      "card": "Signed in as the app",
+      "card_style": "alert"
+     },
+     {
+      "say": "Click took its whole platform offline.",
+      "show": "Click (formerly ClickDimensions): \"we have temporarily taken our platform offline\" while it investigates.",
+      "card": "Platform offline",
+      "card_style": "fact"
+     },
+     {
+      "say": "Remove the app's client secret in Entra I D. Don't add a new one yet.",
+      "show": "Click's advice: remove the Click app's client secret in Entra ID; don't enter a new one until told. My take: app secrets are passwords nobody rotates.",
+      "card": "Remove the secret now",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever manages your Entra ID apps.",
+      "show": "Send this to whoever manages your Entra ID apps.",
+      "card": "↗ Send this to whoever manages your Entra ID apps"
+     }
+    ]
+   },
+   "x_text": "ClickDimensions (Click) took its platform offline after Huntress saw customer app secrets abused across 18 Microsoft 365 / Google Workspace tenants. Click's advice: remove the app's client secret in Entra ID and don't add a new one yet.\n\n#CloudSecurity #CyberSecurity",
+   "ig_caption": "18 tenants. One marketing app's secrets, abused to sign in as the app. 🔑\n\nWhat happened (The Hacker News, 22 Dec, citing Click and Huntress):\n→ Huntress saw a threat actor abusing ClickDimensions customer application secrets across 18 Microsoft 365 or Google Workspace tenants it monitors\n→ With the secret, an attacker can authenticate as the app's service principal and get tokens with whatever permissions the app has\n→ Tokens were requested for Dataverse, Azure Resource Manager and Microsoft Graph\n→ In one tenant, the app owner's password-only account was taken over and six new secrets were added across three apps\n→ Click (formerly ClickDimensions) took its platform offline \"as a precautionary measure\" while it investigates\n\nMy take: App secrets are passwords nobody rotates. I'd list every app registration with a secret, flag the ones owned by password-only accounts, and move the critical ones to certificates.\n\nWhat to do: online customers, remove the client secret on the Click app registration in Entra ID and don't enter a new one until Click says so. On-premises customers, change the Click service account password. Then review the app's sign-ins, permissions and secrets, and put MFA on the app owner's account.\n\nSend this to whoever manages your Entra ID apps 👇\n\nDo you know how many app secrets in your tenant were created by someone without MFA?\n\nSource: The Hacker News, 22 Dec 2026\n\n#ClickDimensions #EntraID #Microsoft365 #CloudSecurity #IdentitySecurity #CyberSecurity"
+  },
+  {
+   "id": "2026-12-23-am-02",
+   "kind": "carousel",
+   "category": "AI THREAT",
+   "slot": "2026-12-23T10:00:00",
+   "story_key": "microsoft-artex-12551-hosts-71-countries-2026-12",
+   "send_to": "whoever runs your web servers",
+   "sources": [
+    {
+     "name": "Microsoft Security Blog",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
+     "date": "2026-12-21"
+    }
+   ],
+   "take": "An AI attack tool doesn't need new bugs, just your unpatched ones, faster. I'd cut time-to-patch on internet-facing ASP.NET and IIS first, and rehearse containment so it runs at machine speed too.",
+   "cover": {
+    "hook": "12,551 hosts in 71 countries may be tied to one AI attack framework.",
+    "sub": "Microsoft says nation-state actors and cybercriminals use ARTEX and other agentic offensive frameworks."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "What Microsoft counted",
+     "body": "Between 1 Oct and 21 Dec, Microsoft saw 12,551 publicly accessible hosts potentially associated with ARTEX and its variants, across 71 countries. It says that's hosting geography, not an attack count or where attackers are."
+    },
+    {
+     "type": "point",
+     "title": "Who uses it, and on what",
+     "body": "Microsoft says nation-state actors and cybercriminals use ARTEX and other agentic offensive frameworks. A financially motivated cluster it calls Storm-3358 targets the financial sector. ARTEX has been used against certain ASP.NET and IIS deployments."
+    },
+    {
+     "type": "stat",
+     "big": "12,551",
+     "label": "publicly accessible hosts potentially tied to ARTEX, across 71 countries",
+     "note": "Microsoft, 21 Dec"
+    },
+    {
+     "type": "actions",
+     "title": "What to do",
+     "items": [
+      "Patch actively exploited flaws first",
+      "Can't patch? Apply the vendor mitigations",
+      "Keep automatic attack disruption switched on",
+      "Review your internet-facing ASP.NET and IIS"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "An AI attack tool doesn't need new bugs, just your unpatched ones, faster. I'd cut time-to-patch on internet-facing ASP.NET and IIS first, and rehearse containment so it runs at machine speed too."
+    }
+   ],
+   "question": "If an AI agent hit your web servers tonight, how long until someone noticed?",
+   "x_text": "Microsoft: 12,551 publicly accessible hosts in 71 countries potentially tied to ARTEX, an agentic offensive framework used by nation-state actors and cybercriminals, incl. Storm-3358 against finance. Patch actively exploited flaws first.\n\n#AISecurity #CyberSecurity",
+   "ig_caption": "12,551 hosts. 71 countries. One AI attack framework, Microsoft says. 🤖\n\nWhat Microsoft reported (Security blog, 21 Dec):\n→ From 1 Oct to 21 Dec it saw 12,551 publicly accessible hosts potentially associated with ARTEX and its variants, in 71 countries\n→ That's where they're hosted, Microsoft notes, not an attack count or the attackers' origin\n→ Nation-state actors and cybercriminals are using ARTEX and other agentic offensive frameworks\n→ Storm-3358, a financially motivated cluster, targets financial-sector organisations\n→ ARTEX has been used against certain ASP.NET and IIS deployments\n\nMy take: An AI attack tool doesn't need new bugs, just your unpatched ones, faster. I'd cut time-to-patch on internet-facing ASP.NET and IIS first, and rehearse containment so it runs at machine speed too.\n\nWhat Microsoft advises: apply security updates as soon as possible, actively exploited ones first; where you can't patch, use the recommended mitigations; keep automatic attack disruption on.\n\nSend this to whoever runs your web servers 👇\n\nIf an AI agent hit your web servers tonight, how long until someone noticed?\n\nSource: Microsoft Security Blog, 21 Dec 2026\n\n#AISecurity #AgenticAI #ARTEX #ThreatIntel #IIS #CyberSecurity"
+  },
+  {
+   "id": "2026-12-23-am-03",
+   "kind": "diagram",
+   "category": "PATCH NOW",
+   "slot": "2026-12-23T12:00:00",
+   "story_key": "CVE-2017-10271",
+   "send_to": "whoever signs off risk exceptions",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+     "date": "2026-12-18"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
+     "date": "2026-12-21"
+    },
+    {
+     "name": "HMRC response (GOV.UK)",
+     "url": "https://www.gov.uk/government/publications/hmrcs-response-to-the-information-commission-report/hmrcs-response-to-the-information-commission-report-on-a-2023-data-incident",
+     "date": "2026-12-18"
+    }
+   ],
+   "take": "A migration plan is not a compensating control. I'd give every risk acceptance an expiry date and an owner, and patch the box anyway the moment the move slips past the patch window.",
+   "diagram": {
+    "title": "HMRC Breach: A 2017 Flaw Left Open",
+    "html": "claude-news/diagrams/2026-12-23-am-03.html",
+    "seconds": 8
+   },
+   "x_text": "HMRC: Oracle WebLogic CVE-2017-10271, patched in 2017, was still open in 2023. HMRC accepted the risk pending a data-centre move; attackers took 8.5M contact records, undetected until the NCSC alerted it. ICO reprimand.\n\n#DataBreach #CyberSecurity",
+   "ig_caption": "A flaw patched in 2017. Exploited at the UK tax agency in 2023. 8.5 million records. 🇬🇧\n\nHow the diagram works (The Record, 18 Dec; SecurityWeek, 21 Dec; HMRC's response, 18 Dec):\n→ Patched: Oracle fixed WebLogic flaw CVE-2017-10271 in October 2017\n→ HMRC learned in March 2023 that a legacy server still had it. It judged the risk acceptable because it planned to leave that data centre; the move slipped\n→ Unpatched: an attacker exploited it in 2023 (1 Sept, per SecurityWeek) and pulled data multiple times until at least 25 Oct\n→ 8.5 million contact records: names, addresses and when people contacted HMRC. HMRC says no tax accounts were accessed\n→ HMRC didn't detect it: the NCSC alerted it in January 2024. The ICO issued a reprimand and said the breach could have been avoided. The 8.5 million were not notified\n\nMy take: A migration plan is not a compensating control. I'd give every risk acceptance an expiry date and an owner, and patch the box anyway the moment the move slips past the patch window.\n\nDefences:\n① Patch high-risk flaws within 14 days (the Cyber Essentials bar; HMRC's own policy said 30)\n② Give risk sign-offs an end date, not \"after the migration\"\n③ Scan and pen test legacy systems: HMRC had done neither\n④ Alert on repeated bulk data pulls from old servers\n\nSend this to whoever signs off risk exceptions 👇\n\nHow many \"accepted\" risks in your register are waiting on a migration?\n\nSource: The Record (18 Dec), SecurityWeek (21 Dec) and HMRC, 2026\n\n#HMRC #DataBreach #PatchManagement #WebLogic #RiskManagement #CyberSecurity"
+  }
+ ]
+}
