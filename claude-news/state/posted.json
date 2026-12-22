@@ -1645,6 +1645,48 @@
    "voice": "edge-tts:en-US-AndrewMultilingualNeural",
    "title": "Nobody merged them. The code still ran.",
    "typefully_draft_id": null
+  },
+  {
+   "story_key": "clickdimensions-app-secrets-abuse-18-tenants-2026-12",
+   "id": "2026-12-23-am-01",
+   "date": "2026-12-23",
+   "slot": "2026-12-23T08:30:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "18 tenants. One app's secrets abused.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "microsoft-artex-12551-hosts-71-countries-2026-12",
+   "id": "2026-12-23-am-02",
+   "date": "2026-12-23",
+   "slot": "2026-12-23T10:00:00",
+   "kind": "carousel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "12,551 hosts in 71 countries may be tied to one AI attack framework.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "CVE-2017-10271",
+   "id": "2026-12-23-am-03",
+   "date": "2026-12-23",
+   "slot": "2026-12-23T12:00:00",
+   "kind": "diagram",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "HMRC Breach: A 2017 Flaw Left Open",
+   "typefully_draft_id": null
   }
  ]
 }
