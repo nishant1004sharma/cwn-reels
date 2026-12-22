@@ -1603,6 +1603,48 @@
    "voice": null,
    "title": "iPhone Zero-Day: Bad Backup Data",
    "typefully_draft_id": null
+  },
+  {
+   "story_key": "ivanti-cloud-itsm-storm-3429-app-credentials-2026-12",
+   "id": "2026-12-22-pm-01",
+   "date": "2026-12-22",
+   "slot": "2026-12-22T17:00:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "Ivanti switched off its cloud service desk.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "skills-sh-fake-ai-agent-skills-infostealer-2026-12",
+   "id": "2026-12-22-pm-02",
+   "date": "2026-12-22",
+   "slot": "2026-12-22T20:00:00",
+   "kind": "carousel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "4,980 fake AI agent skills. Each told the agent to run a script on install.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "unmerged-prs-gemini-cli-ci-preview-builds-2026-12",
+   "id": "2026-12-22-pm-03",
+   "date": "2026-12-22",
+   "slot": "2026-12-22T21:00:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "Nobody merged them. The code still ran.",
+   "typefully_draft_id": null
   }
  ]
 }
