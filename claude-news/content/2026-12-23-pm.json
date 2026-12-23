@@ -1,0 +1,139 @@
+{
+ "date": "2026-12-23",
+ "run": "pm",
+ "items": [
+  {
+   "id": "2026-12-23-pm-01",
+   "kind": "reel",
+   "category": "BREACH",
+   "slot": "2026-12-23T17:00:00",
+   "story_key": "usps-cyberattack-the-cabal-claim-2026-12",
+   "send_to": "whoever owns your incident comms",
+   "sources": [
+    {
+     "name": "CyberScoop",
+     "url": "https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/",
+     "date": "2026-12-22"
+    }
+   ],
+   "take": "\"Contained\" and \"no data taken\" are different statements. I'd plan breach comms for both: what you can confirm now, and what you'll say if the extortion group's sample turns out to be real.",
+   "reel": {
+    "series": "Breach of the Day",
+    "hook": "USPS confirms a cyberattack. Mid-holidays.",
+    "segments": [
+     {
+      "say": "The Postal Service just confirmed a cyberattack. In peak holiday season.",
+      "show": "USPS told CyberScoop it is responding to a cyberattack after an extortion group listed it on its site.",
+      "card": "USPS: cyberattack confirmed",
+      "card_style": "alert"
+     },
+     {
+      "say": "A group called The Cabal claims it stole customer, employee and payment data.",
+      "show": "The Cabal claims commercial mailer records, verified addresses, staff directories and postage payments. USPS hasn't said if that's accurate.",
+      "card": "Claimed, not confirmed",
+      "card_style": "fact"
+     },
+     {
+      "say": "U S P S says it's contained. Systems are up.",
+      "show": "USPS: \"The incident has been contained, and remediation measures have been implemented.\" No sign of a widespread attack, it says.",
+      "card": "Contained, says USPS",
+      "card_style": "default"
+     },
+     {
+      "say": "Have your breach statement ready before the leak site posts.",
+      "show": "My take: \"contained\" and \"no data taken\" are different statements. Draft both messages now.",
+      "card": "Draft the statement now",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever owns your incident comms.",
+      "show": "Send this to whoever owns your incident comms.",
+      "card": "↗ Send this to whoever owns your incident comms"
+     }
+    ]
+   },
+   "x_text": "USPS confirms a cyberattack after the extortion group The Cabal claimed theft of customer, employee and payment data. USPS says the incident is contained with no sign of a widespread attack; it hasn't said whether the claims are accurate.\n\n#DataBreach #CyberSecurity",
+   "ig_caption": "The US Postal Service confirms a cyberattack. In the middle of holiday season. 📦\n\nWhat we know (CyberScoop, 22 Dec):\n→ A relatively new data extortion group, The Cabal, listed USPS on its extortion site this week\n→ It claims commercial mailer records, verified addresses, staff directories and postage payments, and is demanding payment\n→ USPS says it followed its incident response procedures: \"The incident has been contained, and remediation measures have been implemented\"\n→ USPS says there's no indication of a widespread attack and systems remain available through the holidays\n→ USPS didn't say when the intrusion happened or whether the group's claims are accurate\n\nMy take: \"Contained\" and \"no data taken\" are different statements. I'd plan breach comms for both: what you can confirm now, and what you'll say if the extortion group's sample turns out to be real.\n\nWhat to do: if you're a USPS business mailer, follow USPS's own updates, not the leak site. For your own org: rehearse the holiday-period incident call tree and pre-approve a holding statement.\n\nSend this to whoever owns your incident comms 👇\n\nWho signs off your public breach statement if it happens on 24 December?\n\nSource: CyberScoop, 22 Dec 2026\n\n#USPS #DataBreach #Extortion #IncidentResponse #CyberAttack #CyberSecurity"
+  },
+  {
+   "id": "2026-12-23-pm-02",
+   "kind": "carousel",
+   "category": "SUPPLY CHAIN",
+   "slot": "2026-12-23T20:00:00",
+   "story_key": "pymilvus-306-release-pipeline-stealer-2026-12",
+   "send_to": "whoever owns your AI dev pipelines",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+     "date": "2026-12-22"
+    }
+   ],
+   "take": "A signed release from the real pipeline proves where a package came from, not that it's safe. I'd add a cooldown before new versions reach builds and keep AI tool tokens out of CI environments.",
+   "cover": {
+    "hook": "30 minutes on PyPI. Built to steal Claude Code and Gemini CLI credentials.",
+    "sub": "PyMilvus 3.0.6 came out of the project's own release pipeline. A bug stopped it sending anything."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "What happened",
+     "body": "A malicious PyMilvus 3.0.6, the official Python SDK for the Milvus vector database, was live on PyPI for about 30 minutes on 22 Dec before removal. It was published through the project's own release workflow."
+    },
+    {
+     "type": "point",
+     "title": "What it went after",
+     "body": "The code ran on 'import pymilvus' and targeted cloud credentials, source control tokens, environment variables and auth material for AI developer tools including Claude Code, Gemini CLI, OpenCode and OpenClaw."
+    },
+    {
+     "type": "stat",
+     "big": "~30 min",
+     "label": "live on PyPI before removal. A bug crashed the stealer before it could send data, researchers say.",
+     "note": "The Hacker News, 22 Dec"
+    },
+    {
+     "type": "actions",
+     "title": "What to do",
+     "items": [
+      "Check lockfiles and installs for PyMilvus 3.0.6",
+      "Pin to 3.0.5 and rebuild with clean caches",
+      "Rotate any credentials on affected machines",
+      "Review logs for suspicious activity"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "A signed release from the real pipeline proves where a package came from, not that it's safe. I'd add a cooldown before new versions reach builds and keep AI tool tokens out of CI environments."
+    }
+   ],
+   "question": "How long does a brand-new package version wait before your builds will pull it?",
+   "x_text": "PyMilvus 3.0.6 (Milvus Python SDK) was live on PyPI for ~30 min, pushed via the project's own release pipeline, with a stealer aimed at cloud creds and Claude Code / Gemini CLI tokens. A bug stopped exfiltration. Pin 3.0.5.\n\n#SupplyChainAttack #CyberSecurity",
+   "ig_caption": "30 minutes on PyPI. Aimed at your AI coding tools' credentials. 🧩\n\nWhat happened (The Hacker News, 22 Dec):\n→ A malicious PyMilvus 3.0.6, the official Python SDK for the Milvus vector database, was live on PyPI for about 30 minutes before removal\n→ Researchers traced it to a commit by the project's automation account; the attacker used the existing release workflow to publish it\n→ The code ran on import and targeted cloud credentials, source control tokens, environment variables and auth material for Claude Code, Gemini CLI, OpenCode and OpenClaw\n→ The lucky part: a bug crashed the stealer before it sent anything, researchers say\n\nMy take: A signed release from the real pipeline proves where a package came from, not that it's safe. I'd add a cooldown before new versions reach builds and keep AI tool tokens out of CI environments.\n\nWhat to do: check manifests and installed packages for 3.0.6, pin to 3.0.5, rebuild with clean package caches, rotate potentially exposed credentials and review logs.\n\nSend this to whoever owns your AI dev pipelines 👇\n\nHow long does a brand-new package version wait before your builds will pull it?\n\nSource: The Hacker News, 22 Dec 2026\n\n#SupplyChainAttack #PyPI #PyMilvus #AISecurity #DevSecOps #CyberSecurity"
+  },
+  {
+   "id": "2026-12-23-pm-03",
+   "kind": "diagram",
+   "category": "PATCH NOW",
+   "slot": "2026-12-23T21:00:00",
+   "story_key": "CVE-2026-127227",
+   "send_to": "whoever runs your Keycloak",
+   "x": true,
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+     "date": "2026-12-20"
+    }
+   ],
+   "take": "When your identity provider is the bug, MFA won't save you. I'd patch Keycloak before anything else this week and check which realms let anyone sign up through an outside login.",
+   "diagram": {
+    "title": "Keycloak Flaw: Wrong User",
+    "html": "claude-news/diagrams/2026-12-23-pm-03.html",
+    "seconds": 8
+   },
+   "x_text": "Keycloak CVE-2026-127227 (CVSS 9.6): with external identity brokering, an attacker can sign in with their own account and land in someone else's, even an admin's. Reportedly exploited. Fixed upstream in 26.8.3; patch Red Hat builds too.\n\n#PatchNow #CyberSecurity",
+   "ig_caption": "Sign in as yourself. Land in someone else's account. 🔑\n\nHow the Keycloak flaw works (BleepingComputer, 20 Dec):\n→ Normal: you sign in through Google, GitHub or Entra ID and Keycloak maps that login to your account\n→ Unpatched: Keycloak records that the outside login completed, but not which user it was for\n→ So an attacker with their own account can end up logged in as another user, including an administrator\n→ No victim password, no MFA device, no victim interaction needed\n→ CVE-2026-127227, CVSS 9.6, patched 15 Dec. It's reportedly being exploited; responders suspect it in attacks, but Keycloak's logging makes that hard to confirm\n\nMy take: When your identity provider is the bug, MFA won't save you. I'd patch Keycloak before anything else this week and check which realms let anyone sign up through an outside login.\n\nDefences:\n① Update: fixed in upstream Keycloak 26.8.3\n② Red Hat build of Keycloak 26.4 / 26.6 or RH-SSO 7.6? Patch those too\n③ Lock down self-registration through external logins\n④ Review brokered logins to admin accounts\n\nSend this to whoever runs your Keycloak 👇\n\nHow many of your apps quietly trust one Keycloak realm?\n\nSource: BleepingComputer, 20 Dec 2026\n\n#Keycloak #PatchNow #IdentitySecurity #IAM #CVE #CyberSecurity"
+  }
+ ]
+}
