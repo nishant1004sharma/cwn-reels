@@ -2601,7 +2601,7 @@
         "options": [
           "Pay, it's a known supplier",
           "Reply to confirm",
-          "Call the supplier on a number you already have",
+          "Call a number you already have",
           "Forward to a colleague"
         ],
         "answer": 2,
