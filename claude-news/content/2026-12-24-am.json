@@ -1,0 +1,148 @@
+{
+ "date": "2026-12-24",
+ "run": "am",
+ "items": [
+  {
+   "id": "2026-12-24-am-01",
+   "kind": "reel",
+   "category": "BREACH",
+   "slot": "2026-12-24T08:30:00",
+   "story_key": "scylla-cloud-deleted-credentials-reentry-2026-12",
+   "send_to": "whoever rotates your cloud keys",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+     "date": "2026-12-23"
+    }
+   ],
+   "take": "Deleting a leaked secret is cleanup, not containment. I'd revoke it at the service that issued it first, then hunt for any use after the 'fix', and keep build dashboards off the internet.",
+   "reel": {
+    "series": "Breach of the Day",
+    "hook": "Deleted the stolen keys. They still worked.",
+    "segments": [
+     {
+      "say": "They deleted the stolen keys. The attacker came back with them anyway.",
+      "show": "ScyllaDB deleted the stolen credentials from Jenkins. On Saturday the attacker got back in with them: the services that issued them still accepted them.",
+      "card": "Deleted ≠ revoked",
+      "card_style": "alert"
+     },
+     {
+      "say": "Scylla Cloud. Data read from eleven customers' database clusters.",
+      "show": "NebuSec, ScyllaDB's incident responder: the attacker read data in the database clusters of 11 Scylla Cloud customers. ScyllaDB notified all 11.",
+      "card": "11 customers",
+      "card_style": "stat"
+     },
+     {
+      "say": "The way in: an internet-facing build status tool leaked a Jenkins admin token.",
+      "show": "Entry: an internal tool for viewing Jenkins build status, reachable from the internet, with a server-side request forgery flaw that sent out its Jenkins admin token.",
+      "card": "One exposed build tool",
+      "card_style": "fact"
+     },
+     {
+      "say": "Deleting a secret removes one copy. Revoke it where it was issued.",
+      "show": "Revoke stolen credentials at the issuer, not just where they were stored. My take: deleting a leaked secret is cleanup, not containment.",
+      "card": "Revoke at the issuer",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever rotates your cloud keys.",
+      "show": "Send this to whoever rotates your cloud keys.",
+      "card": "↗ Send this to whoever rotates your cloud keys"
+     }
+    ]
+   },
+   "x_text": "Scylla Cloud: data read in 11 customers' clusters. Entry: an internet-facing Jenkins status tool with an SSRF flaw. The attacker returned with credentials deleted from Jenkins but still valid at the issuer. Revoke, don't just delete.\n\n#DataBreach #CyberSecurity",
+   "ig_caption": "They deleted the stolen keys. The attacker came back with them anyway. 🔑\n\nWhat's been reported (The Hacker News, 23 Dec, citing ScyllaDB and its responder NebuSec):\n→ An attacker read data in the database clusters of 11 Scylla Cloud customers. ScyllaDB says it notified all 11\n→ The way in: an internal tool for viewing Jenkins build status, reachable from the internet, had a server-side request forgery flaw that sent out its Jenkins administrator token\n→ From there the attacker decrypted credentials stored on the build server and reached the control plane\n→ ScyllaDB deleted the stolen credentials from Jenkins. On Saturday the attacker got back in with them, because the services that issued them still accepted them\n→ ScyllaDB found no evidence data was changed or deleted, and reported the incident to the FBI and Israel's National Cyber Directorate\n\nMy take: Deleting a leaked secret is cleanup, not containment. I'd revoke it at the service that issued it first, then hunt for any use after the 'fix', and keep build dashboards off the internet.\n\nWhat to do: if you use Scylla Cloud, follow ScyllaDB's incident FAQ: change every database user's password, remove users, roles and allow-list entries you didn't create, and review your cloud audit logs from 16 Dec onward. For everyone else: when a secret leaks, revoke it at the issuer.\n\nSend this to whoever rotates your cloud keys 👇\n\nWhen a secret leaks, does your runbook say delete it or revoke it?\n\nSource: The Hacker News, 23 Dec 2026\n\n#ScyllaDB #DataBreach #Jenkins #SecretsManagement #IncidentResponse #CyberSecurity"
+  },
+  {
+   "id": "2026-12-24-am-02",
+   "kind": "carousel",
+   "category": "AI THREAT",
+   "slot": "2026-12-24T10:00:00",
+   "story_key": "malaysia-cyber-threat-level-caution-ai-2026-12",
+   "send_to": "whoever is on call over the holidays",
+   "sources": [
+    {
+     "name": "The Star",
+     "url": "https://www.thestar.com.my/news/nation/2026/12/18/national-cyber-threat-level-raised-to-039caution039-effective-dec-24",
+     "date": "2026-12-18"
+    },
+    {
+     "name": "The Star",
+     "url": "https://www.thestar.com.my/news/nation/2026/12/21/nacsa-orders-12-preparedness-measures-amid-rising-cyber-threats",
+     "date": "2026-12-21"
+    },
+    {
+     "name": "SoyaCincau",
+     "url": "https://soyacincau.com/2026/12/23/malaysia-cyber-alert-caution-ai-security-skills-gap/",
+     "date": "2026-12-23"
+    }
+   ],
+   "take": "A higher threat level in a holiday week means thin teams. I'd confirm who's on call through New Year, patch internet-facing VPNs and gateways first, and agree now who can take a system offline.",
+   "cover": {
+    "hook": "Malaysia raised its national cyber threat level today. AI misuse is one reason.",
+    "sub": "National Security Council: Moderate → Caution (Waspada), effective 24 Dec."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "What changed",
+     "body": "The National Security Council raised the National Cyber Threat Level from Moderate to Caution, effective 24 Dec, after a special meeting chaired by PM Anwar Ibrahim on 18 Dec. It says the situation remains under control."
+    },
+    {
+     "type": "point",
+     "title": "Why now",
+     "body": "The NSC cited incidents in the US and Europe and a recent Changi Airport incident in Singapore. It also pointed to AI misuse making attacks faster, larger and more sophisticated, and more exploitation of critical vulnerabilities."
+    },
+    {
+     "type": "stat",
+     "big": "RM20.7m",
+     "label": "initial allocation for vulnerability assessments and pen tests across 207 federal agencies",
+     "note": "The Star, 18 Dec"
+    },
+    {
+     "type": "actions",
+     "title": "What Nacsa told critical infrastructure",
+     "items": [
+      "Assess systems, fix flagged vulnerabilities",
+      "Run periodic vulnerability assessments",
+      "Temporarily suspend high-risk systems",
+      "Report incidents promptly to NACSA"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "A higher threat level in a holiday week means thin teams. I'd confirm who's on call through New Year, patch internet-facing VPNs and gateways first, and agree now who can take a system offline."
+    }
+   ],
+   "question": "Who on your team can take a system offline at 2am on a public holiday?",
+   "x_text": "Malaysia's National Security Council raised the national cyber threat level from Moderate to Caution (Waspada) from 24 Dec, citing incidents abroad and AI misuse making attacks faster and bigger. Nacsa: assess, patch, report incidents.\n\n#AISecurity #CyberSecurity",
+   "ig_caption": "Malaysia raised its national cyber threat level today. AI misuse is one reason. 🇲🇾\n\nWhat's been reported (The Star, 18 and 21 Dec):\n→ The National Security Council raised the National Cyber Threat Level from Moderate to Caution (Waspada), effective 24 Dec, after a special meeting chaired by PM Anwar Ibrahim\n→ It says the situation remains under control. The move followed incidents in the US and Europe and a recent Changi Airport incident in Singapore\n→ The NSC pointed to AI misuse making attacks \"faster, larger in scale and more sophisticated\", and more exploitation of critical vulnerabilities\n→ Nacsa gets an initial RM20.7 million for vulnerability assessments and pen tests across 207 federal agencies\n→ Viral WhatsApp messages say banks freeze on 24 Dec. Authorities and Bank Negara say online banking, DuitNow, cards and ATMs stay open, apart from routine maintenance (SoyaCincau, 23 Dec)\n\nMy take: A higher threat level in a holiday week means thin teams. I'd confirm who's on call through New Year, patch internet-facing VPNs and gateways first, and agree now who can take a system offline.\n\nWhat Nacsa told critical infrastructure: run security assessments and fix the vulnerabilities found, do periodic vulnerability assessments, temporarily suspend high-risk systems, report incidents promptly to NACSA, and make sure response teams are resourced through the year-end holidays.\n\nSend this to whoever is on call over the holidays 👇\n\nWho on your team can take a system offline at 2am on a public holiday?\n\nSource: The Star, 18 and 21 Dec 2026; SoyaCincau, 23 Dec 2026\n\n#Malaysia #NACSA #CyberSecurityMalaysia #AISecurity #CriticalInfrastructure #CyberSecurity"
+  },
+  {
+   "id": "2026-12-24-am-03",
+   "kind": "diagram",
+   "category": "PATCH NOW",
+   "slot": "2026-12-24T12:00:00",
+   "story_key": "GHSA-h42g-x9f9-rgvr",
+   "send_to": "whoever hosts your internal dev tools",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+     "date": "2026-12-22"
+    }
+   ],
+   "take": "Anything that fetches what a stranger points it at is an attack surface. I'd find every self-hosted validator or converter reachable from outside and treat it like a login page.",
+   "diagram": {
+    "title": "HTML Checker: Runs Commands",
+    "html": "claude-news/diagrams/2026-12-24-am-03.html",
+    "seconds": 8
+   },
+   "x_text": "Nu HTML Checker (the W3C validator engine) GHSA-h42g-x9f9-rgvr, CVSS 9.8: run as a web service, it let anyone run commands on the server, no login. Exploited to breach W3C. Fixed in 26.12.22.\n\n#PatchNow #CyberSecurity",
+   "ig_caption": "A web page checker. Exploited to get inside W3C. 🌐\n\nHow the Nu HTML Checker flaw works (The Hacker News, 22 Dec):\n→ Normal: you send a page, the checker validates it against its built-in rules and returns a report\n→ Unpatched: a request could tell the checker to load a rules file of the requester's choosing, and the checker fetched and used it\n→ That rules file could call functions inside the server, so anyone who could reach a checker run as a web service could run commands on it or read its files. No login, no user interaction\n→ GHSA-h42g-x9f9-rgvr, CVSS 9.8, no CVE. Fixed in 26.12.22, which only accepts rules loaded at startup\n→ W3C says an attacker used it on its validator servers, spent 32 hours inside, and took a copy of account password hashes and several staff and board mailboxes\n\nMy take: Anything that fetches what a stranger points it at is an attack surface. I'd find every self-hosted validator or converter reachable from outside and treat it like a login page.\n\nDefences:\n① Self-hosting the checker (vnu.jar, vnu.war, npm or Docker)? Upgrade to 26.12.22\n② Can't yet? Keep untrusted clients away from it\n③ Treat a reachable server as possibly compromised\n④ Rotate every credential the checker's account can read\nW3C account holders: reset your password and change it anywhere you reused it.\n\nSend this to whoever hosts your internal dev tools 👇\n\nDo you know which of your dev tools are reachable from the internet right now?\n\nSource: The Hacker News, 22 Dec 2026\n\n#W3C #PatchNow #AppSec #DevSecOps #Vulnerability #CyberSecurity"
+  }
+ ]
+}
