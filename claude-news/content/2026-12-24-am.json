@@ -22,19 +22,19 @@
     "hook": "Deleted the stolen keys. They still worked.",
     "segments": [
      {
-      "say": "They deleted the stolen keys. The attacker came back with them anyway.",
+      "say": "They deleted the stolen keys. The attacker came back anyway.",
       "show": "ScyllaDB deleted the stolen credentials from Jenkins. On Saturday the attacker got back in with them: the services that issued them still accepted them.",
       "card": "Deleted ≠ revoked",
       "card_style": "alert"
      },
      {
-      "say": "Scylla Cloud. Data read from eleven customers' database clusters.",
+      "say": "Scylla Cloud. Eleven customers' data read.",
       "show": "NebuSec, ScyllaDB's incident responder: the attacker read data in the database clusters of 11 Scylla Cloud customers. ScyllaDB notified all 11.",
       "card": "11 customers",
       "card_style": "stat"
      },
      {
-      "say": "The way in: an internet-facing build status tool leaked a Jenkins admin token.",
+      "say": "The way in: a build tool on the internet leaked an admin token.",
       "show": "Entry: an internal tool for viewing Jenkins build status, reachable from the internet, with a server-side request forgery flaw that sent out its Jenkins admin token.",
       "card": "One exposed build tool",
       "card_style": "fact"
@@ -81,7 +81,7 @@
    ],
    "take": "A higher threat level in a holiday week means thin teams. I'd confirm who's on call through New Year, patch internet-facing VPNs and gateways first, and agree now who can take a system offline.",
    "cover": {
-    "hook": "Malaysia raised its national cyber threat level today. AI misuse is one reason.",
+    "hook": "Malaysia's cyber threat level goes up today. AI misuse is one reason.",
     "sub": "National Security Council: Moderate → Caution (Waspada), effective 24 Dec."
    },
    "slides": [
@@ -119,7 +119,7 @@
    ],
    "question": "Who on your team can take a system offline at 2am on a public holiday?",
    "x_text": "Malaysia's National Security Council raised the national cyber threat level from Moderate to Caution (Waspada) from 24 Dec, citing incidents abroad and AI misuse making attacks faster and bigger. Nacsa: assess, patch, report incidents.\n\n#AISecurity #CyberSecurity",
-   "ig_caption": "Malaysia raised its national cyber threat level today. AI misuse is one reason. 🇲🇾\n\nWhat's been reported (The Star, 18 and 21 Dec):\n→ The National Security Council raised the National Cyber Threat Level from Moderate to Caution (Waspada), effective 24 Dec, after a special meeting chaired by PM Anwar Ibrahim\n→ It says the situation remains under control. The move followed incidents in the US and Europe and a recent Changi Airport incident in Singapore\n→ The NSC pointed to AI misuse making attacks \"faster, larger in scale and more sophisticated\", and more exploitation of critical vulnerabilities\n→ Nacsa gets an initial RM20.7 million for vulnerability assessments and pen tests across 207 federal agencies\n→ Viral WhatsApp messages say banks freeze on 24 Dec. Authorities and Bank Negara say online banking, DuitNow, cards and ATMs stay open, apart from routine maintenance (SoyaCincau, 23 Dec)\n\nMy take: A higher threat level in a holiday week means thin teams. I'd confirm who's on call through New Year, patch internet-facing VPNs and gateways first, and agree now who can take a system offline.\n\nWhat Nacsa told critical infrastructure: run security assessments and fix the vulnerabilities found, do periodic vulnerability assessments, temporarily suspend high-risk systems, report incidents promptly to NACSA, and make sure response teams are resourced through the year-end holidays.\n\nSend this to whoever is on call over the holidays 👇\n\nWho on your team can take a system offline at 2am on a public holiday?\n\nSource: The Star, 18 and 21 Dec 2026; SoyaCincau, 23 Dec 2026\n\n#Malaysia #NACSA #CyberSecurityMalaysia #AISecurity #CriticalInfrastructure #CyberSecurity"
+   "ig_caption": "Malaysia's cyber threat level goes up today. AI misuse is one reason. 🇲🇾\n\nWhat's been reported (The Star, 18 and 21 Dec):\n→ The National Security Council raised the National Cyber Threat Level from Moderate to Caution (Waspada), effective 24 Dec, after a special meeting chaired by PM Anwar Ibrahim\n→ It says the situation remains under control. The move followed incidents in the US and Europe and a recent Changi Airport incident in Singapore\n→ The NSC pointed to AI misuse making attacks \"faster, larger in scale and more sophisticated\", and more exploitation of critical vulnerabilities\n→ Nacsa gets an initial RM20.7 million for vulnerability assessments and pen tests across 207 federal agencies\n→ Viral WhatsApp messages say banks freeze on 24 Dec. Authorities and Bank Negara say online banking, DuitNow, cards and ATMs stay open, apart from routine maintenance (SoyaCincau, 23 Dec)\n\nMy take: A higher threat level in a holiday week means thin teams. I'd confirm who's on call through New Year, patch internet-facing VPNs and gateways first, and agree now who can take a system offline.\n\nWhat Nacsa told critical infrastructure: run security assessments and fix the vulnerabilities found, do periodic vulnerability assessments, temporarily suspend high-risk systems, report incidents promptly to NACSA, and make sure response teams are resourced through the year-end holidays.\n\nSend this to whoever is on call over the holidays 👇\n\nWho on your team can take a system offline at 2am on a public holiday?\n\nSource: The Star, 18 and 21 Dec 2026; SoyaCincau, 23 Dec 2026\n\n#Malaysia #NACSA #CyberSecurityMalaysia #AISecurity #CriticalInfrastructure #CyberSecurity"
   },
   {
    "id": "2026-12-24-am-03",
