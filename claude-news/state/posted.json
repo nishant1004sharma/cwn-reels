@@ -1730,6 +1730,48 @@
    "voice": null,
    "title": "Keycloak Flaw: Wrong User",
    "typefully_draft_id": 12908916
+  },
+  {
+   "story_key": "scylla-cloud-deleted-credentials-reentry-2026-12",
+   "id": "2026-12-24-am-01",
+   "date": "2026-12-24",
+   "slot": "2026-12-24T08:30:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "Deleted the stolen keys. They still worked.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "malaysia-cyber-threat-level-caution-ai-2026-12",
+   "id": "2026-12-24-am-02",
+   "date": "2026-12-24",
+   "slot": "2026-12-24T10:00:00",
+   "kind": "carousel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "Malaysia's cyber threat level goes up today. AI misuse is one reason.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "GHSA-h42g-x9f9-rgvr",
+   "id": "2026-12-24-am-03",
+   "date": "2026-12-24",
+   "slot": "2026-12-24T12:00:00",
+   "kind": "diagram",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "HTML Checker: Runs Commands",
+   "typefully_draft_id": null
   }
  ]
 }
