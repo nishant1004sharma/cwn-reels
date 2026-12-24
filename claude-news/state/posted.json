@@ -1814,6 +1814,48 @@
    "voice": null,
    "title": "CatDV Zero-Day: No-Login Admin",
    "typefully_draft_id": null
+  },
+  {
+   "story_key": "metr-anthropic-861-staged-rogue-agent-attacks-2026-12",
+   "id": "2026-12-25-am-01",
+   "date": "2026-12-25",
+   "slot": "2026-12-25T08:30:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "861 staged attacks. Humans flagged none.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "yotpo-breach-ikea-casio-2026-12",
+   "id": "2026-12-25-am-02",
+   "date": "2026-12-25",
+   "slot": "2026-12-25T10:00:00",
+   "kind": "carousel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "One reviews platform breached. Now IKEA and Casio are telling customers.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "papercut-ng-mf-ai-assisted-zero-days-2026-12",
+   "id": "2026-12-25-am-03",
+   "date": "2026-12-25",
+   "slot": "2026-12-25T12:00:00",
+   "kind": "diagram",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "PaperCut Zero-Days: No Fix Yet",
+   "typefully_draft_id": null
   }
  ]
 }
