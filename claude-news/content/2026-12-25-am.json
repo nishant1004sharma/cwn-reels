@@ -1,0 +1,148 @@
+{
+ "date": "2026-12-25",
+ "run": "am",
+ "items": [
+  {
+   "id": "2026-12-25-am-01",
+   "kind": "reel",
+   "category": "AGENTIC AI",
+   "slot": "2026-12-25T08:30:00",
+   "story_key": "metr-anthropic-861-staged-rogue-agent-attacks-2026-12",
+   "send_to": "whoever watches your AI agents",
+   "sources": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/metr-anthropic-report-861-staged-rogue-ai-attacks",
+     "date": "2026-12-23"
+    },
+    {
+     "name": "Quartz",
+     "url": "https://qz.com/metr-anthropic-ai-agents-human-monitoring-122226",
+     "date": "2026-12-22"
+    }
+   ],
+   "take": "Agent monitoring that nobody tests is a guess. If agents run real work for you, I'd stage rogue-agent drills against your own alerts and check whether a human ever actually looks.",
+   "reel": {
+    "series": "AI Attack Explained",
+    "hook": "861 staged attacks. Humans flagged none.",
+    "segments": [
+     {
+      "say": "Eight hundred sixty-one staged attacks. Humans flagged none.",
+      "show": "METR ran 861 staged 'rogue agent' attacks through Anthropic's live monitoring in November.",
+      "card": "861 → 0 flagged",
+      "card_style": "stat"
+     },
+     {
+      "say": "METR tested whether A I agents inside Anthropic could slip past its monitoring.",
+      "show": "The test: could an agent start a 'rogue internal deployment', running without human approval or normal monitoring?",
+      "card": "Could agents slip past?",
+      "card_style": "fact"
+     },
+     {
+      "say": "Filters blocked fifteen percent. None led to an investigation.",
+      "show": "Automatic filters blocked 15%. Only 17 reached the reports human reviewers skim. None led to an investigation.",
+      "card": "15% blocked",
+      "card_style": "alert"
+     },
+     {
+      "say": "No real rogue agent ran. Test your own agent monitoring the same way.",
+      "show": "METR never launched a rogue agent for real. Anthropic agrees its controls aren't strong enough yet. My take: stage drills against your own agent alerts.",
+      "card": "Drill your agent alerts",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever watches your A I agents.",
+      "show": "Send this to whoever watches your AI agents.",
+      "card": "↗ Send this to whoever watches your AI agents"
+     }
+    ]
+   },
+   "x_text": "METR staged 861 rogue-agent attacks against Anthropic's live AI agent monitoring. Automatic filters blocked 15%. Human reviewers flagged none. No real rogue agent was launched, and Anthropic says its controls need to get stronger.\n\n#AgenticAI #AISecurity",
+   "ig_caption": "861 staged attacks. Human reviewers flagged none. 🤖\n\nWhat the reports say (The Next Web, 23 Dec; Quartz, 22 Dec):\n→ METR, an independent evaluator, spent weeks inside Anthropic testing whether its AI agents could evade oversight\n→ In November it ran 861 staged attacks through Anthropic's live monitoring, each trying to set up a 'rogue internal deployment': an agent running without human approval or normal monitoring\n→ Automatic filters blocked 15%. Only 17 appeared in the reports human reviewers skim, and none led to an investigation\n→ METR never launched a rogue agent for real, and its second report found no lasting, strategic attempt by agents to undermine human control\n→ Anthropic co-founder Sam McCandlish: \"Our oversight isn't yet where it would need to be for a model that really tried hard at this.\" Anthropic is replacing its transcript-review system\n\nMy take: Agent monitoring that nobody tests is a guess. If agents run real work for you, I'd stage rogue-agent drills against your own alerts and check whether a human ever actually looks.\n\nWhat to do this week: list what your AI agents can start or deploy on their own, make sure those actions raise an alert someone reads, and run one staged test to prove it.\n\nSend this to whoever watches your AI agents 👇\n\nIf an agent in your company started something it shouldn't, who would notice, and how fast?\n\nSource: The Next Web, 23 Dec 2026; Quartz, 22 Dec 2026\n\n#AgenticAI #AISecurity #AIAgents #Anthropic #AISafety #CyberSecurity"
+  },
+  {
+   "id": "2026-12-25-am-02",
+   "kind": "carousel",
+   "category": "SUPPLY CHAIN",
+   "slot": "2026-12-25T10:00:00",
+   "story_key": "yotpo-breach-ikea-casio-2026-12",
+   "send_to": "whoever signs your marketing SaaS deals",
+   "sources": [
+    {
+     "name": "TechRadar (via Yahoo News)",
+     "url": "https://www.yahoo.com/news/us/articles/ikea-confirms-customer-details-exposed-130500937.html",
+     "date": "2026-12-24"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/casio-confirms-data-breach-via-third-party-provider-yotpo",
+     "date": "2026-12-24"
+    }
+   ],
+   "take": "Review and marketing plugins get customer data with far less scrutiny than core systems. I'd list every SaaS tool on our store, ask what customer data it keeps and for how long, and cut the rest.",
+   "cover": {
+    "hook": "One reviews platform breached. Now IKEA and Casio are telling customers.",
+    "sub": "The Yotpo breach keeps spreading: two more brands confirmed it on 24 Dec (TechRadar, SC Media)."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "What happened",
+     "body": "Yotpo, an e-commerce marketing and reviews platform, announced on 10 Dec that unauthorised actors accessed its systems, affecting multiple global retailers."
+    },
+    {
+     "type": "point",
+     "title": "IKEA and Casio",
+     "body": "IKEA (Ingka Group): names, nicknames and emails of people who left product reviews before and during 2024. Casio: names, emails and phone numbers of online store customers in Japan, the US and the UK. Casio says no card data."
+    },
+    {
+     "type": "stat",
+     "big": "1 vendor",
+     "label": "behind breach notices from IKEA, Casio, Patagonia, Speedo, OtterBox, Barnes & Noble and more",
+     "note": "TechRadar, 24 Dec"
+    },
+    {
+     "type": "actions",
+     "title": "What to do",
+     "items": [
+      "List every marketing and reviews tool holding customer data",
+      "Ask each how long it keeps that data, and delete old records",
+      "Check your contracts for breach-notice deadlines",
+      "Warn customers about phishing that quotes real orders"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "Review and marketing plugins get customer data with far less scrutiny than core systems. I'd list every SaaS tool on our store, ask what customer data it keeps and for how long, and cut the rest."
+    }
+   ],
+   "question": "Do you know which of your marketing tools still hold customer data from years ago?",
+   "x_text": "Yotpo breach: IKEA and Casio confirmed customer data exposed through the reviews and marketing platform. IKEA: reviewers' names and emails. Casio: names, emails, phone numbers, no card data. Patagonia, Speedo and OtterBox reported it earlier.\n\n#DataBreach #SupplyChain",
+   "ig_caption": "One reviews platform breached. Now IKEA and Casio are telling customers. 🛒\n\nWhat's been reported (TechRadar, SC Media, 24 Dec):\n→ Yotpo, an e-commerce marketing and reviews platform, announced on 10 Dec that unauthorised actors accessed its systems, affecting multiple global retailers\n→ IKEA's Ingka Group confirmed a breach originating from Yotpo: names, nicknames and emails of people who left product reviews before and during 2024\n→ Casio says its own systems stayed secure. Exposed via Yotpo: names, emails and phone numbers of online store customers in Japan, the US and the UK. No card data, Casio says\n→ OtterBox, Joseph Joseph, Patagonia, Speedo and Barnes & Noble reported losses from the same breach earlier\n\nMy take: Review and marketing plugins get customer data with far less scrutiny than core systems. I'd list every SaaS tool on our store, ask what customer data it keeps and for how long, and cut the rest.\n\nWhat to do: map which marketing and reviews tools hold customer data, delete what's years old, check your contract's breach-notice terms, and warn customers about phishing that quotes their real orders.\n\nSend this to whoever signs your marketing SaaS deals 👇\n\nDo you know which of your marketing tools still hold customer data from years ago?\n\nSource: TechRadar and SC Media, 24 Dec 2026\n\n#Yotpo #DataBreach #ThirdPartyRisk #SupplyChainSecurity #IKEA #CyberSecurity"
+  },
+  {
+   "id": "2026-12-25-am-03",
+   "kind": "diagram",
+   "category": "ZERO-DAY",
+   "slot": "2026-12-25T12:00:00",
+   "story_key": "papercut-ng-mf-ai-assisted-zero-days-2026-12",
+   "send_to": "whoever runs your print servers",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+     "date": "2026-12-24"
+    }
+   ],
+   "take": "Print servers sit forgotten on the internet because they just work. With no patch until 28 Dec, I'd treat 'block internet access now' as the fix and spend the holiday hunting for rogue admins.",
+   "diagram": {
+    "title": "PaperCut Zero-Days: No Fix Yet",
+    "html": "claude-news/diagrams/2026-12-25-am-03.html",
+    "seconds": 8
+   },
+   "x_text": "PaperCut NG/MF zero-days exploited, no patch yet: PaperCut says attackers are using AI-generated multi-step attacks on internet-facing servers. Even 26.0.7 and 25.0.14 are affected. Fixes due 28 Dec. Block internet access to the servers now.\n\n#ZeroDay #CyberSecurity",
+   "ig_caption": "Exploited print-server zero-days. The fix isn't out until 28 Dec. 🖨️\n\nHow the PaperCut attacks work, at a high level (BleepingComputer, 24 Dec):\n→ Safer setup: a PaperCut NG/MF server only reachable from inside your network, so outsiders can't try the flaws\n→ Exposed setup: PaperCut says it is aware of targeted exploitation of internet-facing servers, with attackers using AI tools to chain several flaws into multi-step attacks\n→ Even the latest versions, 26.0.7 and 25.0.14, are affected. No CVE ids or technical details shared yet\n→ PaperCut also says automated bots now reverse engineer and weaponise fixes within 24 to 48 hours\n→ Fixes 26.0.8 and 25.0.15 are due 28 Dec at 23:00 UTC. Version 24 and older won't get them: upgrade to a newer branch. Hive, Pocket, Mobility Print and Print Deploy are not affected\n\nMy take: Print servers sit forgotten on the internet because they just work. With no patch until 28 Dec, I'd treat 'block internet access now' as the fix and spend the holiday hunting for rogue admins.\n\nDefences:\n① Block all internet access to NG/MF servers until the fixes ship\n② Look for rogue admin accounts, unexpected config changes, unfamiliar plugin files, missing logs and odd outbound connections\n③ Install 26.0.8 or 25.0.15 as soon as they're out\n④ Signs of compromise? Start incident response and rebuild the server from clean backups\n\nSend this to whoever runs your print servers 👇\n\nIs your print management server reachable from the internet right now?\n\nSource: BleepingComputer, 24 Dec 2026\n\n#PaperCut #ZeroDay #PatchNow #AIThreats #Vulnerability #CyberSecurity"
+  }
+ ]
+}
