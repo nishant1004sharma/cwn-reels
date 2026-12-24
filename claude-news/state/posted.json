@@ -1772,6 +1772,48 @@
    "voice": null,
    "title": "HTML Checker: Runs Commands",
    "typefully_draft_id": null
+  },
+  {
+   "story_key": "yazio-diet-app-breach-26m-2026-12",
+   "id": "2026-12-24-pm-01",
+   "date": "2026-12-24",
+   "slot": "2026-12-24T17:00:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "Diet app breach: 26.5 million notified.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "anthropic-oss-scanner-21337-patched-2026-12",
+   "id": "2026-12-24-pm-02",
+   "date": "2026-12-24",
+   "slot": "2026-12-24T20:00:00",
+   "kind": "carousel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "An AI scanner sent 85,077 bug reports. Maintainers fixed 21,337.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "CVE-2026-156441",
+   "id": "2026-12-24-pm-03",
+   "date": "2026-12-24",
+   "slot": "2026-12-24T21:00:00",
+   "kind": "diagram",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "CatDV Zero-Day: No-Login Admin",
+   "typefully_draft_id": null
   }
  ]
 }
