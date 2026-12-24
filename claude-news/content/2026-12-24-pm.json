@@ -1,0 +1,148 @@
+{
+ "date": "2026-12-24",
+ "run": "pm",
+ "items": [
+  {
+   "id": "2026-12-24-pm-01",
+   "kind": "reel",
+   "category": "BREACH",
+   "slot": "2026-12-24T17:00:00",
+   "story_key": "yazio-diet-app-breach-26m-2026-12",
+   "send_to": "anyone who logs their meals",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users",
+     "date": "2026-12-21"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
+     "date": "2026-12-22"
+    },
+    {
+     "name": "Malwarebytes",
+     "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/yazio-breach-exposes-deeply-personal-data-of-millions-of-users",
+     "date": "2026-12-22"
+    }
+   ],
+   "take": "Analytics copies of user data are the soft target: production data, weaker controls. I'd list every analytics store holding customer data and give it the same MFA and access reviews as production.",
+   "reel": {
+    "series": "Breach of the Day",
+    "hook": "Diet app breach: 26.5 million notified.",
+    "segments": [
+     {
+      "say": "Twenty-six and a half million diet app users. Notified of a breach.",
+      "show": "Yazio, the calorie-tracking app: 26.5 million users notified, per its filing with the Texas attorney general.",
+      "card": "26.5 million",
+      "card_style": "stat"
+     },
+     {
+      "say": "Names, emails, birth dates, weight and diet goals may be exposed.",
+      "show": "May include: names, emails, dates of birth, weight, height, dietary goals, subscription and invoice details. Yazio: no passwords, full card or bank numbers.",
+      "card": "Weight. Height. Birthday.",
+      "card_style": "fact"
+     },
+     {
+      "say": "The way in: compromised credentials to an internal analytics system.",
+      "show": "Reports say compromised credentials opened an internal data analytics environment, 15-16 Nov. Found 18 Nov.",
+      "card": "One analytics login",
+      "card_style": "alert"
+     },
+     {
+      "say": "Expect phishing that quotes your real invoice.",
+      "show": "Yazio never asks for your password or payment details by email. My take: analytics copies of user data need production-grade controls.",
+      "card": "Real details, fake email",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to anyone who logs their meals.",
+      "show": "Send this to anyone who logs their meals.",
+      "card": "↗ Send this to anyone who logs their meals"
+     }
+    ]
+   },
+   "x_text": "Yazio diet app breach: 26.5 million users notified. Names, emails, birth dates, weight, height and diet goals may be exposed after compromised credentials opened an internal analytics system. No passwords or full card numbers, Yazio says.\n\n#DataBreach #CyberSecurity",
+   "ig_caption": "26.5 million diet app users. Notified of a breach. 🥗\n\nWhat's been reported (BleepingComputer, SecurityWeek, Malwarebytes, 21-22 Dec):\n→ Yazio, the calorie-tracking app, filed notices with US state regulators. The Texas filing lists 26.5 million people\n→ Data that may be exposed: names, emails, dates of birth, weight, height and dietary goals, subscription and invoice details, and for some users city/postal code and Polar-connected data\n→ Yazio says passwords, full credit card numbers and bank account numbers were not affected\n→ Reports say compromised credentials were used to access an internal data analytics environment on 15-16 Nov. It was found on 18 Nov\n→ Yazio says it has no indication the data has been published or misused\n\nMy take: Analytics copies of user data are the soft target: production data, weaker controls. I'd list every analytics store holding customer data and give it the same MFA and access reviews as production.\n\nWhat to do: if you use Yazio, watch for emails that quote your real plan or invoice. Real ones come from yazio.com addresses, and Yazio says it never asks for your password or payment details by email. Reused your Yazio password? Change it elsewhere. Polar users: reconnect the integration.\n\nSend this to anyone who logs their meals 👇\n\nWould you have guessed your weight and birthday sit in a company's analytics system?\n\nSource: BleepingComputer, 21 Dec 2026; SecurityWeek and Malwarebytes, 22 Dec 2026\n\n#Yazio #DataBreach #HealthData #Privacy #Phishing #CyberSecurity"
+  },
+  {
+   "id": "2026-12-24-pm-02",
+   "kind": "carousel",
+   "category": "AI SECURITY",
+   "slot": "2026-12-24T20:00:00",
+   "story_key": "anthropic-oss-scanner-21337-patched-2026-12",
+   "send_to": "whoever owns your dependency updates",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+     "date": "2026-12-23"
+    }
+   ],
+   "take": "The bottleneck has moved from finding bugs to shipping fixes. I'd measure how long an upstream security patch takes to reach our builds, because a found bug is only safe once it's fixed where it runs.",
+   "cover": {
+    "hook": "An AI scanner sent 85,077 bug reports. Maintainers fixed 21,337.",
+    "sub": "Anthropic's OSS Scanner for open-source projects: its numbers to 15 Dec (The Hacker News, 23 Dec)."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "The numbers",
+     "body": "Anthropic estimates OSS Scanner sent 85,077 vulnerability reports by 15 Dec. Maintainers patched 21,337 (25%). Of 12,253 rated high or critical, 4,378 were patched (36%)."
+    },
+    {
+     "type": "stat",
+     "big": "4.7 days",
+     "label": "median time to fix a high or critical finding (6.6 days for all)",
+     "note": "The Hacker News, 23 Dec"
+    },
+    {
+     "type": "point",
+     "title": "Who wrote the fix",
+     "body": "Maintainers slightly modified the suggested fix in 49% of cases and overhauled it or wrote their own in 34%. Anthropic says 85% of Claude-written fixes worked without adding a new bug, versus 62% of maintainer-written fixes."
+    },
+    {
+     "type": "actions",
+     "title": "What to do with your dependencies",
+     "items": [
+      "Expect more security releases in libraries you use",
+      "Cut the time from upstream fix to your build",
+      "Know which open-source packages you ship (SBOM)",
+      "Maintainers: triage reports by severity first"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "The bottleneck has moved from finding bugs to shipping fixes. I'd measure how long an upstream security patch takes to reach our builds, because a found bug is only safe once it's fixed where it runs."
+    }
+   ],
+   "question": "How long does an upstream security fix take to reach your production builds?",
+   "x_text": "Anthropic OSS Scanner: about 85,077 AI-found vulnerability reports sent to open-source projects by 15 Dec. Maintainers patched 21,337 (25%), including 4,378 high or critical. Median fix time for those: 4.7 days.\n\n#AISecurity #OpenSource",
+   "ig_caption": "An AI scanner sent 85,077 bug reports. Maintainers fixed 21,337. 🤖\n\nWhat Anthropic reported (The Hacker News, 23 Dec):\n→ OSS Scanner, launched in October, is estimated to have sent 85,077 vulnerability reports to open-source projects by 15 Dec\n→ Maintainers patched 21,337 of them, 25%\n→ 12,253 were rated high or critical. 4,378 of those are patched (36%), with a median fix time of 4.7 days\n→ Maintainers slightly changed the suggested fix in 49% of cases and overhauled or rewrote it in 34%\n→ More than 1,800 open-source projects have enrolled or asked to\n\nMy take: The bottleneck has moved from finding bugs to shipping fixes. I'd measure how long an upstream security patch takes to reach our builds, because a found bug is only safe once it's fixed where it runs.\n\nWhat to do: expect more security releases in the libraries you depend on. Know what you ship (an SBOM helps), and shorten the path from an upstream fix to your production build.\n\nSend this to whoever owns your dependency updates 👇\n\nHow long does an upstream security fix take to reach your production builds?\n\nSource: The Hacker News, 23 Dec 2026\n\n#Anthropic #AISecurity #OpenSource #SupplyChainSecurity #AppSec #CyberSecurity"
+  },
+  {
+   "id": "2026-12-24-pm-03",
+   "kind": "diagram",
+   "category": "ZERO-DAY",
+   "slot": "2026-12-24T21:00:00",
+   "story_key": "CVE-2026-156441",
+   "send_to": "whoever runs your media asset servers",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+     "date": "2026-12-24"
+    }
+   ],
+   "take": "A media server rarely gets the scrutiny of a login portal, yet this one let strangers make themselves admin. I'd check every app that can create accounts for who's allowed to call that function.",
+   "diagram": {
+    "title": "CatDV Zero-Day: No-Login Admin",
+    "html": "claude-news/diagrams/2026-12-24-pm-03.html",
+    "seconds": 8
+   },
+   "x_text": "Quantum CatDV Server CVE-2026-156441 (CVSS 9.1), exploited as a zero-day: no login needed to create an admin account. CISA added it to KEV with a 26 Dec deadline. Update to 10.8.1; Quantum says keep the server offline until patched.\n\n#ZeroDay #CyberSecurity",
+   "ig_caption": "No login. A brand-new admin account. Then files written to the server. 🎞️\n\nHow the Quantum CatDV zero-day works (The Hacker News, 24 Dec):\n→ Normal: creating a user is an admin-only job, so the server checks who is asking first\n→ Unpatched (CVE-2026-156441, CVSS 9.1): that check is missing, so a remote attacker with no login can create an account, even an administrator\n→ Quantum says attackers did exactly that at a customer running CatDV Server 10.8.0, then abused the reporting feature to write files to the server\n→ A second flaw, CVE-2026-156442 (SQL injection, CVSS 7.7), needs a highly privileged login\n→ CISA added both to its exploited list (KEV), with a 26 Dec deadline for US federal agencies. Quantum: no confirmed evidence of data deletion or corruption\n\nMy take: A media server rarely gets the scrutiny of a login portal, yet this one let strangers make themselves admin. I'd check every app that can create accounts for who's allowed to call that function.\n\nDefences:\n① Update CatDV Server to 10.8.1\n② Can't yet? Quantum urges taking the server offline until patched\n③ Look for admin accounts nobody on your team created\n④ If exposed, rotate credentials stored on that server\n\nSend this to whoever runs your media asset servers 👇\n\nWhen did you last audit who can create admin accounts in your apps?\n\nSource: The Hacker News, 24 Dec 2026\n\n#CatDV #ZeroDay #PatchNow #CISAKEV #Vulnerability #CyberSecurity"
+  }
+ ]
+}
