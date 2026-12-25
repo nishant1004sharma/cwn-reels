@@ -1899,6 +1899,48 @@
    "voice": null,
    "title": "Movable Type: Hidden Data Leaks",
    "typefully_draft_id": 12964366
+  },
+  {
+   "story_key": "CVE-2026-126983",
+   "id": "2026-12-26-am-01",
+   "date": "2026-12-26",
+   "slot": "2026-12-26T08:30:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "Myth: signed SMB can't be forged.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "australia-gov-services-offline-christmas-2026-12",
+   "id": "2026-12-26-am-02",
+   "date": "2026-12-26",
+   "slot": "2026-12-26T10:00:00",
+   "kind": "carousel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "Australia is switching government services off until 4 January. On purpose.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "korea-customs-traveller-data-suspected-ai-hack-2026-12",
+   "id": "2026-12-26-am-03",
+   "date": "2026-12-26",
+   "slot": "2026-12-26T12:00:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "860,000 travellers. One customs site.",
+   "typefully_draft_id": null
   }
  ]
 }
