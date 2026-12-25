@@ -1,0 +1,154 @@
+{
+ "date": "2026-12-25",
+ "run": "pm",
+ "items": [
+  {
+   "id": "2026-12-25-pm-01",
+   "kind": "reel",
+   "category": "AI THREAT",
+   "slot": "2026-12-25T17:00:00",
+   "story_key": "orlando-health-artex-ai-hacking-tool-2026-12",
+   "send_to": "whoever runs your hospital's IT",
+   "sources": [
+    {
+     "name": "WKMG News 6 / ClickOrlando",
+     "url": "https://www.clickorlando.com/news/local/2026/12/25/orlando-health-confirms-cyberattack-from-ai-powered-hacking-tool/",
+     "date": "2026-12-24"
+    },
+    {
+     "name": "Paubox (on the FBI FLASH advisory)",
+     "url": "https://www.paubox.com/blog/fbi-warns-attackers-are-using-an-ai-hacking-tool-against-healthcare",
+     "date": "2026-12-02"
+    }
+   ],
+   "take": "AI tools don't invent new doors, they try every known one faster. I'd spend this week on the boring list: internet-facing apps, vendor portals and old VPN logins, before an automated tool finds them first.",
+   "reel": {
+    "series": "AI Attack Explained",
+    "hook": "A hospital is fighting an AI hacking tool.",
+    "segments": [
+     {
+      "say": "A hospital is fighting an A I hacking tool.",
+      "show": "Orlando Health: 'We are actively defending select systems against Artex, an AI-enabled hacking tool.'",
+      "card": "Hospital vs AI hacking tool",
+      "card_style": "alert"
+     },
+     {
+      "say": "Orlando Health took systems offline. The outage hit day four.",
+      "show": "It confirmed a cyberattack and took select IT systems offline 'out of an abundance of caution'. The outage entered its fourth day on 24 Dec.",
+      "card": "Day 4 offline",
+      "card_style": "stat"
+     },
+     {
+      "say": "The F B I warned attackers use Artex to automate attacks.",
+      "show": "FBI FLASH, 13 Nov: attackers turned Artex, an AI pentest tool, into a way to automate attacks from recon to data theft.",
+      "card": "FBI warned: 13 Nov",
+      "card_style": "fact"
+     },
+     {
+      "say": "Some got privileged access in under three hours. Patch what faces the internet.",
+      "show": "Some intrusions went from targeting to privileged access in under 3 hours. My take: inventory internet-facing apps and vendor portals this week.",
+      "card": "Patch what faces the internet",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever runs your hospital's I T.",
+      "show": "Send this to whoever runs your hospital's IT.",
+      "card": "↗ Send this to whoever runs your hospital's IT"
+     }
+    ]
+   },
+   "x_text": "Orlando Health confirms a cyberattack and says it is defending systems against Artex, an AI-enabled hacking tool. Systems taken offline, outage into day four. The FBI warned in November that attackers use Artex to automate attacks.\n\n#AISecurity #CyberSecurity",
+   "ig_caption": "A hospital system says it is fighting an AI hacking tool. 🏥\n\nWhat's confirmed (WKMG News 6, 24 Dec):\n→ Orlando Health confirmed that its 'Cyber Event' is a cyberattack\n→ It took select IT systems offline 'out of an abundance of caution to protect our patients, team members and organization'. The outage entered its fourth day\n→ Its statement: 'We are actively defending select systems against Artex, an AI-enabled hacking tool'\n→ It has not said whether patient data was taken\n→ Background: an FBI FLASH advisory on 13 Nov warned attackers turned Artex, an AI-driven pentest tool, into a way to automate attacks from reconnaissance to data theft, with some intrusions reaching privileged access in under three hours (Paubox)\n\nMy take: AI tools don't invent new doors, they try every known one faster. I'd spend this week on the boring list: internet-facing apps, vendor portals and old VPN logins, before an automated tool finds them first.\n\nWhat to do (per the FBI advisory as reported): inventory every internet-facing app including partner portals, alert on sessions that pull unusual numbers of records, rate-limit those portals, and scan code and config files for embedded passwords.\n\nSend this to whoever runs your hospital's IT 👇\n\nIf an automated tool scanned you tonight, which forgotten system would it find first?\n\nSource: WKMG News 6 / ClickOrlando, 24 Dec 2026; Paubox, 2 Dec 2026\n\n#OrlandoHealth #Artex #AISecurity #HealthcareSecurity #Cyberattack #CyberSecurity"
+  },
+  {
+   "id": "2026-12-25-pm-02",
+   "kind": "carousel",
+   "category": "BREACH",
+   "slot": "2026-12-25T20:00:00",
+   "story_key": "kfc-japan-analytics-vendor-breach-2026-12",
+   "send_to": "whoever owns your app's analytics tools",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+     "date": "2026-12-24"
+    }
+   ],
+   "take": "Analytics tools often get a full copy of customer data nobody needed for a dashboard. I'd check what each analytics vendor actually receives and strip birth dates and card numbers before export.",
+   "cover": {
+    "hook": "KFC Japan: up to 17.45 million app users' data at risk through an analytics vendor.",
+    "sub": "The breach came through a third-party cloud analytics service, not KFC's own app (BleepingComputer, 24 Dec)."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "What happened",
+     "body": "KFC Japan says a third party gained unauthorised access to a cloud-based data analytics service it uses. The access was discovered on 18 Dec."
+    },
+    {
+     "type": "point",
+     "title": "What was exposed",
+     "body": "Membership numbers, full names, phone numbers, dates of birth, emails, KFC card numbers, personal ID numbers and links to external accounts. No credit card data, KFC says, and no passwords: the app signs in by email."
+    },
+    {
+     "type": "stat",
+     "big": "17.45M",
+     "label": "roughly the app's user count: the upper bound. KFC says the number affected is not yet known",
+     "note": "BleepingComputer, 24 Dec"
+    },
+    {
+     "type": "actions",
+     "title": "What to do",
+     "items": [
+      "List every analytics service that receives customer data",
+      "Send only the fields each one needs",
+      "Make vendors report odd data exports fast",
+      "Warn customers about phishing using leaked details"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "Analytics tools often get a full copy of customer data nobody needed for a dashboard. I'd check what each analytics vendor actually receives and strip birth dates and card numbers before export."
+    }
+   ],
+   "question": "Do you know exactly which customer fields your analytics vendors receive?",
+   "x_text": "KFC Japan breach: unauthorised access to a third-party cloud analytics service exposed member data including names, phone numbers, birth dates and KFC card numbers. Up to 17.45M app users; number affected not yet known. No cards, KFC says.\n\n#DataBreach #CyberSecurity",
+   "ig_caption": "KFC Japan: up to 17.45 million app users' data at risk, through an analytics vendor. 🍗\n\nWhat's reported (BleepingComputer, 24 Dec):\n→ KFC Japan says a third party gained unauthorised access to a third-party cloud data analytics service it uses, discovered on 18 Dec\n→ Data involved: membership numbers, full names, phone numbers, dates of birth, email addresses, KFC card numbers, personal ID numbers and links to external accounts\n→ No credit card data (KFC doesn't store it), and no passwords: the app uses email-based sign-in\n→ 17.45 million is roughly the app's user count. KFC says the number of people affected hasn't been determined\n→ It blocked the access route, suspended some prepaid card functions and reported to Japan's Personal Information Protection Commission\n\nMy take: Analytics tools often get a full copy of customer data nobody needed for a dashboard. I'd check what each analytics vendor actually receives and strip birth dates and card numbers before export.\n\nWhat to do: list every analytics service holding customer data, send only the fields it needs, require fast notice of unusual exports, and warn customers about phishing that quotes their real details.\n\nSend this to whoever owns your app's analytics tools 👇\n\nDo you know exactly which customer fields your analytics vendors receive?\n\nSource: BleepingComputer, 24 Dec 2026\n\n#KFC #DataBreach #ThirdPartyRisk #DataPrivacy #Japan #CyberSecurity"
+  },
+  {
+   "id": "2026-12-25-pm-03",
+   "kind": "diagram",
+   "category": "PATCH NOW",
+   "slot": "2026-12-25T21:00:00",
+   "story_key": "CVE-2026-144980",
+   "send_to": "whoever runs your company blog",
+   "x": true,
+   "sources": [
+    {
+     "name": "Daily CyberSecurity (securityonline.info)",
+     "url": "https://securityonline.info/movable-type-vulnerability-cve-2026-144980/",
+     "date": "2026-12-22"
+    },
+    {
+     "name": "Daily Security Review",
+     "url": "https://dailysecurityreview.com/resources/six-apart-patches-movable-type-as-cve-2026-144980-is-exploited/",
+     "date": "2026-12-22"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://www.scworld.com/brief/cisa-adds-quantum-catdv-and-movable-type-flaws-to-known-exploited-vulnerabilities-catalog",
+     "date": "2026-12-24"
+    }
+   ],
+   "take": "CMS installs outlive the people who set them up. I'd find every Movable Type instance, including forgotten microsites, and switch off the Data API anywhere nothing uses it, patched or not.",
+   "diagram": {
+    "title": "Movable Type: Hidden Data Leaks",
+    "html": "claude-news/diagrams/2026-12-25-pm-03.html",
+    "seconds": 8
+   },
+   "x_text": "Movable Type CVE-2026-144980 exploited: the Data API's list endpoints can leak hidden information to attackers with no login. Attacks seen. Fixed in 9.3.3, 9.0.13, 8.8.9. CISA KEV deadline 26 Dec. Can't patch? Disable the Data API.\n\n#PatchNow #CyberSecurity",
+   "ig_caption": "Blog software leaking hidden data to people with no login. Already exploited. 📝\n\nHow the Movable Type flaw works, at a high level (Daily CyberSecurity, Daily Security Review, 22 Dec; SC Media, 24 Dec):\n→ Normal: an app or visitor asks the Data API for a list, and only public content comes back\n→ Unpatched: an attacker with no account sends list requests, and differences in the answers reveal information meant to stay hidden (CVE-2026-144980)\n→ The developer says attacks exploiting it have been observed. Six Apart contacted Cloud customers who may be affected\n→ CISA added it to its Known Exploited Vulnerabilities catalog on 23 Dec, with a 26 Dec deadline for US federal agencies\n→ Affected: Movable Type 9.3.2, 9.0.12, 8.8.8 and earlier. Fixed: 9.3.3, 9.0.13, 8.8.9 (Premium 9.3.3, 9.0.13, 2.21). Cloud Edition is already patched; end-of-life versions get no fix\n→ The same update fixes a critical code-injection flaw, CVE-2026-139968\n\nMy take: CMS installs outlive the people who set them up. I'd find every Movable Type instance, including forgotten microsites, and switch off the Data API anywhere nothing uses it, patched or not.\n\nDefences:\n① Update to 9.3.3, 9.0.13 or 8.8.9 and restart long-running Movable Type processes\n② Can't yet? Disable the Data API, or allow only trusted IPs (temporary only)\n③ Check access logs for suspicious Data API requests\n④ Found some? Reset admin passwords and API credentials, then review accounts and templates\n\nSend this to whoever runs your company blog 👇\n\nDoes anyone on your team still know where every old blog or microsite is hosted?\n\nSource: Daily CyberSecurity and Daily Security Review, 22 Dec 2026; SC Media, 24 Dec 2026\n\n#MovableType #PatchNow #CVE #Vulnerability #CISAKEV #CyberSecurity"
+  }
+ ]
+}
