@@ -1,0 +1,167 @@
+{
+ "date": "2026-12-26",
+ "run": "am",
+ "items": [
+  {
+   "id": "2026-12-26-am-01",
+   "kind": "reel",
+   "category": "VULNERABILITY",
+   "slot": "2026-12-26T08:30:00",
+   "story_key": "CVE-2026-126983",
+   "send_to": "whoever owns your file servers",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw",
+     "date": "2026-12-24"
+    }
+   ],
+   "take": "Signing on doesn't mean safe. I'd first find which servers negotiate AES-GMAC and which use SMB over RDMA, because the wrong quick fix crashes RDMA boxes. Then enforce encryption.",
+   "reel": {
+    "series": "Myth vs Reality",
+    "hook": "Myth: signed SMB can't be forged.",
+    "segments": [
+     {
+      "say": "Myth: signed S M B traffic can't be forged.",
+      "show": "Windows SMB flaw CVE-2026-126983. No patch yet: Microsoft shared mitigations on 24 Dec.",
+      "card": "Myth: signed SMB = tamper-proof",
+      "card_style": "alert"
+     },
+     {
+      "say": "Reality: an attacker in the middle could forge signed requests on some sessions.",
+      "show": "A nonce-reuse weakness in SMB 3.1.1: an attacker who can intercept traffic on a session using AES-GMAC signing could forge validly signed SMB requests and responses. High complexity.",
+      "card": "No patch yet",
+      "card_style": "stat"
+     },
+     {
+      "say": "Microsoft says no patch yet. Enforce S M B encryption and lock port four four five to trusted networks.",
+      "show": "Microsoft's interim steps: enforce SMB encryption, restrict TCP 445 to trusted segments. My take: check SMB over RDMA servers first. Forcing AES-CMAC there crashes Windows.",
+      "card": "Enforce SMB encryption",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever owns your file servers.",
+      "show": "Send this to whoever owns your file servers.",
+      "card": "↗ Send this to whoever owns your file servers"
+     }
+    ]
+   },
+   "x_text": "Windows SMB flaw CVE-2026-126983 has no patch yet. On sessions using AES-GMAC signing, an attacker who can intercept traffic could forge signed SMB requests. Microsoft says enforce SMB encryption and restrict TCP 445. Check RDMA servers first.\n\n#Windows #CyberSecurity",
+   "ig_caption": "Myth: signed SMB traffic can't be forged. 🗂️\n\nWhat Microsoft says (BleepingComputer, 24 Dec):\n→ CVE-2026-126983 is a nonce-reuse weakness in SMB 3.1.1 on Windows, rated high\n→ An attacker who can intercept a victim's SMB traffic, on a session that negotiated AES-GMAC signing, could forge validly signed requests and responses\n→ Microsoft: the attacker 'could then read, modify or delete any files the signed-in user can access'\n→ It's a high-complexity man-in-the-middle attack. Systems that don't negotiate AES-GMAC are not exposed\n→ No patch yet. Samba's team reported it and says the issue is in the protocol itself\n\nMy take: Signing on doesn't mean safe. I'd first find which servers negotiate AES-GMAC and which use SMB over RDMA, because the wrong quick fix crashes RDMA boxes. Then enforce encryption.\n\nWhat to do now (Microsoft's interim advice):\n1. Enforce SMB encryption (reboot recommended)\n2. Or remove AES-GMAC from the signing order, but never on SMB over RDMA: forcing AES-CMAC there causes a blue screen\n3. Restrict TCP 445 to trusted segments\n4. Install the update when it ships\n\nSend this to whoever owns your file servers 👇\n\nDo you know which of your servers negotiate AES-GMAC signing today?\n\nSource: BleepingComputer, 24 Dec 2026 (Microsoft advisory ADV260003)\n\n#SMB #WindowsServer #CVE #PatchManagement #InfoSec #CyberSecurity"
+  },
+  {
+   "id": "2026-12-26-am-02",
+   "kind": "carousel",
+   "category": "DEFENCE",
+   "slot": "2026-12-26T10:00:00",
+   "story_key": "australia-gov-services-offline-christmas-2026-12",
+   "send_to": "whoever runs your holiday on-call",
+   "sources": [
+    {
+     "name": "SBS News",
+     "url": "https://www.sbs.com.au/news/article/government-services-to-go-offline-over-christmas-amid-heightened-cyber-attack-risk/qvylkmb56",
+     "date": "2026-12-23"
+    },
+    {
+     "name": "Tech Times",
+     "url": "https://www.techtimes.co.uk/australian-agencies-online-services-holiday-cyberattacks-1811435",
+     "date": "2026-12-24"
+    }
+   ],
+   "take": "Switching a service off is a real control, not a failure. If nobody will watch a system over the break, I'd rather it was offline than online and unmonitored.",
+   "cover": {
+    "hook": "Australia is switching government services off until 4 January. On purpose.",
+    "sub": "ASIC, business.gov.au and other portals go offline over Christmas as cyber reports to ASD jump about 70% (SBS, 23 Dec)."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "What's going offline",
+     "body": "ASIC's online registers and portals, 5pm AEDT 23 Dec to 9am 4 Jan. Also: business.gov.au grants and registration tools, Treasury's Foreign Investment Portal and several employment department portals (SBS)."
+    },
+    {
+     "type": "stat",
+     "big": "1,089",
+     "label": "cyber reports to the Australian Signals Directorate from 1 July to 21 Dec, up from 639 a year earlier",
+     "note": "SBS, 23 Dec"
+    },
+    {
+     "type": "point",
+     "title": "Why",
+     "body": "ASD chief Abigail Bradshaw: agencies are 'prioritising security over system availability in accordance with government advice.' The government named AI as a factor in the speed and scale of cybercrime (Tech Times)."
+    },
+    {
+     "type": "actions",
+     "title": "Steal the idea",
+     "items": [
+      "List internet-facing systems nobody needs over the break",
+      "Switch them off or put them behind a login until staff are back",
+      "Tell customers in advance, through channels they already trust",
+      "Keep an on-call path for incidents during the shutdown"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "Switching a service off is a real control, not a failure. If nobody will watch a system over the break, I'd rather it was offline than online and unmonitored."
+    }
+   ],
+   "question": "Would your organisation switch a service off for two weeks rather than run it unwatched?",
+   "x_text": "Australia's ASIC, business.gov.au and other government portals go offline until 4 January as a precaution. ASD logged 1,089 cyber reports from 1 July to 21 Dec, up from 639. Agencies are 'prioritising security over system availability'.\n\n#CyberDefence #CyberSecurity",
+   "ig_caption": "Australia is switching government services off until 4 January. On purpose. 🔌\n\nWhat's confirmed (SBS News, 23 Dec):\n→ ASIC's online registers and portals are offline from 5pm AEDT 23 Dec to 9am 4 Jan\n→ business.gov.au grants and registration tools, Treasury's Foreign Investment Portal and several employment department portals are also paused\n→ The Australian Signals Directorate received 1,089 cyber reports from 1 July to 21 Dec, up from 639 a year earlier\n→ ASD chief Abigail Bradshaw: agencies are 'prioritising security over system availability in accordance with government advice'\n→ The government named AI as a factor in the speed and scale of cybercrime (Tech Times). The shutdowns are precautionary, not a sign of compromise\n\nMy take: Switching a service off is a real control, not a failure. If nobody will watch a system over the break, I'd rather it was offline than online and unmonitored.\n\nSteal the idea: list internet-facing systems nobody needs over the break, switch them off or put them behind a login, warn customers ahead of time, and keep an on-call path for incidents.\n\nSend this to whoever runs your holiday on-call 👇\n\nWould your organisation switch a service off for two weeks rather than run it unwatched?\n\nSource: SBS News, 23 Dec 2026; Tech Times, 24 Dec 2026\n\n#Australia #ASD #ASIC #CyberDefence #IncidentResponse #CyberSecurity"
+  },
+  {
+   "id": "2026-12-26-am-03",
+   "kind": "reel",
+   "category": "BREACH",
+   "slot": "2026-12-26T12:00:00",
+   "story_key": "korea-customs-traveller-data-suspected-ai-hack-2026-12",
+   "send_to": "anyone who travels to Korea",
+   "sources": [
+    {
+     "name": "Investing.com",
+     "url": "https://www.investing.com/news/economy-news/south-korea-customs-says-suspected-ai-hack-leaked-personal-data-5104080",
+     "date": "2026-12-25"
+    }
+   ],
+   "take": "With names, birth dates and travel details out, the next risk is a convincing scam. I'd warn staff who travel to Korea that customs or refund messages may be fake and to check them directly.",
+   "reel": {
+    "series": "Breach of the Day",
+    "hook": "860,000 travellers. One customs site.",
+    "segments": [
+     {
+      "say": "Eight hundred sixty thousand travellers. One customs site.",
+      "show": "Korea Customs Service: data of an estimated 860,000 people potentially exposed (Investing.com, 25 Dec).",
+      "card": "860,000 people",
+      "card_style": "stat"
+     },
+     {
+      "say": "Names, birth dates and the start of passport numbers. Plus customs declarations.",
+      "show": "Exposed: names, dates of birth, the first three characters of passport numbers and customs declaration details.",
+      "card": "Names, birth dates, passport prefixes",
+      "card_style": "fact"
+     },
+     {
+      "say": "The agency suspects the attack was A I powered. It hasn't said why.",
+      "show": "It detected unusual access this week and blocked it. It named no suspects and did not explain why it believes AI was used.",
+      "card": "Suspected AI attack",
+      "card_style": "alert"
+     },
+     {
+      "say": "Expect scams that know your trip. Check any customs message yourself.",
+      "show": "My take: warn staff who travel to Korea that customs or refund messages may be fake. Check them directly with the agency.",
+      "card": "Verify customs messages",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to anyone who travels to Korea.",
+      "show": "Send this to anyone who travels to Korea.",
+      "card": "↗ Send this to anyone who travels to Korea"
+     }
+    ]
+   },
+   "x_text": "Korea Customs Service says a suspected AI-powered attack on its traveller customs declaration system may have exposed data of about 860,000 people: names, birth dates, first 3 characters of passport numbers and declaration details.\n\n#DataBreach #CyberSecurity",
+   "ig_caption": "860,000 travellers. One customs site. ✈️\n\nWhat's confirmed (Investing.com, 25 Dec):\n→ Korea Customs Service says unusual access to its system potentially exposed data of an estimated 860,000 people\n→ Exposed: names, dates of birth, the first three characters of passport numbers and customs declaration details\n→ It detected the access earlier this week and took emergency measures to block it\n→ It says the attack is suspected to be AI-powered, but named no suspects and did not explain the basis for that belief\n→ It will notify everyone affected and ask intelligence and cybersecurity agencies for a joint inspection\n\nMy take: With names, birth dates and travel details out, the next risk is a convincing scam. I'd warn staff who travel to Korea that customs or refund messages may be fake and to check them directly.\n\nWhat to do: treat unexpected customs, refund or travel messages as suspect, check them through the official site you type in yourself, and never send passport or card details in reply to a message.\n\nSend this to anyone who travels to Korea 👇\n\nWould you spot a fake customs message if it already knew your name and birth date?\n\nSource: Investing.com, 25 Dec 2026\n\n#DataBreach #SouthKorea #KoreaCustoms #AISecurity #Phishing #CyberSecurity"
+  }
+ ]
+}
