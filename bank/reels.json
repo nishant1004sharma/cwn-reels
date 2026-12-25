@@ -2976,6 +2976,674 @@
           "#Shorts"
         ]
       }
+    },
+    {
+      "id": "C-R24",
+      "status": "ready",
+      "series": "Real Breach",
+      "topic": "23andMe 2023: credential stuffing",
+      "format": "breach-story",
+      "source": "UK ICO press release, '23andMe fined for failing to protect UK users' genetic data', June 2025 (£2.31M fine; 155,592 UK residents; credentials reused from unrelated breaches; no additional verification to access and download raw genetic data; full investigation only began Oct 2023 after stolen data was advertised on Reddit); Infosecurity Magazine and The Register coverage (retrieved 25 Dec 2026 via WebSearch; WebFetch blocked by network policy)",
+      "hook": "Your password can leak. Your DNA too?",
+      "segments": [
+        {
+          "say": "Attackers got into a D N A testing company... using passwords stolen from other websites.",
+          "show": "Attackers got into a DNA testing company using passwords stolen from other websites.",
+          "card": "Old passwords, new breach",
+          "card_style": "alert"
+        },
+        {
+          "say": "It's called credential stuffing. Reused passwords, tried again somewhere else.",
+          "show": "It's called credential stuffing. Reused passwords, tried again somewhere else.",
+          "card": "Credential stuffing"
+        },
+        {
+          "say": "The company was twenty-three and Me, in twenty twenty-three.",
+          "show": "The company was 23andMe, in 2023.",
+          "card": "23andMe, 2023"
+        },
+        {
+          "say": "The U K regulator said there were no extra checks before downloading raw genetic data.",
+          "show": "The UK regulator said there were no extra checks before downloading raw genetic data.",
+          "card": "No extra verification",
+          "card_style": "alert"
+        },
+        {
+          "say": "The full investigation only started after the stolen data was advertised on Reddit.",
+          "show": "The full investigation only started after the stolen data was advertised on Reddit.",
+          "card": "Found on Reddit",
+          "card_style": "alert"
+        },
+        {
+          "say": "The fine? Two point three one million pounds.",
+          "show": "The fine? £2.31 million.",
+          "card": "£2.31M|UK ICO fine, June 2025",
+          "card_style": "stat"
+        },
+        {
+          "say": "The lesson? Use a unique password everywhere... and turn on multi-factor authentication.",
+          "show": "The lesson: use a unique password everywhere, and turn on multi-factor authentication.",
+          "card": "Unique password + MFA",
+          "card_style": "answer"
+        },
+        {
+          "say": "Follow for more security tips.",
+          "show": "Follow for more security tips.",
+          "card": "Follow for more"
+        }
+      ],
+      "post": {
+        "title": "How reused passwords exposed DNA data #Shorts",
+        "caption": "Attackers used passwords stolen from other sites to get into 23andMe accounts in 2023. The UK ICO fined the company £2.31 million. Use unique passwords and turn on MFA.",
+        "hashtags": [
+          "#23andMe",
+          "#DataBreach",
+          "#CredentialStuffing",
+          "#MFA",
+          "#CyberSecurity",
+          "#Shorts"
+        ]
+      }
+    },
+    {
+      "id": "D4-R10",
+      "status": "ready",
+      "series": "CISSP · Domain 4",
+      "topic": "OSI model layers and data units",
+      "format": "memory-trick",
+      "source": "D4_L02_Network_Models_script.md",
+      "hook": "7 OSI layers. 1 silly sentence.",
+      "segments": [
+        {
+          "say": "Seven O S I layers... and one silly sentence to remember them.",
+          "show": "Seven OSI layers, and one silly sentence to remember them.",
+          "card": "7 layers, 1 sentence"
+        },
+        {
+          "say": "From the bottom up. Please Do Not Throw Sausage Pizza Away.",
+          "show": "From the bottom up: Please Do Not Throw Sausage Pizza Away.",
+          "card": "Please Do Not Throw Sausage Pizza Away",
+          "card_style": "formula"
+        },
+        {
+          "say": "Physical, Data Link, Network, Transport... Session, Presentation, Application.",
+          "show": "Physical, Data Link, Network, Transport, Session, Presentation, Application.",
+          "card": "Physical to Application"
+        },
+        {
+          "say": "Now the data names. Layer one is bits. Layer two, a frame. Layer three, a packet.",
+          "show": "Now the data names. Layer 1 is bits. Layer 2, a frame. Layer 3, a packet.",
+          "card": "Bits · Frame · Packet",
+          "card_style": "formula"
+        },
+        {
+          "say": "Layer four? T C P makes a segment... and U D P makes a datagram.",
+          "show": "Layer 4? TCP makes a segment, and UDP makes a datagram.",
+          "card": "Segment or datagram"
+        },
+        {
+          "say": "Exam tip. Where is a packet created? Layer three... the network layer.",
+          "show": "Exam tip: where is a packet created? Layer 3, the network layer.",
+          "card": "Packet = Layer 3",
+          "card_style": "answer"
+        },
+        {
+          "say": "Follow for more C I S S P prep.",
+          "show": "Follow for more CISSP prep.",
+          "card": "Follow for more"
+        }
+      ],
+      "post": {
+        "title": "Remember the 7 OSI layers in seconds #Shorts",
+        "caption": "Please Do Not Throw Sausage Pizza Away: Physical, Data Link, Network, Transport, Session, Presentation, Application. And a packet lives at layer 3.",
+        "hashtags": [
+          "#CISSP",
+          "#CISSPExam",
+          "#OSIModel",
+          "#Networking",
+          "#CyberSecurity",
+          "#Shorts"
+        ]
+      }
+    },
+    {
+      "id": "C-R25",
+      "status": "ready",
+      "series": "Breach Data",
+      "topic": "IBM Cost of a Data Breach 2026",
+      "format": "data-drop",
+      "source": "IBM Cost of a Data Breach Report 2026 (ibm.com/reports/data-breach) and IBM newsroom release, 29 Jul 2026: global average USD 4.99M, up 12%, record high; one in four malicious breaches AI-enabled, about USD 6M on average; extensive security AI and automation lowered average cost by USD 1.93M and shortened breach lifecycle by 65 days (retrieved 25 Dec 2026 via WebSearch; WebFetch blocked by network policy)",
+      "hook": "What does one breach cost?",
+      "segments": [
+        {
+          "say": "What does one data breach cost, on average?",
+          "show": "What does one data breach cost, on average?",
+          "card": "Guess the cost"
+        },
+        {
+          "say": "Four point nine nine million dollars. That's a record, says I B M's twenty twenty-six report.",
+          "show": "$4.99 million. That's a record, says IBM's 2026 report.",
+          "card": "$4.99M|global average, 2026",
+          "card_style": "stat"
+        },
+        {
+          "say": "It's up twelve percent in a single year.",
+          "show": "It's up 12% in a single year.",
+          "card": "+12%|in one year",
+          "card_style": "stat"
+        },
+        {
+          "say": "One in four malicious breaches was A I enabled... and those averaged about six million.",
+          "show": "One in four malicious breaches was AI-enabled, and those averaged about $6 million.",
+          "card": "1 in 4|malicious breaches AI-enabled",
+          "card_style": "stat"
+        },
+        {
+          "say": "But defenders have A I too. Companies using security A I and automation extensively paid one point nine three million less.",
+          "show": "But defenders have AI too. Companies using security AI and automation extensively paid $1.93 million less.",
+          "card": "$1.93M|lower average cost",
+          "card_style": "stat"
+        },
+        {
+          "say": "They also closed out breaches sixty-five days faster.",
+          "show": "They also closed out breaches 65 days faster.",
+          "card": "65 days faster",
+          "card_style": "answer"
+        },
+        {
+          "say": "The lesson? Speed saves money. Practise your response before you need it.",
+          "show": "The lesson: speed saves money. Practise your response before you need it.",
+          "card": "Speed saves money",
+          "card_style": "answer"
+        },
+        {
+          "say": "Follow for more security tips.",
+          "show": "Follow for more security tips.",
+          "card": "Follow for more"
+        }
+      ],
+      "post": {
+        "title": "One data breach now costs this much #Shorts",
+        "caption": "IBM's 2026 report puts the average data breach at a record $4.99 million, up 12%. Extensive use of security AI and automation cut that by $1.93 million.",
+        "hashtags": [
+          "#DataBreach",
+          "#CyberSecurity",
+          "#IBM",
+          "#AISecurity",
+          "#InfoSec",
+          "#Shorts"
+        ]
+      }
+    },
+    {
+      "id": "D4-R11",
+      "status": "ready",
+      "series": "CISSP · Domain 4",
+      "topic": "DNSSEC vs encrypted DNS",
+      "format": "myth-fact",
+      "source": "D4_L04_IP_Addressing_DNS_DHCP_script.md",
+      "hook": "DNSSEC hides your queries?",
+      "segments": [
+        {
+          "say": "Myth... D N S sec keeps your D N S queries private.",
+          "show": "Myth: DNSSEC keeps your DNS queries private.",
+          "card": "DNSSEC = privacy",
+          "card_style": "myth"
+        },
+        {
+          "say": "Fact... D N S sec doesn't encrypt anything. Anyone on the path can still see your queries.",
+          "show": "Fact: DNSSEC doesn't encrypt anything. Anyone on the path can still see your queries.",
+          "card": "No encryption at all",
+          "card_style": "fact"
+        },
+        {
+          "say": "What it adds is digital signatures. They prove the answer is genuine, and wasn't changed.",
+          "show": "What it adds is digital signatures. They prove the answer is genuine, and wasn't changed.",
+          "card": "Signed, not secret"
+        },
+        {
+          "say": "Want privacy? Use D N S over T L S, or D N S over H T T P S.",
+          "show": "Want privacy? Use DNS over TLS, or DNS over HTTPS.",
+          "card": "DoT / DoH = privacy",
+          "card_style": "answer"
+        },
+        {
+          "say": "One catch. Encrypted D N S can bypass your company's filtering and monitoring.",
+          "show": "One catch: encrypted DNS can bypass your company's filtering and monitoring.",
+          "card": "Can bypass filtering",
+          "card_style": "alert"
+        },
+        {
+          "say": "Exam tip. Integrity? D N S sec. Confidentiality? Encrypted D N S.",
+          "show": "Exam tip: integrity? DNSSEC. Confidentiality? Encrypted DNS.",
+          "card": "Integrity = DNSSEC",
+          "card_style": "answer"
+        },
+        {
+          "say": "Follow for more C I S S P prep.",
+          "show": "Follow for more CISSP prep.",
+          "card": "Follow for more"
+        }
+      ],
+      "post": {
+        "title": "DNSSEC does NOT encrypt your DNS #Shorts",
+        "caption": "A classic CISSP trap: DNSSEC signs DNS data for integrity and authenticity, but encrypts nothing. For private queries, choose DNS over TLS or DNS over HTTPS.",
+        "hashtags": [
+          "#CISSP",
+          "#CISSPExam",
+          "#DNSSEC",
+          "#NetworkSecurity",
+          "#CyberSecurity",
+          "#Shorts"
+        ]
+      }
+    },
+    {
+      "id": "C-R26",
+      "status": "ready",
+      "series": "AI Security",
+      "topic": "OWASP ASI02 Tool Misuse and Exploitation",
+      "format": "explainer",
+      "source": "OWASP Top 10 for Agentic Applications 2026, ASI02 Tool Misuse and Exploitation, genai.owasp.org (agent uses a legitimate tool in an unsafe or unintended way; causes include prompt injection and ambiguous instructions; least agency and least privilege per tool, e.g. read-only database access, no send or delete rights); Auth0, Teleport and Human Security write-ups (confirmation for destructive actions, monitoring unusual tool chains) (retrieved 25 Dec 2026 via WebSearch; WebFetch blocked by network policy)",
+      "hook": "Your AI agent has too many keys",
+      "segments": [
+        {
+          "say": "Your A I agent doesn't need malware to cause damage. It can use the tools you gave it.",
+          "show": "Your AI agent doesn't need malware to cause damage. It can use the tools you gave it.",
+          "card": "Your tools, misused",
+          "card_style": "alert"
+        },
+        {
+          "say": "OWASP calls this tool misuse. It's number two on its agentic A I list.",
+          "show": "OWASP calls this tool misuse. It's number two on its agentic AI list.",
+          "card": "ASI02|Tool Misuse and Exploitation",
+          "card_style": "stat"
+        },
+        {
+          "say": "The tool is legitimate... but the agent uses it in an unsafe way.",
+          "show": "The tool is legitimate, but the agent uses it in an unsafe way.",
+          "card": "Real tool, unsafe use"
+        },
+        {
+          "say": "Why? Maybe a hidden prompt injection. Maybe just an unclear instruction.",
+          "show": "Why? Maybe a hidden prompt injection. Maybe just an unclear instruction.",
+          "card": "Injection or confusion",
+          "card_style": "alert"
+        },
+        {
+          "say": "The first fix is least privilege. If it only reads the database... give it read only access.",
+          "show": "The first fix is least privilege. If it only reads the database, give it read-only access.",
+          "card": "Least privilege per tool",
+          "card_style": "answer"
+        },
+        {
+          "say": "Then ask a human before anything destructive, and watch for unusual tool use.",
+          "show": "Then ask a human before anything destructive, and watch for unusual tool use.",
+          "card": "Confirm, then monitor",
+          "card_style": "answer"
+        },
+        {
+          "say": "Follow for more A I security.",
+          "show": "Follow for more AI security.",
+          "card": "Follow for more"
+        }
+      ],
+      "post": {
+        "title": "Your AI agent could misuse its own tools #Shorts",
+        "caption": "OWASP ranks tool misuse as ASI02 in its Top 10 for Agentic Applications. Give each tool least privilege, confirm destructive actions and monitor unusual use.",
+        "hashtags": [
+          "#AISecurity",
+          "#OWASP",
+          "#AIAgents",
+          "#LeastPrivilege",
+          "#CyberSecurity",
+          "#Shorts"
+        ]
+      }
+    },
+    {
+      "id": "D4-R12",
+      "status": "ready",
+      "series": "CISSP · Domain 4",
+      "topic": "Hidden tunnels over allowed ports",
+      "format": "scenario",
+      "source": "D4_L07_Multilayer_Converged_Protocols_script.md",
+      "hook": "Only port 443 is open. Safe?",
+      "segments": [
+        {
+          "say": "Your firewall only allows web traffic out, on port four forty-three. Is your data safe?",
+          "show": "Your firewall only allows web traffic out, on port 443. Is your data safe?",
+          "card": "Only 443 open. Safe?"
+        },
+        {
+          "say": "Not necessarily. The rule can't tell a normal web session from a tunnel carrying stolen data.",
+          "show": "Not necessarily. The rule can't tell a normal web session from a tunnel carrying stolen data.",
+          "card": "A port isn't proof",
+          "card_style": "alert"
+        },
+        {
+          "say": "Attackers can also hide data inside D N S queries... or even I C M P messages.",
+          "show": "Attackers can also hide data inside DNS queries, or even ICMP messages.",
+          "card": "DNS and ICMP too",
+          "card_style": "alert"
+        },
+        {
+          "say": "So don't rely on ports alone. Check the destination, the user, and the behavior over time.",
+          "show": "So don't rely on ports alone. Check the destination, the user, and the behavior over time.",
+          "card": "Destination · user · behavior"
+        },
+        {
+          "say": "Add D N S monitoring, egress filtering... and T L S inspection, where policy and law allow it.",
+          "show": "Add DNS monitoring, egress filtering, and TLS inspection where policy and law allow it.",
+          "card": "Monitor and filter egress",
+          "card_style": "answer"
+        },
+        {
+          "say": "Exam tip. Allowing H T T P S doesn't mean every tunnel over it is authorized.",
+          "show": "Exam tip: allowing HTTPS doesn't mean every tunnel over it is authorized.",
+          "card": "Allowed ≠ authorized",
+          "card_style": "answer"
+        },
+        {
+          "say": "Follow for more C I S S P prep.",
+          "show": "Follow for more CISSP prep.",
+          "card": "Follow for more"
+        }
+      ],
+      "post": {
+        "title": "Only port 443 open? Data can still leak #Shorts",
+        "caption": "A port rule can't tell a web session from a tunnel carrying stolen data. Look at destination, user and behavior, and add DNS monitoring and egress filtering.",
+        "hashtags": [
+          "#CISSP",
+          "#CISSPExam",
+          "#NetworkSecurity",
+          "#Firewall",
+          "#CyberSecurity",
+          "#Shorts"
+        ]
+      }
+    },
+    {
+      "id": "C-R27",
+      "status": "ready",
+      "series": "Spot the Phish",
+      "topic": "Fake QR code on a parking meter",
+      "format": "quiz",
+      "source": "FTC consumer alert, 'See a QR code parked somewhere? Don't scan it yet', Sept 2026, and the FTC's 2023 QR code warning (scammers cover real QR codes on parking meters with their own; spoofed sites steal money or data; inspect the URL; use a known website or phone number), with CBS News Miami on Fort Lauderdale's meter sticker warning (pay via the official meter or app) (retrieved 25 Dec 2026 via WebSearch; WebFetch blocked by network policy)",
+      "hook": "Would you scan this parking code?",
+      "quiz": {
+        "question": "QR sticker on the parking meter. What do you do?",
+        "options": [
+          "Scan and pay",
+          "Scan, enter just your card",
+          "Use the official app or meter",
+          "Ask another driver"
+        ],
+        "answer": 2,
+        "reveal": 2
+      },
+      "segments": [
+        {
+          "say": "You park, and there's a Q R code sticker on the meter. Scan to pay. What do you do?",
+          "show": "You park, and there's a QR code sticker on the meter: \"Scan to pay.\" What do you do?"
+        },
+        {
+          "say": "A, scan and pay. B, scan and enter just your card. C, use the official app or the meter. Or D, ask another driver. Lock in your answer.",
+          "show": "A) Scan and pay  B) Scan, enter just your card  C) Use the official app or meter  D) Ask another driver. Lock in your answer."
+        },
+        {
+          "say": "It's C. Pay at the meter, or in the official app.",
+          "show": "It's C. Pay at the meter, or in the official app.",
+          "card": "Official app or meter",
+          "card_style": "answer"
+        },
+        {
+          "say": "The F T C warns that scammers stick their own codes over the real ones.",
+          "show": "The FTC warns that scammers stick their own codes over the real ones.",
+          "card": "Fake code on top",
+          "card_style": "alert"
+        },
+        {
+          "say": "The fake site looks real... and takes your money or your data.",
+          "show": "The fake site looks real, and takes your money or your data.",
+          "card": "Lookalike site",
+          "card_style": "alert"
+        },
+        {
+          "say": "If you do scan, read the link first. Look for misspellings or swapped letters.",
+          "show": "If you do scan, read the link first. Look for misspellings or swapped letters.",
+          "card": "Read the link first",
+          "card_style": "answer"
+        },
+        {
+          "say": "Follow for more security tips.",
+          "show": "Follow for more security tips.",
+          "card": "Follow for more"
+        }
+      ],
+      "post": {
+        "title": "Would you scan this parking QR code? #Shorts",
+        "caption": "Scammers stick fake QR codes over real ones on parking meters, the FTC warns. Pay at the meter or in the official app, and always read the link before you open it.",
+        "hashtags": [
+          "#QRCode",
+          "#Phishing",
+          "#Quishing",
+          "#SecurityAwareness",
+          "#CyberSecurity",
+          "#Shorts"
+        ]
+      }
+    },
+    {
+      "id": "D4-R13",
+      "status": "ready",
+      "series": "CISSP · Domain 4",
+      "topic": "North-south vs east-west traffic",
+      "format": "explainer",
+      "source": "D4_L08_Network_Architecture_Performance_script.md",
+      "hook": "Your firewall can't see this",
+      "segments": [
+        {
+          "say": "An attacker is already inside your data center... and your perimeter firewall sees nothing. Why?",
+          "show": "An attacker is already inside your data center, and your perimeter firewall sees nothing. Why?",
+          "card": "Firewall sees nothing",
+          "card_style": "alert"
+        },
+        {
+          "say": "Because traffic flows in two directions.",
+          "show": "Because traffic flows in two directions.",
+          "card": "Two directions"
+        },
+        {
+          "say": "North-south goes in and out of your network. Your perimeter firewall watches that.",
+          "show": "North-south goes in and out of your network. Your perimeter firewall watches that.",
+          "card": "North-south = in and out"
+        },
+        {
+          "say": "East-west moves sideways, between servers inside.",
+          "show": "East-west moves sideways, between servers inside.",
+          "card": "East-west = sideways"
+        },
+        {
+          "say": "In modern data centers and clouds, most traffic is east-west. And that's where attackers go after the first breach.",
+          "show": "In modern data centers and clouds, most traffic is east-west. And that's where attackers go after the first breach.",
+          "card": "Lateral movement",
+          "card_style": "alert"
+        },
+        {
+          "say": "So you need internal segmentation... and monitoring between servers.",
+          "show": "So you need internal segmentation, and monitoring between servers.",
+          "card": "Segment + monitor inside",
+          "card_style": "answer"
+        },
+        {
+          "say": "Exam tip. Attacker moving between servers? Think microsegmentation.",
+          "show": "Exam tip: attacker moving between servers? Think microsegmentation.",
+          "card": "Think microsegmentation",
+          "card_style": "answer"
+        },
+        {
+          "say": "Follow for more C I S S P prep.",
+          "show": "Follow for more CISSP prep.",
+          "card": "Follow for more"
+        }
+      ],
+      "post": {
+        "title": "Why your firewall misses attackers inside #Shorts",
+        "caption": "North-south traffic crosses the perimeter. East-west traffic moves between servers, and that's where attackers go next. The CISSP answer: microsegmentation and internal monitoring.",
+        "hashtags": [
+          "#CISSP",
+          "#CISSPExam",
+          "#LateralMovement",
+          "#NetworkSecurity",
+          "#CyberSecurity",
+          "#Shorts"
+        ]
+      }
+    },
+    {
+      "id": "C-R28",
+      "status": "ready",
+      "series": "Real Breach",
+      "topic": "MOVEit 2023: the file transfer zero-day",
+      "format": "breach-story",
+      "source": "CISA/FBI joint advisory AA23-158A, 7 Jun 2023 (CL0P began exploiting CVE-2023-34362, a previously unknown SQL injection flaw in Progress MOVEit Transfer, on 27 May 2023; web shell used to steal data); Mandiant/Google Cloud (LEMURLOOT disguised as human.aspx, a legitimate MOVEit component); Progress announced the flaw 31 May 2023 (retrieved 25 Dec 2026 via WebSearch; WebFetch blocked by network policy)",
+      "hook": "Hacked before the patch existed",
+      "segments": [
+        {
+          "say": "What if the tool you use to send files safely... is the way in?",
+          "show": "What if the tool you use to send files safely is the way in?",
+          "card": "The safe tool was the way in",
+          "card_style": "alert"
+        },
+        {
+          "say": "May twenty twenty-three. A ransomware gang called Clop starts attacking MOVEit Transfer.",
+          "show": "May 2023. A ransomware gang called CL0P starts attacking MOVEit Transfer.",
+          "card": "MOVEit, May 2023"
+        },
+        {
+          "say": "The flaw was a zero day. Nobody had a patch yet.",
+          "show": "The flaw was a zero-day. Nobody had a patch yet.",
+          "card": "Zero-day",
+          "card_style": "alert"
+        },
+        {
+          "say": "It was S Q L injection... input that tricks the app into running database commands.",
+          "show": "It was SQL injection, input that tricks the app into running database commands.",
+          "card": "SQL injection",
+          "card_style": "alert"
+        },
+        {
+          "say": "They planted a web shell, disguised as a normal MOVEit file, and stole data.",
+          "show": "They planted a web shell, disguised as a normal MOVEit file, and stole data.",
+          "card": "Disguised web shell",
+          "card_style": "alert"
+        },
+        {
+          "say": "The vendor announced it on May thirty-first. The attacks began on the twenty-seventh.",
+          "show": "The vendor announced it on May 31. The attacks began on May 27.",
+          "card": "4 days|attacks before the announcement",
+          "card_style": "stat"
+        },
+        {
+          "say": "The lesson? Limit what faces the internet, delete old files... and watch for new ones on your servers.",
+          "show": "The lesson: limit what faces the internet, delete old files, and watch for new ones on your servers.",
+          "card": "Expose less, keep less",
+          "card_style": "answer"
+        },
+        {
+          "say": "Follow for more security tips.",
+          "show": "Follow for more security tips.",
+          "card": "Follow for more"
+        }
+      ],
+      "post": {
+        "title": "MOVEit: hacked before the patch existed #Shorts",
+        "caption": "The CL0P gang exploited a MOVEit Transfer zero-day from 27 May 2023, four days before the vendor announced it. Limit internet exposure, keep less data, monitor your servers.",
+        "hashtags": [
+          "#MOVEit",
+          "#DataBreach",
+          "#ZeroDay",
+          "#Ransomware",
+          "#CyberSecurity",
+          "#Shorts"
+        ]
+      }
+    },
+    {
+      "id": "D4-R14",
+      "status": "ready",
+      "series": "CISSP · Domain 4",
+      "topic": "Security groups vs network ACLs",
+      "format": "quiz",
+      "source": "D4_L10_SDN_Cloud_Edge_Networks_script.md",
+      "hook": "Which cloud filter is stateless?",
+      "quiz": {
+        "question": "Block one address range for a whole subnet. Which filter?",
+        "options": [
+          "Security group",
+          "Network ACL",
+          "Route table",
+          "Private endpoint"
+        ],
+        "answer": 1,
+        "reveal": 2
+      },
+      "segments": [
+        {
+          "say": "You must block one address range for a whole cloud subnet. Which filter do you use?",
+          "show": "You must block one address range for a whole cloud subnet. Which filter do you use?"
+        },
+        {
+          "say": "A, a security group. B, a network A C L. C, a route table. Or D, a private endpoint. Lock in your answer.",
+          "show": "A) Security group  B) Network ACL  C) Route table  D) Private endpoint. Lock in your answer."
+        },
+        {
+          "say": "It's B... the network A C L. It covers the whole subnet, and it can deny.",
+          "show": "It's B, the network ACL. It covers the whole subnet, and it can deny.",
+          "card": "Network ACL",
+          "card_style": "answer"
+        },
+        {
+          "say": "In the common model, security groups attach to instances... and only have allow rules.",
+          "show": "In the common model, security groups attach to instances, and only have allow rules.",
+          "card": "Security group = allow only"
+        },
+        {
+          "say": "Security groups are stateful. Return traffic is automatic.",
+          "show": "Security groups are stateful. Return traffic is automatic.",
+          "card": "Security group = stateful"
+        },
+        {
+          "say": "Network A C Ls are stateless. You must allow return traffic yourself.",
+          "show": "Network ACLs are stateless. You must allow return traffic yourself.",
+          "card": "NACL = stateless",
+          "card_style": "alert"
+        },
+        {
+          "say": "Exam tip. Providers differ... so answer from the behavior in the question.",
+          "show": "Exam tip: providers differ, so answer from the behavior in the question.",
+          "card": "Read the behavior",
+          "card_style": "answer"
+        },
+        {
+          "say": "Follow for more C I S S P prep.",
+          "show": "Follow for more CISSP prep.",
+          "card": "Follow for more"
+        }
+      ],
+      "post": {
+        "title": "Security group or network ACL? CISSP quiz #Shorts",
+        "caption": "Security groups are stateful, allow-only and attach to instances. Network ACLs are stateless, cover the subnet and can deny. Read the behavior in the question.",
+        "hashtags": [
+          "#CISSP",
+          "#CISSPExam",
+          "#CloudSecurity",
+          "#NetworkSecurity",
+          "#CyberSecurity",
+          "#Shorts"
+        ]
+      }
     }
   ]
 }
