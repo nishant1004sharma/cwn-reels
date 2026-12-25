@@ -1856,6 +1856,49 @@
    "voice": null,
    "title": "PaperCut Zero-Days: No Fix Yet",
    "typefully_draft_id": null
+  },
+  {
+   "story_key": "orlando-health-artex-ai-hacking-tool-2026-12",
+   "id": "2026-12-25-pm-01",
+   "date": "2026-12-25",
+   "slot": "2026-12-25T17:00:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "A hospital is fighting an AI hacking tool.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "kfc-japan-analytics-vendor-breach-2026-12",
+   "id": "2026-12-25-pm-02",
+   "date": "2026-12-25",
+   "slot": "2026-12-25T20:00:00",
+   "kind": "carousel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "KFC Japan: up to 17.45 million app users' data at risk through an analytics vendor.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "CVE-2026-144980",
+   "id": "2026-12-25-pm-03",
+   "date": "2026-12-25",
+   "slot": "2026-12-25T21:00:00",
+   "kind": "diagram",
+   "networks": [
+    "instagram",
+    "youtube",
+    "x"
+   ],
+   "voice": null,
+   "title": "Movable Type: Hidden Data Leaks",
+   "typefully_draft_id": 12964366
   }
  ]
 }
