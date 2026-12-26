@@ -1,0 +1,172 @@
+{
+ "date": "2026-12-27",
+ "run": "am",
+ "items": [
+  {
+   "id": "2026-12-27-am-01",
+   "kind": "reel",
+   "category": "AI THREAT",
+   "slot": "2026-12-27T08:30:00",
+   "story_key": "eclypsium-infratrust-15-of-22-kev-ai-agents-2026-12",
+   "send_to": "whoever owns your firewalls",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+     "date": "2026-12-23"
+    }
+   ],
+   "take": "AI agents don't need new bugs. They just work through your patch backlog faster. I'd treat every internet-facing admin panel as an open finding this week, patched or not.",
+   "reel": {
+    "series": "AI Attack Explained",
+    "hook": "15 of 22 exploited flaws. AI agents.",
+    "segments": [
+     {
+      "say": "Fifteen of twenty-two exploited flaws. Targeted in A I agent campaigns.",
+      "show": "Of 22 flaws CISA added to its exploited list on 16 Dec, 15 had been flagged by CSIRT Italia as targeted in campaigns using AI agents (Eclypsium InfraTrust via BleepingComputer, 23 Dec).",
+      "card": "15 of 22",
+      "card_style": "stat"
+     },
+     {
+      "say": "Firewalls, V P Ns, email gateways. The boxes at your edge.",
+      "show": "Priority list includes Fortinet, F5, Cisco and Palo Alto appliances. 141 advisories, 4,499 vulnerabilities from 18 infrastructure vendors in under four weeks.",
+      "card": "Your edge devices",
+      "card_style": "alert"
+     },
+     {
+      "say": "Pull admin panels off the internet. Then hunt for rogue admin accounts.",
+      "show": "Remove admin panels from the internet, install hardening releases, check exposed devices for backdoors and unknown accounts, rotate credentials and keys. My take: treat every exposed admin panel as an open finding.",
+      "card": "Admin panels off the internet",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever owns your firewalls.",
+      "show": "Send this to whoever owns your firewalls.",
+      "card": "↗ Send this to whoever owns your firewalls"
+     }
+    ]
+   },
+   "x_text": "Eclypsium InfraTrust: of 22 flaws CISA added to KEV on 16 Dec, 15 were flagged by CSIRT Italia as targeted in AI-agent campaigns. Fortinet, F5, Cisco, Palo Alto on the priority list. Take admin panels off the internet.\n\n#AISecurity #CyberSecurity",
+   "ig_caption": "15 of 22 exploited flaws. Targeted in AI agent campaigns. 🤖\n\nWhat the report says (Eclypsium InfraTrust via BleepingComputer, 23 Dec):\n→ CISA added 22 exploited flaws to its KEV catalog on 16 Dec. CSIRT Italia had already flagged 15 of them as targeted in campaigns using AI agents\n→ AWS reported attackers used AI agents to find and exploit a zero-day in MONAI Label, an open-source medical imaging tool\n→ 141 advisories, 4,499 vulnerabilities from 18 infrastructure vendors between 20 Nov and 15 Dec. 92 advisories covered flaws exploitable remotely without a login\n→ Priority patches include Fortinet, F5, Cisco and Palo Alto appliances\n\nMy take: AI agents don't need new bugs. They just work through your patch backlog faster. I'd treat every internet-facing admin panel as an open finding this week, patched or not.\n\nWhat to do:\n1. Remove admin panels from the internet\n2. Install vendor hardening releases as they land\n3. Check previously exposed devices for backdoors and unknown admin accounts\n4. Rotate credentials and private keys on anything that may be compromised\n\nSend this to whoever owns your firewalls 👇\n\nHow many of your edge devices still have an admin page reachable from the internet?\n\nSource: BleepingComputer, 23 Dec 2026 (Eclypsium InfraTrust report)\n\n#AISecurity #AIAgents #NetworkSecurity #KEV #PatchManagement #CyberSecurity"
+  },
+  {
+   "id": "2026-12-27-am-02",
+   "kind": "carousel",
+   "category": "BREACH",
+   "slot": "2026-12-27T10:00:00",
+   "story_key": "nexi-card-data-breach-42k-transactions-2026-12",
+   "send_to": "whoever runs your card fraud team",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+     "date": "2026-12-26"
+    },
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/206405/data-breach/nexi-confirms-data-breach-involving-payment-card-details-and-some-cvvs.html",
+     "date": "2026-12-25"
+    }
+   ],
+   "take": "The 0.0001% framing is true and beside the point for the people affected. I'd brief the help desk now: the next wave is likely phishing that pretends to help with this breach.",
+   "cover": {
+    "hook": "42,000 card transactions exposed. Some with CVVs.",
+    "sub": "Italian payments group Nexi detected unauthorised access on 10 Dec. It hasn't said how attackers got in."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "What Nexi confirmed",
+     "body": "Card data from about 42,000 transactions was accessed. In a limited number of cases the CVV was taken too, and contact details in even fewer. Nexi says it contained the access and notified payment schemes and Italy's data protection authority."
+    },
+    {
+     "type": "stat",
+     "big": "0.0001%",
+     "label": "of Nexi's ~42 billion yearly transactions, by Nexi's own count",
+     "note": "The Hacker News, 26 Dec"
+    },
+    {
+     "type": "point",
+     "title": "What isn't known",
+     "body": "Nexi hasn't said which system was breached, how attackers got in, or who did it. It says strong customer authentication (app approvals, biometrics) stops card data alone from completing those payments. That is not a guarantee against all fraud."
+    },
+    {
+     "type": "actions",
+     "title": "What to do",
+     "items": [
+      "Cardholders: check statements and report unknown payments to your bank",
+      "Ignore calls or links offering 'help' with the breach",
+      "Nexi says it never asks for card details or CVVs via email links",
+      "Fraud teams: tighten rules on card-not-present payments"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "The 0.0001% framing is true and beside the point for the people affected. I'd brief the help desk now: the next wave is likely phishing that pretends to help with this breach."
+    }
+   ],
+   "question": "Has your help desk ever been warned before a breach-themed phishing wave hit?",
+   "x_text": "Nexi breach: card data from ~42,000 transactions accessed, CVVs in a limited number of cases. Detected 10 Dec. Nexi hasn't said how attackers got in. Watch statements and ignore 'breach help' calls or links.\n\n#DataBreach #CyberSecurity",
+   "ig_caption": "42,000 card transactions exposed. Some with CVVs. 💳\n\nWhat's confirmed (The Hacker News, 26 Dec; Security Affairs, 25 Dec):\n→ Italian payments group Nexi detected unauthorised access to one of its systems on 10 Dec\n→ Card data from about 42,000 transactions was accessed. Nexi puts that at 0.0001% of its ~42 billion yearly transactions\n→ CVVs were taken in a limited number of cases; contact details in even fewer\n→ Nexi hasn't said which system, how attackers got in, or who did it\n→ It notified payment schemes and Italy's data protection authority and stepped up anti-fraud checks\n\nMy take: The 0.0001% framing is true and beside the point for the people affected. I'd brief the help desk now: the next wave is likely phishing that pretends to help with this breach.\n\nWhat to do: check your card statements and report unknown payments to your bank. Ignore calls or messages offering help with the breach. Nexi says it never asks for card details or CVVs through email links.\n\nSend this to whoever runs your card fraud team 👇\n\nHas your help desk ever been warned before a breach-themed phishing wave hit?\n\nSource: The Hacker News, 26 Dec 2026; Security Affairs, 25 Dec 2026\n\n#Nexi #DataBreach #PaymentSecurity #CardFraud #Phishing #CyberSecurity"
+  },
+  {
+   "id": "2026-12-27-am-03",
+   "kind": "reel",
+   "category": "BREACH",
+   "slot": "2026-12-27T12:00:00",
+   "story_key": "nhg-health-singapore-crm-1-1m-2026-12",
+   "send_to": "whoever signs off your survey vendors",
+   "sources": [
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/206378/data-breach/singapore-healthcare-breach-attackers-accessed-data-of-1-1-million-people.html",
+     "date": "2026-12-25"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
+     "date": "2026-12-23"
+    }
+   ],
+   "take": "Survey and CX tools sit outside most risk reviews but hold real identifiers. I'd ask every survey vendor how session keys are issued and revoked, and what data they truly need.",
+   "reel": {
+    "series": "Breach of the Day",
+    "hook": "1.1 million people. One survey tool.",
+    "segments": [
+     {
+      "say": "One point one million people. One survey tool.",
+      "show": "Singapore's NHG Health: unauthorised access to a cloud CRM system affecting about 1.1 million people (Security Affairs, 25 Dec).",
+      "card": "1.1 million people",
+      "card_style": "alert"
+     },
+     {
+      "say": "The way in appears to be a survey vendor's service.",
+      "show": "NHG says it appears to involve an application weakness in a vendor service for customer surveys and a misused session key. Logs show access in August and September; found 22 Dec.",
+      "card": "Survey vendor + session key",
+      "card_style": "fact"
+     },
+     {
+      "say": "Names, I D numbers and chronic disease codes. Medical records were not accessed.",
+      "show": "Exposed: names, contact details, NRIC numbers, ages, chronic disease codes. Medical records, cards and banking details are in separate systems and were not accessed.",
+      "card": "IDs, not medical records",
+      "card_style": "stat"
+     },
+     {
+      "say": "The minister suggested attackers used A I tools.",
+      "show": "Health Minister Ong Ye Kung suggested an opportunistic attack using AI tools. Same week: Sompo said a survey vendor breach put up to 27.57M records at risk (SecurityWeek). My take: ask how vendor session keys are issued and revoked.",
+      "card": "Audit your survey vendors",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever signs off your survey vendors.",
+      "show": "Send this to whoever signs off your survey vendors.",
+      "card": "↗ Send this to whoever signs off your survey vendors"
+     }
+    ]
+   },
+   "x_text": "NHG Health Singapore: a cloud CRM breach hit ~1.1M people, apparently via a survey vendor service and a misused session key. NRIC numbers and chronic disease codes exposed; medical records not accessed. Minister suggests AI tools were used.\n\n#DataBreach #CyberSecurity",
+   "ig_caption": "1.1 million people. One survey tool. 🏥\n\nWhat's confirmed (Security Affairs, 25 Dec):\n→ Singapore's NHG Health found unauthorised access to an external, cloud-hosted CRM system on 22 Dec. About 1.1 million people are affected\n→ Logs show access on three occasions in August and September 2026\n→ It appears to involve an application weakness in a vendor service used for customer experience surveys, and a misused session key\n→ Exposed: names, contact details, NRIC numbers, ages and chronic disease codes. Medical records, card and bank details sit in separate systems and were not accessed\n→ Health Minister Ong Ye Kung suggested an opportunistic attack using AI tools, and said there is no evidence data was downloaded. No ransom demand\n→ Same week, Sompo said a breach at a survey vendor put up to 27.57 million records at risk (SecurityWeek, 23 Dec)\n\nMy take: Survey and CX tools sit outside most risk reviews but hold real identifiers. I'd ask every survey vendor how session keys are issued and revoked, and what data they truly need.\n\nWhat to do: list every survey and CX vendor that touches customer IDs, check how their session keys expire and are revoked, and cut the data they receive to the minimum. If you're affected, expect phishing: verify calls through official numbers and never share OTPs.\n\nSend this to whoever signs off your survey vendors 👇\n\nDoes your vendor review even cover the survey tools?\n\nSource: Security Affairs, 25 Dec 2026 (NHG/Synapxe notice); SecurityWeek, 23 Dec 2026\n\n#DataBreach #Singapore #HealthcareSecurity #ThirdPartyRisk #VendorRisk #CyberSecurity"
+  }
+ ]
+}
