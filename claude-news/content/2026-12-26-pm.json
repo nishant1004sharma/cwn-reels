@@ -1,0 +1,168 @@
+{
+ "date": "2026-12-26",
+ "run": "pm",
+ "items": [
+  {
+   "id": "2026-12-26-pm-01",
+   "kind": "reel",
+   "category": "SUPPLY CHAIN",
+   "slot": "2026-12-26T17:00:00",
+   "story_key": "CVE-2026-159651",
+   "send_to": "whoever patches your Linux servers",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+     "date": "2026-12-25"
+    }
+   ],
+   "take": "A backdoor that came in through the official package channel beats every perimeter control. I'd inventory anacron versions across every Debian and Ubuntu box today, not just servers.",
+   "reel": {
+    "series": "Patch Now in 15s",
+    "hook": "A backdoor in a Linux scheduler.",
+    "segments": [
+     {
+      "say": "A backdoor in a Linux scheduler. Running as root.",
+      "show": "Backdoor in Debian's anacron package, CVE-2026-159651. Ubuntu shipped it too (The Hacker News, 25 Dec).",
+      "card": "Backdoor in anacron",
+      "card_style": "alert"
+     },
+     {
+      "say": "Google found it while auditing Debian packages. Ubuntu shipped it too.",
+      "show": "Affected: anacron 2.3-46 through 2.3-53, including 2.3-50ubuntu1 in Ubuntu 26.10. Found by a Google researcher during a Debian package audit.",
+      "card": "2.3-46 to 2.3-53",
+      "card_style": "stat"
+     },
+     {
+      "say": "It hid inside a code change that claimed to add security checks.",
+      "show": "It came in through a December 2025 commit that claimed to add hash checks. Needs local access to trigger. Who is behind it is unknown.",
+      "card": "Hidden in a 'hash check' commit",
+      "card_style": "fact"
+     },
+     {
+      "say": "Update anacron today and check which version you run.",
+      "show": "Fixed: Debian 2.3-53.1, Ubuntu 2.3-50ubuntu1.1. My take: inventory anacron versions on every Debian and Ubuntu box, not just servers.",
+      "card": "Update anacron now",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever patches your Linux servers.",
+      "show": "Send this to whoever patches your Linux servers.",
+      "card": "↗ Send this to whoever patches your Linux servers"
+     }
+    ]
+   },
+   "x_text": "Debian anacron backdoor CVE-2026-159651: versions 2.3-46 to 2.3-53 (incl. Ubuntu 26.10) hid a local code-execution backdoor in a commit that claimed to add hash checks. Found in a Google audit. Update to 2.3-53.1 / 2.3-50ubuntu1.1.\n\n#SupplyChain #Linux",
+   "ig_caption": "A backdoor in a Linux scheduler. Running as root. 🐧\n\nWhat's confirmed (The Hacker News, 25 Dec):\n→ Debian's anacron package, versions 2.3-46 through 2.3-53, contained a hidden backdoor (CVE-2026-159651). Ubuntu 26.10 shipped it as 2.3-50ubuntu1\n→ A Google researcher found it during an audit of Debian packages\n→ It arrived in a December 2025 commit that claimed to add hash checks for anacron files\n→ It lets a local attacker run a small payload as root. What that payload does is still unknown\n→ Nobody knows who is behind it, or whether it was used. Researchers compare it to the 2024 XZ Utils backdoor\n\nMy take: A backdoor that came in through the official package channel beats every perimeter control. I'd inventory anacron versions across every Debian and Ubuntu box today, not just servers.\n\nWhat to do now:\n1. Check your anacron version on every Debian and Ubuntu machine\n2. Update: Debian 2.3-53.1 (code reverted), Ubuntu 2.3-50ubuntu1.1\n3. Treat hosts that ran 2.3-46 to 2.3-53 as needing a closer look\n\nSend this to whoever patches your Linux servers 👇\n\nHow fast could you list every package version across your Linux fleet?\n\nSource: The Hacker News, 25 Dec 2026\n\n#Linux #Debian #Ubuntu #SupplyChainSecurity #Backdoor #CyberSecurity"
+  },
+  {
+   "id": "2026-12-26-pm-02",
+   "kind": "carousel",
+   "category": "AI SECURITY",
+   "slot": "2026-12-26T20:00:00",
+   "story_key": "jfrog-hugging-face-40-repos-ai-infra-probe-2026-12",
+   "send_to": "whoever runs your ML platform",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+     "date": "2026-12-24"
+    }
+   ],
+   "take": "Model files are code until proven otherwise. I'd run anything that loads third-party models in a sandbox with no route to cloud metadata or internal ports. That one control kills most of these probes.",
+   "cover": {
+    "hook": "40+ Hugging Face repos were built to probe the systems that load AI models.",
+    "sub": "JFrog found model files that tried to grab cloud metadata and reach internal services. Indicators point to fal.ai as the target."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "What JFrog found",
+     "body": "More than 40 Hugging Face repos with malicious pickle payloads, crafted model files, malformed SafeTensors and probes aimed at cloud metadata and internal service ports, published by two linked accounts on 20 Dec."
+    },
+    {
+     "type": "stat",
+     "big": "40+",
+     "label": "Hugging Face repos used to test attacks on AI model-loading infrastructure",
+     "note": "JFrog via The Hacker News, 24 Dec"
+    },
+    {
+     "type": "point",
+     "title": "The target",
+     "body": "The repos aimed at a backend that downloads and processes LoRA models. JFrog says several indicators point to fal.ai. It cannot confirm the target was compromised, and the attackers' goals are unclear."
+    },
+    {
+     "type": "actions",
+     "title": "Harden your model loaders",
+     "items": [
+      "Load third-party models in a sandbox with no internet egress",
+      "Block cloud metadata endpoints from model-processing workers",
+      "Prefer SafeTensors; never unpickle untrusted files",
+      "Alert on outbound calls from loaders to unknown hosts"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "Model files are code until proven otherwise. I'd run anything that loads third-party models in a sandbox with no route to cloud metadata or internal ports. That one control kills most of these probes."
+    }
+   ],
+   "question": "Do the machines that load your AI models have a route to your cloud metadata service?",
+   "x_text": "Hugging Face: JFrog found 40+ repos with malicious pickle payloads and probes for cloud metadata and internal ports, aimed at AI model-loading backends. Indicators point to fal.ai; no compromise confirmed. Sandbox your model loaders.\n\n#AISecurity #CyberSecurity",
+   "ig_caption": "40+ Hugging Face repos were built to probe the systems that load AI models. 🤖\n\nWhat JFrog found (The Hacker News, 24 Dec):\n→ More than 40 repos carrying malicious pickle payloads, crafted model files and malformed SafeTensors\n→ Some collected environment and cloud-metadata data and sent it to an outside endpoint; others probed AWS/GCP metadata and internal service ports\n→ Two linked accounts published them on 20 Dec, one active since 2023\n→ The target: a backend that downloads and processes LoRA models. JFrog says indicators point to fal.ai\n→ JFrog cannot confirm the target was compromised\n\nMy take: Model files are code until proven otherwise. I'd run anything that loads third-party models in a sandbox with no route to cloud metadata or internal ports. That one control kills most of these probes.\n\nWhat to do: load third-party models in a sandbox with no egress, block cloud metadata from model workers, prefer SafeTensors over pickle, and alert on loaders calling unknown hosts.\n\nSend this to whoever runs your ML platform 👇\n\nDo the machines that load your AI models have a route to your cloud metadata service?\n\nSource: The Hacker News, 24 Dec 2026 (JFrog research)\n\n#AISecurity #HuggingFace #MLOps #SupplyChainSecurity #CloudSecurity #CyberSecurity"
+  },
+  {
+   "id": "2026-12-26-pm-03",
+   "kind": "reel",
+   "category": "ATTACK",
+   "slot": "2026-12-26T21:00:00",
+   "story_key": "coinbase-deposit-processing-bug-corporate-cash-2026-12",
+   "send_to": "whoever owns your payments logic",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+     "date": "2026-12-25"
+    }
+   ],
+   "take": "If a system can credit money, I'd want an alert for every credit without a settled deposit behind it, and a cap on how fast new balances can leave. Bugs happen; slow exits buy you time.",
+   "reel": {
+    "series": "Breach of the Day",
+    "hook": "One deposit bug. Coinbase's own cash.",
+    "segments": [
+     {
+      "say": "One deposit bug. Coinbase's own cash walked out.",
+      "show": "Coinbase: a deposit processing bug 'was exploited to take a small amount of our corporate cash' (The Hacker News, 25 Dec).",
+      "card": "Deposit bug exploited",
+      "card_style": "alert"
+     },
+     {
+      "say": "Coinbase says customer funds were not affected, and the bug is patched.",
+      "show": "Coinbase says customer funds were not affected and the bug has been patched. It is pursuing those responsible.",
+      "card": "Customer funds not affected",
+      "card_style": "fact"
+     },
+     {
+      "say": "Trackers flagged about eighty million dollars in withdrawals. Coinbase hasn't confirmed that figure.",
+      "show": "On-chain trackers flagged roughly $80M+ in withdrawals. Coinbase has not confirmed any link to them.",
+      "card": "~$80M flagged by trackers",
+      "card_style": "stat"
+     },
+     {
+      "say": "Credit money? Alert on credits with no settled deposit behind them.",
+      "show": "My take: alert on every credit without a settled deposit, and cap how fast new balances can leave.",
+      "card": "Reconcile every credit",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever owns your payments logic.",
+      "show": "Send this to whoever owns your payments logic.",
+      "card": "↗ Send this to whoever owns your payments logic"
+     }
+    ]
+   },
+   "x_text": "Coinbase says a deposit processing bug was exploited to take a small amount of its corporate cash. Customer funds not affected; bug patched. On-chain trackers flagged ~$80M in withdrawals; Coinbase hasn't confirmed a link.\n\n#Crypto #CyberSecurity",
+   "ig_caption": "One deposit bug. Coinbase's own cash walked out. 💸\n\nWhat's confirmed (The Hacker News, 25 Dec):\n→ Coinbase says a deposit processing bug 'was exploited to take a small amount of our corporate cash'\n→ It says customer funds were not affected and the bug has been patched\n→ On-chain trackers flagged roughly $80M or more in withdrawals. Coinbase has not confirmed any link to them\n→ Coinbase has not explained how the bug was used. It says it is pursuing those responsible and working to recover the funds\n\nMy take: If a system can credit money, I'd want an alert for every credit without a settled deposit behind it, and a cap on how fast new balances can leave. Bugs happen; slow exits buy you time.\n\nWhat to do if your systems move money: reconcile every credit against a settled deposit, alert on mismatches in real time, and rate-limit withdrawals from newly credited balances.\n\nSend this to whoever owns your payments logic 👇\n\nWould your systems notice a credit that had no real deposit behind it?\n\nSource: The Hacker News, 25 Dec 2026 (Coinbase statements on X)\n\n#Coinbase #Crypto #FinTechSecurity #AppSec #BusinessLogic #CyberSecurity"
+  }
+ ]
+}
