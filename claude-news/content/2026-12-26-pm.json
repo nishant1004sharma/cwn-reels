@@ -143,7 +143,7 @@
       "card_style": "fact"
      },
      {
-      "say": "Trackers flagged about eighty million dollars in withdrawals. Coinbase hasn't confirmed that figure.",
+      "say": "Trackers flagged about eighty million in withdrawals. Coinbase hasn't confirmed it.",
       "show": "On-chain trackers flagged roughly $80M+ in withdrawals. Coinbase has not confirmed any link to them.",
       "card": "~$80M flagged by trackers",
       "card_style": "stat"
