@@ -1983,6 +1983,48 @@
    "voice": "edge-tts:en-US-AndrewMultilingualNeural",
    "title": "One deposit bug. Coinbase's own cash.",
    "typefully_draft_id": null
+  },
+  {
+   "story_key": "eclypsium-infratrust-15-of-22-kev-ai-agents-2026-12",
+   "id": "2026-12-27-am-01",
+   "date": "2026-12-27",
+   "slot": "2026-12-27T08:30:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "15 of 22 exploited flaws. AI agents.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "nexi-card-data-breach-42k-transactions-2026-12",
+   "id": "2026-12-27-am-02",
+   "date": "2026-12-27",
+   "slot": "2026-12-27T10:00:00",
+   "kind": "carousel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "42,000 card transactions exposed. Some with CVVs.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "nhg-health-singapore-crm-1-1m-2026-12",
+   "id": "2026-12-27-am-03",
+   "date": "2026-12-27",
+   "slot": "2026-12-27T12:00:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "1.1 million people. One survey tool.",
+   "typefully_draft_id": null
   }
  ]
 }
