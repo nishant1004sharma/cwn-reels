@@ -1941,6 +1941,48 @@
    "voice": "edge-tts:en-US-AndrewMultilingualNeural",
    "title": "860,000 travellers. One customs site.",
    "typefully_draft_id": null
+  },
+  {
+   "story_key": "CVE-2026-159651",
+   "id": "2026-12-26-pm-01",
+   "date": "2026-12-26",
+   "slot": "2026-12-26T17:00:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "A backdoor in a Linux scheduler.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "jfrog-hugging-face-40-repos-ai-infra-probe-2026-12",
+   "id": "2026-12-26-pm-02",
+   "date": "2026-12-26",
+   "slot": "2026-12-26T20:00:00",
+   "kind": "carousel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "40+ Hugging Face repos were built to probe the systems that load AI models.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "coinbase-deposit-processing-bug-corporate-cash-2026-12",
+   "id": "2026-12-26-pm-03",
+   "date": "2026-12-26",
+   "slot": "2026-12-26T21:00:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "One deposit bug. Coinbase's own cash.",
+   "typefully_draft_id": null
   }
  ]
 }
