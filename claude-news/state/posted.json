@@ -2067,6 +2067,48 @@
    "voice": null,
    "title": "IIS2Bleed: Memory Leaks Keys",
    "typefully_draft_id": null
+  },
+  {
+   "story_key": "japan-mynaportal-300k-my-number-2026-12",
+   "id": "2026-12-28-am-01",
+   "date": "2026-12-28",
+   "slot": "2026-12-28T08:30:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "300,000 people. Half-finished forms.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "china-50-payment-firms-ai-assisted-attacks-2026-12",
+   "id": "2026-12-28-am-02",
+   "date": "2026-12-28",
+   "slot": "2026-12-28T10:00:00",
+   "kind": "carousel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "50+ payment firms hit in one week. Reportedly AI-assisted.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "vodafone-uk-breach-under-25k-bank-details-2026-12",
+   "id": "2026-12-28-am-03",
+   "date": "2026-12-28",
+   "slot": "2026-12-28T12:00:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "Bank account numbers. Sort codes. Vodafone.",
+   "typefully_draft_id": null
   }
  ]
 }
