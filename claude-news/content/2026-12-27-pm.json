@@ -1,0 +1,178 @@
+{
+ "date": "2026-12-27",
+ "run": "pm",
+ "items": [
+  {
+   "id": "2026-12-27-pm-01",
+   "kind": "reel",
+   "category": "AGENTIC AI",
+   "slot": "2026-12-27T17:00:00",
+   "story_key": "claude-saved-logins-beta-prompt-injection-2026-12",
+   "send_to": "whoever gave an AI their passwords",
+   "sources": [
+    {
+     "name": "TNW",
+     "url": "https://thenextweb.com/news/claude-saved-logins-passwords-sign-in-anthropic",
+     "date": "2026-12-25"
+    },
+    {
+     "name": "Digital Trends",
+     "url": "https://digitaltrends.com/computing/claude-can-now-remember-your-website-passwords-and-log-in-for-you-but-theres-a-catch",
+     "date": "2026-12-22"
+    }
+   ],
+   "take": "Saved logins are delegated access, so treat them like a service account: least privilege, Ask every time on, and nothing that can spend money or send messages on autopilot.",
+   "reel": {
+    "series": "Myth vs Reality",
+    "hook": "Your AI can now sign in as you.",
+    "segments": [
+     {
+      "say": "Your A I can now sign in as you.",
+      "show": "Anthropic's Claude 'saved logins' beta: Claude signs in to websites for you. US Pro, Max and Ultra users (TNW, 25 Dec; Digital Trends, 22 Dec).",
+      "card": "Your AI signs in as you",
+      "card_style": "alert"
+     },
+     {
+      "say": "Myth: it's safe because Claude never sees the password.",
+      "show": "Anthropic says it hides password fields from Claude. But once signed in, Claude can see and act on the site.",
+      "card": "Myth: no password seen, no risk",
+      "card_style": "fact"
+     },
+     {
+      "say": "Reality: on Always allow, it signs in alone. Hidden instructions could still steer it.",
+      "show": "'Always allow' skips approval each time and Anthropic holds the key. Per TNW, Anthropic says its safeguards lower the prompt-injection risk but don't remove it.",
+      "card": "Reality: prompt injection",
+      "card_style": "stat"
+     },
+     {
+      "say": "Keep Ask every time. No purchases or messages on autopilot.",
+      "show": "My take: treat saved logins like a service account. Keep 'Ask every time' (the default, passkey approval) and don't schedule tasks that buy, message or open sensitive files.",
+      "card": "Keep 'Ask every time'",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever gave an A I their passwords.",
+      "show": "Send this to whoever gave an AI their passwords.",
+      "card": "↗ Send this to whoever gave an AI their passwords"
+     }
+    ]
+   },
+   "x_text": "Claude saved logins (beta): Anthropic's assistant can now sign in to sites for US Pro/Max/Ultra users. Default asks each time via passkey; 'Always allow' doesn't. Anthropic says prompt-injection risk is lowered, not removed.\n\n#AISecurity #CyberSecurity",
+   "ig_caption": "Your AI can now sign in as you. 🔑\n\nWhat's confirmed (TNW, 25 Dec; Digital Trends, 22 Dec):\n→ Anthropic launched a 'saved logins' beta: Claude stores your website passwords and signs in for you. It's rolling out to US Pro, Max and Ultra users\n→ Default mode, 'Ask every time': you approve each sign-in with a passkey, and Anthropic says it doesn't hold that key\n→ 'Always allow': Claude signs in without asking, Anthropic holds the key, and scheduled tasks need approval only on first use\n→ Anthropic says it hides password fields from Claude and doesn't train on saved passwords. Saved passwords expire after 90 days\n→ Per TNW, Anthropic says its safeguards lower but don't remove the risk that Claude acts on hidden instructions (prompt injection) before you notice\n\nMy take: Saved logins are delegated access, so treat them like a service account: least privilege, Ask every time on, and nothing that can spend money or send messages on autopilot.\n\nWhat to do: keep 'Ask every time', start with low-risk tasks, and don't schedule anything that makes purchases, sends messages or opens sensitive files (Anthropic's own advice, per TNW).\n\nSend this to whoever gave an AI their passwords 👇\n\nWould you let an AI agent sign in to your work accounts without asking you first?\n\nSource: TNW, 25 Dec 2026; Digital Trends, 22 Dec 2026\n\n#AISecurity #AIAgents #PromptInjection #Claude #PasswordSecurity #CyberSecurity"
+  },
+  {
+   "id": "2026-12-27-pm-02",
+   "kind": "carousel",
+   "category": "BREACH",
+   "slot": "2026-12-27T20:00:00",
+   "x": true,
+   "story_key": "hellofresh-ai-powered-breach-all-brands-2026-12",
+   "send_to": "whoever handles your customer comms",
+   "sources": [
+    {
+     "name": "Global News",
+     "url": "https://globalnews.ca/news/12205710/hellofresh-ai-security-incident-customer-info/",
+     "date": "2026-12-24"
+    },
+    {
+     "name": "The Korea Times (Yonhap)",
+     "url": "https://www.koreatimes.co.kr/economy/20261225/data-of-860000-people-may-have-been-exposed-in-ai-assisted-hack-of-s-korea-customs-declaration-site",
+     "date": "2026-12-25"
+    },
+    {
+     "name": "Spectrum News",
+     "url": "https://spectrumlocalnews.com/orlando/news/2026/12/25/orlando-health-confirms-it-defended-against-cyberattack",
+     "date": "2026-12-24"
+    }
+   ],
+   "take": "'AI-powered' tells me speed, not method. I'd want to know which control failed, and I'd warn customers now: phishing that quotes a real order and address is the obvious next wave.",
+   "cover": {
+    "hook": "HelloFresh says attackers used AI to reach customer data. Across all its brands.",
+    "sub": "Found 21 Dec. Names, emails, phone numbers and addresses may be exposed. HelloFresh says full payment details and passwords were not."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "What HelloFresh says",
+     "body": "Unauthorized actors \"used AI powered methods to gain access to some customer information across all brands.\" It found the incident on 21 Dec and is investigating with outside experts. It hasn't said how many customers, or how AI was used."
+    },
+    {
+     "type": "stat",
+     "big": "21 Dec",
+     "label": "the day HelloFresh became aware of the incident",
+     "note": "Global News, 24 Dec"
+    },
+    {
+     "type": "point",
+     "title": "What may be exposed",
+     "body": "First and last names, email addresses, phone numbers, mailing and billing addresses, and order information. HelloFresh says full payment details and passwords were not exposed, and operations are unaffected."
+    },
+    {
+     "type": "point",
+     "title": "Not the only one this week",
+     "body": "Korea Customs says an attack involving AI may have exposed data of about 860,000 travellers. Orlando Health says it is defending systems against Artex, an AI-enabled hacking tool."
+    },
+    {
+     "type": "actions",
+     "title": "Do this week",
+     "items": [
+      "Warn customers: expect phishing that quotes real orders",
+      "Never ask for passwords or card details by email or text",
+      "Alert on bulk reads of customer data",
+      "Measure your time from alert to containment"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "'AI-powered' tells me speed, not method. I'd want to know which control failed, and I'd warn customers now: phishing that quotes a real order and address is the obvious next wave."
+    }
+   ],
+   "question": "When a company says 'AI-powered attack', what detail do you want from them first?",
+   "x_text": "HelloFresh says attackers \"used AI powered methods\" to access customer data across all brands. Found 21 Dec: names, emails, phones, addresses, orders. Full payment details and passwords not exposed 🧵\n\n#DataBreach #CyberSecurity",
+   "ig_caption": "HelloFresh says attackers used AI to reach customer data. Across all its brands. 📦\n\nWhat's confirmed (Global News, 24 Dec):\n→ HelloFresh says unauthorized actors \"used AI powered methods to gain access to some customer information across all brands\"\n→ It became aware of the incident on 21 Dec, secured its systems and is investigating with cybersecurity experts\n→ Data that may be exposed: names, email addresses, phone numbers, mailing and billing addresses, order information\n→ It says full payment details and passwords were not exposed, and business operations are unaffected\n→ It hasn't said how many customers were affected, or how AI was used\n→ Same week: Korea Customs (about 860,000 travellers) and Orlando Health (the Artex AI hacking tool) also named AI in their incidents\n\nMy take: 'AI-powered' tells me speed, not method. I'd want to know which control failed, and I'd warn customers now: phishing that quotes a real order and address is the obvious next wave.\n\nWhat to do: warn customers about phishing that quotes real orders, never ask for passwords or card details by email or text, alert on bulk reads of customer data, and measure how long you take from alert to containment.\n\nSend this to whoever handles your customer comms 👇\n\nWhen a company says 'AI-powered attack', what detail do you want from them first?\n\nSource: Global News, 24 Dec 2026; Korea Times (Yonhap), 25 Dec; Spectrum News, 24 Dec\n\n#DataBreach #HelloFresh #AISecurity #Phishing #IncidentResponse #CyberSecurity",
+   "x_thread": [
+    "HelloFresh says attackers \"used AI powered methods\" to access customer data across all brands. Found 21 Dec: names, emails, phones, addresses, orders. Full payment details and passwords not exposed 🧵\n\n#DataBreach #CyberSecurity",
+    "1/ What HelloFresh says: it became aware on 21 Dec, secured systems and is investigating with outside experts. It hasn't said how many customers were hit or how AI was used. Operations are unaffected. (Global News, 24 Dec)",
+    "2/ Same week: Korea Customs says unusual access on 22 Dec to its traveller declaration site, in an attack involving AI, may have exposed ~860,000 people's names, birth dates and first 3 passport digits. (Yonhap, 25 Dec)",
+    "3/ Orlando Health took systems offline and says it is \"actively defending select systems against Artex, an AI-enabled hacking tool.\" Patients lost access to records; MyChart came back in a limited way. (Spectrum News, 24 Dec)",
+    "4/ The pattern: victims now name AI in the first statement but share little on how it was used. \"AI-powered\" tells you the attack moved fast. It doesn't tell you which control failed.",
+    "5/ Do this week: warn customers about phishing that quotes real orders; never ask for passwords or card details by email or text; alert on bulk reads of customer data; measure your time from alert to containment.",
+    "6/ When a company says \"AI-powered attack\", what detail do you want from them first?\n\nSources: Global News (24 Dec), The Korea Times/Yonhap (25 Dec), Spectrum News (24 Dec)."
+   ]
+  },
+  {
+   "id": "2026-12-27-pm-03",
+   "kind": "diagram",
+   "category": "ZERO-DAY",
+   "slot": "2026-12-27T21:00:00",
+   "story_key": "CVE-2026-145705",
+   "send_to": "whoever runs your IIS servers",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited",
+     "date": "2026-12-17"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability",
+     "date": "2026-12-17"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/iis2bleed-windows-flaw-lets-hackers-steal-aspnet-keys-achieve-rce",
+     "date": "2026-12-09"
+    }
+   ],
+   "take": "Patching IIS2Bleed closes the leak, it doesn't un-leak anything. On any IIS server that served HTTP/2 or HTTP/3 before 8 Dec, I'd rotate the machineKeys and hunt, not just patch.",
+   "x_text": "IIS2Bleed CVE-2026-145705 (CVSS 7.5): Windows HTTP.sys flaw leaks server memory over HTTP/2/3, incl. ASP.NET machineKeys. Microsoft confirmed exploitation 16 Dec; CISA KEV. Patch, then rotate keys: patching doesn't undo a leak.\n\n#ZeroDay #CyberSecurity",
+   "ig_caption": "IIS2Bleed: how a memory leak hands over your server's keys 🔓\n\nStep by step (BleepingComputer, 9 and 17 Dec; SecurityWeek):\n→ Normal: a visitor asks for part of a file over HTTP/2 or HTTP/3. HTTP.sys, the Windows web driver under IIS, returns just that part\n→ Unpatched: CVE-2026-145705 (CVSS 7.5). A crafted request with no login makes HTTP.sys read past the end of the file, and server memory leaks out\n→ That memory can include web.config and the ASP.NET machineKey. BleepingComputer says a stolen key is the route to running code on IIS\n→ Microsoft fixed it on 8 Dec and on 16 Dec said it has \"reliable evidence of exploitation\". CISA added it to KEV the same day\n→ BleepingComputer: patching does not invalidate machineKeys that were already stolen\n\nMy take: Patching IIS2Bleed closes the leak, it doesn't un-leak anything. On any IIS server that served HTTP/2 or HTTP/3 before 8 Dec, I'd rotate the machineKeys and hunt, not just patch.\n\nDefences: install the December 2026 Windows updates. Can't yet? Disable HTTP/2 and HTTP/3 in HTTP.sys as a stopgap (apps that need them may break). Rotate machineKeys and web.config secrets on servers exposed before patching (Exchange: Microsoft's Reset-ExchangeAspNetKeys.ps1). Hunt for web shells and odd processes under IIS workers.\n\nSend this to whoever runs your IIS servers 👇\n\nAfter patching a key-leaking bug, do you rotate the keys too, or stop at the patch?\n\nSource: BleepingComputer, 9 and 17 Dec 2026; SecurityWeek, Dec 2026\n\n#ZeroDay #IIS #Windows #PatchNow #CISAKEV #CyberSecurity",
+   "diagram": {
+    "title": "IIS2Bleed: Memory Leaks Keys",
+    "html": "claude-news/diagrams/2026-12-27-pm-03.html",
+    "seconds": 8
+   }
+  }
+ ]
+}
