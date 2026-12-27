@@ -1,0 +1,171 @@
+{
+ "date": "2026-12-28",
+ "run": "am",
+ "items": [
+  {
+   "id": "2026-12-28-am-01",
+   "kind": "reel",
+   "category": "BREACH",
+   "slot": "2026-12-28T08:30:00",
+   "story_key": "japan-mynaportal-300k-my-number-2026-12",
+   "send_to": "whoever owns your saved-draft data",
+   "sources": [
+    {
+     "name": "Nippon.com (Jiji Press)",
+     "url": "https://nippon.com/en/articles/-/59548",
+     "date": "2026-12-25"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+     "date": "2026-12-27"
+    }
+   ],
+   "take": "Half-finished forms are the data nobody owns. I'd check how long our saved drafts keep ID and bank numbers, and delete anything abandoned after a few days.",
+   "reel": {
+    "series": "Breach of the Day",
+    "hook": "300,000 people. Half-finished forms.",
+    "segments": [
+     {
+      "say": "Three hundred thousand people. Their half-finished forms.",
+      "show": "Japan's Mynaportal, the government's My Number portal: data of about 300,000 people may have been compromised through unauthorized access (Jiji Press via Nippon.com, 25 Dec).",
+      "card": "300,000 people",
+      "card_style": "stat"
+     },
+     {
+      "say": "Japan's government services portal was accessed without authorization.",
+      "show": "Data from incomplete applications filed with local governments is believed to have been breached. Some services have been suspended since the previous Saturday.",
+      "card": "Unauthorized access",
+      "card_style": "alert"
+     },
+     {
+      "say": "Nine thousand national I D numbers. Eleven thousand bank account numbers.",
+      "show": "My Numbers of 9,000 people, bank account numbers of 11,000, names and addresses of 300,000. No secondary damage confirmed. My take: delete abandoned drafts that hold ID or bank numbers.",
+      "card": "Purge abandoned drafts",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever owns your saved draft data.",
+      "show": "Send this to whoever owns your saved-draft data.",
+      "card": "↗ Send this to whoever owns your saved-draft data"
+     }
+    ]
+   },
+   "x_text": "Japan's Mynaportal (My Number portal): unauthorized access may have exposed data of ~300,000 people, incl. 9,000 My Numbers and 11,000 bank account numbers, believed to be from incomplete applications.\n\n#DataBreach #CyberSecurity",
+   "ig_caption": "300,000 people. Their half-finished forms. 🇯🇵\n\nWhat's confirmed (Jiji Press via Nippon.com, 25 Dec; TechCrunch, 27 Dec):\n→ Japan's Mynaportal, the online portal for government services, was accessed without authorization\n→ Data of about 300,000 people may have been compromised: names and addresses\n→ My Numbers (national ID numbers) of 9,000 people and bank account numbers of 11,000\n→ The data is believed to come from incomplete applications filed with local governments\n→ Some services have been suspended. No secondary damage has been confirmed. Digital minister Toshiharu Furukawa: \"We take the incident very seriously\"\n\nMy take: Half-finished forms are the data nobody owns. I'd check how long our saved drafts keep ID and bank numbers, and delete anything abandoned after a few days.\n\nWhat to do: find every place your apps save partial applications, set a short retention period for drafts holding ID or bank numbers, and make sure drafts get the same access controls and logging as submitted records.\n\nSend this to whoever owns your saved-draft data 👇\n\nDoes anyone in your organisation know how long abandoned form drafts are kept?\n\nSource: Jiji Press via Nippon.com, 25 Dec 2026; TechCrunch, 27 Dec 2026\n\n#Mynaportal #MyNumber #DataBreach #Japan #DataRetention #CyberSecurity"
+  },
+  {
+   "id": "2026-12-28-am-02",
+   "kind": "carousel",
+   "category": "AI THREAT",
+   "slot": "2026-12-28T10:00:00",
+   "story_key": "china-50-payment-firms-ai-assisted-attacks-2026-12",
+   "send_to": "whoever approves your bank payment links",
+   "sources": [
+    {
+     "name": "TechCrunch (citing Caixin)",
+     "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+     "date": "2026-12-27"
+    }
+   ],
+   "take": "When an ERP can send payments straight to the bank, a compromised ERP is a compromised bank account. I'd put an out-of-band approval on new payees and unusual amounts before anything else.",
+   "cover": {
+    "hook": "50+ payment firms hit in one week. Reportedly AI-assisted.",
+    "sub": "China, Christmas week. Attackers are believed to have used systems linked directly to banks to start payments."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "What's reported",
+     "body": "More than 50 third-party payment firms in China were reportedly hit by AI-assisted cyberattacks during Christmas week, per Caixin (via TechCrunch, 27 Dec). At least one business lost hundreds of thousands of dollars."
+    },
+    {
+     "type": "point",
+     "title": "The way money moved",
+     "body": "Many affected firms used ERP software from Kingdee and Yonyou, plus services linking corporate systems directly to banks. Attackers are believed to have compromised internal business systems and used those bank links to start unauthorized transactions."
+    },
+    {
+     "type": "stat",
+     "big": "50+",
+     "label": "payment firms reportedly hit in one week",
+     "note": "Caixin via TechCrunch, 27 Dec"
+    },
+    {
+     "type": "point",
+     "title": "What isn't known",
+     "body": "It's unclear whether software vulnerabilities played a role or which AI tools were used. TechCrunch says it's the first reported case in China since a late-September rise in AI-linked attacks on financial systems worldwide."
+    },
+    {
+     "type": "actions",
+     "title": "What to do",
+     "items": [
+      "List every system that can send payment instructions to your bank",
+      "Require out-of-band approval for new payees and unusual amounts",
+      "Alert on payments started outside business hours or normal workflows",
+      "Treat ERP admin accounts as privileged: MFA and tight logging"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "When an ERP can send payments straight to the bank, a compromised ERP is a compromised bank account. I'd put an out-of-band approval on new payees and unusual amounts before anything else."
+    }
+   ],
+   "question": "Could your ERP start a bank payment today without a second human approving it?",
+   "x_text": "China: 50+ third-party payment firms reportedly hit by AI-assisted attacks over Christmas week (Caixin via TechCrunch). Attackers believed to have used ERP-to-bank links (Kingdee, Yonyou users) to start payments.\n\n#AISecurity #CyberSecurity",
+   "ig_caption": "50+ payment firms hit in one week. Reportedly AI-assisted. 🏦\n\nWhat's reported (Caixin via TechCrunch, 27 Dec):\n→ More than 50 third-party payment firms in China were reportedly hit by AI-assisted cyberattacks during Christmas week\n→ At least one business lost hundreds of thousands of dollars\n→ Many affected firms used ERP software from Kingdee and Yonyou, plus services that link corporate systems directly to banks\n→ Attackers are believed to have compromised internal business systems and used those bank links to start unauthorized transactions\n→ Still unclear: whether software flaws played a role, and which AI tools were used\n\nMy take: When an ERP can send payments straight to the bank, a compromised ERP is a compromised bank account. I'd put an out-of-band approval on new payees and unusual amounts before anything else.\n\nWhat to do:\n1. List every system that can send payment instructions to your bank\n2. Require out-of-band approval for new payees and unusual amounts\n3. Alert on payments started outside normal workflows\n4. Treat ERP admin accounts as privileged: MFA and tight logging\n\nSend this to whoever approves your bank payment links 👇\n\nCould your ERP start a bank payment today without a second human approving it?\n\nSource: TechCrunch, 27 Dec 2026 (citing Caixin)\n\n#AISecurity #AIThreats #PaymentSecurity #ERP #FinancialFraud #CyberSecurity"
+  },
+  {
+   "id": "2026-12-28-am-03",
+   "kind": "reel",
+   "category": "BREACH",
+   "slot": "2026-12-28T12:00:00",
+   "story_key": "vodafone-uk-breach-under-25k-bank-details-2026-12",
+   "send_to": "whoever handles your bank-detail changes",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+     "date": "2026-12-27"
+    },
+    {
+     "name": "Press Association via Yahoo News UK",
+     "url": "https://uk.news.yahoo.com/vodafone-cyber-attack-confirmed-25-153325635.html",
+     "date": "2026-12-27"
+    }
+   ],
+   "take": "Sort codes plus purchase history make very convincing scam calls. I'd warn customers and staff now that Vodafone, or their bank, won't call asking to move money or confirm details.",
+   "reel": {
+    "series": "Breach of the Day",
+    "hook": "Bank account numbers. Sort codes. Vodafone.",
+    "segments": [
+     {
+      "say": "Bank account numbers. Sort codes. Fewer than twenty-five thousand customers.",
+      "show": "Vodafone told BleepingComputer fewer than 25,000 UK customers were affected; the data varies by customer (27 Dec).",
+      "card": "< 25,000 customers",
+      "card_style": "stat"
+     },
+     {
+      "say": "Vodafone found unauthorized access on twenty-second December and took systems offline.",
+      "show": "Vodafone: \"On 22 December, we identified unauthorised access to limited parts of our digital environment and immediately took the affected systems offline.\" Customers emailed on 27 Dec.",
+      "card": "Found 22 Dec",
+      "card_style": "alert"
+     },
+     {
+      "say": "A customer notice lists partial card details and recent device purchases. Expect scam calls.",
+      "show": "Per a customer notice seen by BleepingComputer: contact details, partial card details, bank account numbers and sort codes, recent device purchases. Not PINs or banking logins. My take: warn people about scam calls now.",
+      "card": "Expect scam calls",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever handles your bank detail changes.",
+      "show": "Send this to whoever handles your bank-detail changes.",
+      "card": "↗ Send this to whoever handles your bank-detail changes"
+     }
+    ]
+   },
+   "x_text": "Vodafone UK breach: fewer than 25,000 customers affected. Unauthorised access found 22 Dec. A customer notice lists bank account numbers, sort codes and partial card details, not PINs or banking logins. Expect scam calls.\n\n#DataBreach #CyberSecurity",
+   "ig_caption": "Bank account numbers. Sort codes. Vodafone. 📱\n\nWhat's confirmed (BleepingComputer; Press Association, 27 Dec):\n→ Vodafone identified unauthorised access to \"limited parts of our digital environment\" on 22 Dec and took the affected systems offline\n→ Fewer than 25,000 UK customers are affected, and the data varies by customer\n→ A customer notice seen by BleepingComputer lists contact details, partial card details, bank account numbers and sort codes, and recent device purchases\n→ The notice says PINs, online banking logins and passwords were not included\n→ Customers were emailed on 27 Dec. Vodafone hasn't said how the attackers got in\n\nMy take: Sort codes plus purchase history make very convincing scam calls. I'd warn customers and staff now that Vodafone, or their bank, won't call asking to move money or confirm details.\n\nWhat to do: if you're a Vodafone UK customer, check your email for a notice, watch bank statements, and hang up on any call about this breach that asks you to move money or confirm details. Call back on a number you already trust.\n\nSend this to whoever handles your bank-detail changes 👇\n\nWould your finance team spot a caller who already knows your sort code and last phone purchase?\n\nSource: BleepingComputer, 27 Dec 2026; Press Association via Yahoo News UK, 27 Dec 2026\n\n#Vodafone #DataBreach #UKCyber #ScamCalls #Fraud #CyberSecurity"
+  }
+ ]
+}
