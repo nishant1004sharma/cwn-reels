@@ -2151,6 +2151,48 @@
    "voice": null,
    "title": "Dirty Wrap: Read-Only to Root",
    "typefully_draft_id": null
+  },
+  {
+   "story_key": "springer-nature-christmas-eve-cyberattack-2026-12",
+   "id": "2026-12-29-am-01",
+   "date": "2026-12-29",
+   "slot": "2026-12-29T08:30:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "Christmas Eve. Nature went dark.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "mistral-vibe-sandbox-breach-rotate-secrets-2026-12",
+   "id": "2026-12-29-am-02",
+   "date": "2026-12-29",
+   "slot": "2026-12-29T10:00:00",
+   "kind": "carousel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "Mistral's AI agent sandboxes were breached in November. Users were told on 24 Dec.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "halopsa-halo2shell-2026-12",
+   "id": "2026-12-29-am-03",
+   "date": "2026-12-29",
+   "slot": "2026-12-29T12:00:00",
+   "kind": "diagram",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "HaloPSA Zero-Day: No Login",
+   "typefully_draft_id": null
   }
  ]
 }
