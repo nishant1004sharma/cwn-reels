@@ -2109,6 +2109,48 @@
    "voice": "edge-tts:en-US-AndrewMultilingualNeural",
    "title": "Bank account numbers. Sort codes. Vodafone.",
    "typefully_draft_id": null
+  },
+  {
+   "story_key": "blackboard-lms-global-offline-unauthorized-access-2026-12",
+   "id": "2026-12-28-pm-01",
+   "date": "2026-12-28",
+   "slot": "2026-12-28T17:00:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "35 hours offline. Worldwide.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "gemini-carbon-neon-cryptanalysis-safeguards-2026-12",
+   "id": "2026-12-28-pm-02",
+   "date": "2026-12-28",
+   "slot": "2026-12-28T20:00:00",
+   "kind": "carousel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "Google now blocks Gemini from helping break encryption.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "CVE-2026-145930",
+   "id": "2026-12-28-pm-03",
+   "date": "2026-12-28",
+   "slot": "2026-12-28T21:00:00",
+   "kind": "diagram",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "Dirty Wrap: Read-Only to Root",
+   "typefully_draft_id": null
   }
  ]
 }
