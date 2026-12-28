@@ -1,0 +1,168 @@
+{
+ "date": "2026-12-28",
+ "run": "pm",
+ "items": [
+  {
+   "id": "2026-12-28-pm-01",
+   "kind": "reel",
+   "category": "BREACH",
+   "slot": "2026-12-28T17:00:00",
+   "story_key": "blackboard-lms-global-offline-unauthorized-access-2026-12",
+   "send_to": "whoever runs your campus IT",
+   "sources": [
+    {
+     "name": "Blackboard status page",
+     "url": "https://status.blackboard.com/",
+     "date": "2026-12-27"
+    },
+    {
+     "name": "Neowin",
+     "url": "https://www.neowin.net/news/blackboard-confirms-security-breach-after-global-shutdown-expects-to-restore-services-soon/",
+     "date": "2026-12-28"
+    },
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/26/blackboard-takes-its-learning-platform-offline-worldwide-over-security-incident-cutting-off-universities/",
+     "date": "2026-12-26"
+    }
+   ],
+   "take": "A 35-hour shutdown is what containing it properly costs. I'd check the SSO and SAML settings of every SaaS like this, and warn staff now: the phishing usually follows the outage.",
+   "reel": {
+    "series": "Breach of the Day",
+    "hook": "35 hours offline. Worldwide.",
+    "segments": [
+     {
+      "say": "Thirty-five hours offline. Worldwide.",
+      "show": "Blackboard LMS, used by schools and universities, was offline globally for about 35 hours (Blackboard status page, 27 Dec).",
+      "card": "~35 hours offline",
+      "card_style": "stat"
+     },
+     {
+      "say": "Blackboard pulled its learning platform everywhere on December twenty-sixth, after a security incident.",
+      "show": "Taken offline as a precaution at 04:47 EST on 26 Dec. Belgian universities built stand-in sites days before exams.",
+      "card": "Global shutdown",
+      "card_style": "alert"
+     },
+     {
+      "say": "It confirmed unauthorized access. It hasn't said if any data was taken.",
+      "show": "Blackboard says an 'isolated subset' of customers was directly affected. No word yet on who, how, or whether data was stolen. Restoration began 27 Dec, over 24-36 hours.",
+      "card": "Data theft: not disclosed",
+      "card_style": "fact"
+     },
+     {
+      "say": "Expect fake Blackboard emails next. Turn on M F A.",
+      "show": "My take: warn staff and students now, and check SSO/SAML settings: some customers must change configuration before access returns.",
+      "card": "Expect fake Blackboard emails",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever runs your campus I T.",
+      "show": "Send this to whoever runs your campus IT.",
+      "card": "↗ Send this to whoever runs your campus IT"
+     }
+    ]
+   },
+   "x_text": "Blackboard LMS went offline worldwide for ~35 hours after a security incident. Blackboard confirmed unauthorized access, says an \"isolated subset\" of customers was directly affected, and hasn't said whether data was taken.\n\n#DataBreach #CyberSecurity",
+   "ig_caption": "35 hours offline. Worldwide. 🎓\n\nWhat's confirmed (Blackboard status page, 26-27 Dec; Neowin, 28 Dec):\n→ Blackboard took its LMS offline globally at 04:47 EST on 26 Dec \"as a precaution\" after a security incident\n→ On 27 Dec it confirmed unauthorized access and said the LMS had been offline for about 35 hours\n→ It says the directly affected customers are \"an isolated subset\", and it is contacting them directly\n→ It has not said who was behind it, how they got in, or whether any data was taken\n→ Restoration began on 27 Dec (test environments first, then production) and should take 24-36 hours. Some customers must change their configuration, including SAML settings, before access returns\n→ In Belgium, KU Leuven and the University of Antwerp set up stand-in environments ahead of January exams\n\nMy take: A 35-hour shutdown is what containing it properly costs. I'd check the SSO and SAML settings of every SaaS like this, and warn staff now: the phishing usually follows the outage.\n\nWhat to do: warn users about fake 'Blackboard' emails asking for passwords or personal details, turn on MFA where it's supported, and check your SSO/SAML setup against Blackboard's notice.\n\nSend this to whoever runs your campus IT 👇\n\nIf your main SaaS platform went dark for 35 hours in exam season, what's your fallback?\n\nSource: Blackboard status page, 26-27 Dec 2026; Neowin, 28 Dec 2026; DataBreaches.net, 26 Dec 2026\n\n#Blackboard #DataBreach #EdTech #HigherEd #IncidentResponse #CyberSecurity"
+  },
+  {
+   "id": "2026-12-28-pm-02",
+   "kind": "carousel",
+   "category": "AI SECURITY",
+   "slot": "2026-12-28T20:00:00",
+   "story_key": "gemini-carbon-neon-cryptanalysis-safeguards-2026-12",
+   "send_to": "whoever owns your encryption roadmap",
+   "sources": [
+    {
+     "name": "9to5Google",
+     "url": "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/",
+     "date": "2026-12-27"
+    }
+   ],
+   "take": "Model guardrails buy time, they don't fix maths. I'd read this as a deadline: find where we rely on RSA and elliptic-curve keys and start the post-quantum plan now.",
+   "cover": {
+    "hook": "Google now blocks Gemini from helping break encryption.",
+    "sub": "New safeguards on Gemini Carbon and Neon (27 Dec). Defensive crypto work and teaching stay allowed."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "What's blocked",
+     "body": "Using Gemini to break widely used cryptographic schemes, or to weaken the hardness assumptions they rely on. Google is also making its Prohibited Use Policy say this explicitly."
+    },
+    {
+     "type": "point",
+     "title": "What's still allowed",
+     "body": "Porting code to post-quantum cryptography, using crypto libraries, security reviews, hardening systems, textbook study of cryptanalysis, and checking mathematical proofs."
+    },
+    {
+     "type": "point",
+     "title": "Why now",
+     "body": "Google says AI \"is rapidly accelerating the risk of breaking widely used cryptography.\" It expects the guardrails to hit a limited number of very specific requests, and admits some unnecessary refusals."
+    },
+    {
+     "type": "stat",
+     "big": "Early Dec",
+     "label": "NSA, CISA and the National Cyber Director urged faster migration to post-quantum encryption",
+     "note": "9to5Google, 27 Dec"
+    },
+    {
+     "type": "actions",
+     "title": "Do this quarter",
+     "items": [
+      "List where you rely on RSA and elliptic-curve keys",
+      "Start with long-lived data and keys",
+      "Ask key vendors for their post-quantum plan",
+      "Don't count AI refusals as a crypto control"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "Model guardrails buy time, they don't fix maths. I'd read this as a deadline: find where we rely on RSA and elliptic-curve keys and start the post-quantum plan now."
+    }
+   ],
+   "question": "Has your team started a post-quantum inventory, or is it still 'next year'?",
+   "x_text": "Google Gemini Carbon and Neon now have safeguards against helping break widely used cryptography. Google says AI \"is rapidly accelerating the risk.\" Post-quantum migration just got a louder deadline.\n\n#AISecurity #CyberSecurity",
+   "ig_caption": "Google now blocks Gemini from helping break encryption. 🔐\n\nWhat's confirmed (9to5Google, 27 Dec):\n→ Google DeepMind is rolling out safeguards on Gemini Carbon and Neon to stop them being used to break widely used cryptographic schemes or weaken the assumptions they rely on\n→ It's also making its Generative AI Prohibited Use Policy say explicitly that using its models to reduce the security of widely used cryptography is banned\n→ Still allowed: porting code to post-quantum crypto, security reviews, hardening systems, studying cryptanalysis, checking proofs\n→ Google says AI \"is rapidly accelerating the risk of breaking widely used cryptography\" and expects the guardrails to affect a limited number of very specific requests\n→ Context: in early December, NSA, CISA and the Office of the National Cyber Director urged faster migration to post-quantum encryption\n\nMy take: Model guardrails buy time, they don't fix maths. I'd read this as a deadline: find where we rely on RSA and elliptic-curve keys and start the post-quantum plan now.\n\nWhat to do: inventory where you use RSA and elliptic-curve crypto, start with long-lived data and keys, and ask your key vendors for their post-quantum plans.\n\nSend this to whoever owns your encryption roadmap 👇\n\nHas your team started a post-quantum inventory, or is it still 'next year'?\n\nSource: 9to5Google, 27 Dec 2026\n\n#AISecurity #PostQuantum #Cryptography #Gemini #PQC #CyberSecurity"
+  },
+  {
+   "id": "2026-12-28-pm-03",
+   "kind": "diagram",
+   "category": "PATCH NOW",
+   "slot": "2026-12-28T21:00:00",
+   "story_key": "CVE-2026-145930",
+   "send_to": "whoever patches your Linux servers",
+   "sources": [
+    {
+     "name": "Security Boulevard (Viakoo), citing CERT Polska",
+     "url": "https://securityboulevard.com/2026/12/daily-ot-security-news-december-27-2026/",
+     "date": "2026-12-27"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+     "date": "2026-12-16"
+    },
+    {
+     "name": "TuxCare",
+     "url": "https://tuxcare.com/blog/dirty-wrap-cve/",
+     "date": "2026-12-22"
+    },
+    {
+     "name": "Phoenix Security",
+     "url": "https://phoenix.security/dirty-wrap-cve-2026-145930-linux-ktls-root/",
+     "date": "2026-12-17"
+    }
+   ],
+   "take": "Local-only bugs get pushed down the list, but shared hosts and container nodes are full of local users. I'd patch those first. A clean disk checksum doesn't prove this wasn't used.",
+   "x_text": "Dirty Wrap CVE-2026-145930 (CVSS 7.8): Linux kernel TLS flaw lets a local user get root by changing the in-memory copy of a read-only file. CERT Polska reports active exploitation. Fixed kernels out; patch and reboot.\n\n#Linux #CyberSecurity",
+   "ig_caption": "Dirty Wrap: from a file you can only read to root 🐧\n\nStep by step (The Hacker News, 16 Dec; TuxCare, 22 Dec; CERT Polska via Viakoo/Security Boulevard, 27 Dec):\n→ Normal: an ordinary user can read a system program, but the kernel never lets them change it\n→ Unpatched: CVE-2026-145930 (CVSS 7.8), a bug in Linux kernel TLS (kTLS), lets a local user overwrite the kernel's in-memory copy of a read-only file\n→ Change the cached copy of a program that runs as root, and the next run hands over root. The file on disk is untouched, so disk checksums miss it\n→ The researcher reports host root from a default Docker container where the host has the tls module loaded. Vendors haven't confirmed that part\n→ A public exploit came out with the disclosure on 16 Dec. CERT Polska reported active exploitation on 23 Dec. It's not in CISA KEV\n\nMy take: Local-only bugs get pushed down the list, but shared hosts and container nodes are full of local users. I'd patch those first. A clean disk checksum doesn't prove this wasn't used.\n\nDefences: install your distro's fixed kernel and reboot (upstream fixes: 6.1.195, 6.6.165, 6.12.122, 6.18.68, 7.3.9). Can't yet? Block the tls kernel module, but check bonding and kTLS users first: bonded links go down. Patch container hosts and shared servers first. Hunt for root processes started by ordinary users.\n\nSend this to whoever patches your Linux servers 👇\n\nDo 'local only' kernel bugs get the same patch urgency as remote ones on your team?\n\nSource: The Hacker News, 16 Dec 2026; TuxCare, 22 Dec 2026; Security Boulevard (Viakoo), 27 Dec 2026\n\n#Linux #DirtyWrap #PatchNow #PrivilegeEscalation #ContainerSecurity #CyberSecurity",
+   "diagram": {
+    "title": "Dirty Wrap: Read-Only to Root",
+    "html": "claude-news/diagrams/2026-12-28-pm-03.html",
+    "seconds": 8
+   }
+  }
+ ]
+}
