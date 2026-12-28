@@ -1,0 +1,158 @@
+{
+ "date": "2026-12-29",
+ "run": "am",
+ "items": [
+  {
+   "id": "2026-12-29-am-01",
+   "kind": "reel",
+   "category": "BREACH",
+   "slot": "2026-12-29T08:30:00",
+   "story_key": "springer-nature-christmas-eve-cyberattack-2026-12",
+   "send_to": "whoever runs your research office",
+   "sources": [
+    {
+     "name": "Springer Nature investor relations notice",
+     "url": "https://ir.springernature.com/news/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592",
+     "date": "2026-12-27"
+    },
+    {
+     "name": "TRT World",
+     "url": "https://www.trtworld.com/article/1d7712ec4ad8",
+     "date": "2026-12-28"
+    }
+   ],
+   "take": "Outages like this test plan B, not just the vendor. I'd list the platforms we can't work without and write down what we do if one goes dark for a week.",
+   "reel": {
+    "series": "Breach of the Day",
+    "hook": "Christmas Eve. Nature went dark.",
+    "segments": [
+     {
+      "say": "Christmas Eve. Nature went dark.",
+      "show": "Springer Nature found evidence of a cybersecurity incident on 24 Dec (company notice, 27 Dec).",
+      "card": "Offline since 24 Dec",
+      "card_style": "stat"
+     },
+     {
+      "say": "Springer Nature found an attack and shut down its own systems. Nature and its peer review platform went offline.",
+      "show": "Nature, Springer Nature Link, BioMed Central and SNAPP, its submission and peer-review platform for 1,000+ journals, were disrupted.",
+      "card": "Systems shut down",
+      "card_style": "alert"
+     },
+     {
+      "say": "No evidence research records were hit, it says. The attack type? Not disclosed.",
+      "show": "Websites and publishing systems stay suspended. Phased return expected from this week. Attack type and attacker not disclosed.",
+      "card": "Attack type: not disclosed",
+      "card_style": "fact"
+     },
+     {
+      "say": "Plan for when a key platform vanishes.",
+      "show": "My take: list the platforms you can't work without, and write down what you do if one is dark for a week.",
+      "card": "Have a plan B",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever runs your research office.",
+      "show": "Send this to whoever runs your research office.",
+      "card": "↗ Send this to whoever runs your research office"
+     }
+    ]
+   },
+   "x_text": "Springer Nature found a cyberattack on 24 Dec and shut down its own systems. Nature, BioMed Central and its SNAPP peer-review platform went offline. It says there's no evidence research records were affected; attack type not disclosed.\n\n#DataBreach #CyberSecurity",
+   "ig_caption": "Christmas Eve. Nature went dark. 🔬\n\nWhat's confirmed (Springer Nature notice, 27 Dec; TRT World):\n→ Springer Nature found evidence of a cybersecurity incident on 24 Dec and proactively shut down multiple systems and platforms\n→ Disrupted: Nature, Springer Nature Link, BioMed Central and SNAPP, its submission and peer-review platform for more than 1,000 journals\n→ Websites and publishing systems remain suspended; access should return in phases starting this week\n→ The company says there is \"no evidence that research records have been impacted\", and on LinkedIn, no evidence customer data was impacted\n→ Not disclosed: what kind of attack, who was behind it, or whether any data was taken\n\nMy take: Outages like this test plan B, not just the vendor. I'd list the platforms we can't work without and write down what we do if one goes dark for a week.\n\nWhat to do: if your institution relies on SNAPP or Springer Nature Link, tell authors and reviewers how deadlines will be handled, and warn staff about fake 'service restored' emails asking them to log in.\n\nSend this to whoever runs your research office 👇\n\nIf your most important platform vanished for a week, what would your team actually do?\n\nSource: Springer Nature notice, 27 Dec 2026; TRT World, Dec 2026\n\n#SpringerNature #Cyberattack #IncidentResponse #HigherEd #Research #CyberSecurity"
+  },
+  {
+   "id": "2026-12-29-am-02",
+   "kind": "carousel",
+   "category": "AGENTIC AI",
+   "slot": "2026-12-29T10:00:00",
+   "story_key": "mistral-vibe-sandbox-breach-rotate-secrets-2026-12",
+   "send_to": "whoever gives your AI agents API keys",
+   "sources": [
+    {
+     "name": "TechRadar",
+     "url": "https://www.techradar.com/pro/security/we-cannot-confirm-precisely-what-data-was-present-mistral-reveals-security-incident-hit-ai-vibe-sandboxes",
+     "date": "2026-12-28"
+    },
+    {
+     "name": "freenode (citing BleepingComputer)",
+     "url": "https://freenode.net/article/mistral-tells-vibe-users-to-rotate-secrets-after-november-sandbox-breach",
+     "date": "2026-12-28"
+    }
+   ],
+   "take": "An agent sandbox holds whatever keys you hand it. I'd treat every token that went into one as exposed, and give agents short-lived, narrowly scoped credentials instead.",
+   "cover": {
+    "hook": "Mistral's AI agent sandboxes were breached in November. Users were told on 24 Dec.",
+    "sub": "Vibe Code and Vibe Work sandboxes created on 3-4 Nov. Mistral can't confirm what was copied, and asks users to rotate secrets."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "What was hit",
+     "body": "Sandboxes behind Vibe Code and Vibe Work, Mistral's AI agents: the isolated machines where the agent runs code, opens files and runs commands. Only sandboxes created on 3 and 4 Nov 2026, Mistral says."
+    },
+    {
+     "type": "point",
+     "title": "What may have been inside",
+     "body": "Per Mistral's notice: project source code from GitHub, files uploaded to Vibe, AI session history, and secrets such as API keys and auth tokens. It says it can't confirm what each sandbox held or what was copied."
+    },
+    {
+     "type": "stat",
+     "big": "24 Dec",
+     "label": "When customer notices began, for a breach in early November",
+     "note": "TechRadar, 28 Dec"
+    },
+    {
+     "type": "point",
+     "title": "What Mistral says",
+     "body": "Contained \"within a few hours\" (to AFP), stolen system credentials revoked, affected sandboxes decommissioned. It hasn't said how attackers got in, how many users were exposed, or who did it."
+    },
+    {
+     "type": "actions",
+     "title": "Used Vibe on 3-4 Nov?",
+     "items": [
+      "Rotate API keys, GitHub tokens, SSH keys and cloud credentials",
+      "Review GitHub and cloud audit logs",
+      "Look for new tokens, accounts or admin rights",
+      "Give agents short-lived, scoped credentials"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "An agent sandbox holds whatever keys you hand it. I'd treat every token that went into one as exposed, and give agents short-lived, narrowly scoped credentials instead."
+    }
+   ],
+   "question": "Do your AI agents run with long-lived keys, or short-lived ones?",
+   "x_text": "Mistral AI says attackers reached Vibe Code and Vibe Work sandboxes created on 3-4 Nov. Possible contents: source code, session history, API keys and tokens. Notices began 24 Dec. If you used Vibe then, rotate your secrets.\n\n#AISecurity #CyberSecurity",
+   "ig_caption": "Mistral's AI agent sandboxes were breached in November. Users were told on 24 Dec. 🤖\n\nWhat's confirmed (TechRadar, 28 Dec; Mistral via BleepingComputer):\n→ Attackers reached sandboxes used by Vibe Code and Vibe Work, Mistral's AI agents: the isolated environments where the agent runs code and commands\n→ Only sandboxes created on 3 and 4 Nov 2026 were exposed, Mistral says\n→ They may have held GitHub source code, uploaded files, AI session history, and secrets like API keys and auth tokens\n→ Mistral: \"We cannot precisely confirm what data was present in each sandbox or what was actually copied\"\n→ It told AFP the attack was contained within a few hours; it hasn't said how attackers got in, how many users were affected, or who was behind it\n\nMy take: An agent sandbox holds whatever keys you hand it. I'd treat every token that went into one as exposed, and give agents short-lived, narrowly scoped credentials instead.\n\nWhat to do: if you used Vibe on 3-4 Nov, rotate API keys, GitHub tokens, SSH keys and cloud credentials, then check your GitHub and cloud audit logs for new tokens or accounts.\n\nSend this to whoever gives your AI agents API keys 👇\n\nDo your AI agents run with long-lived keys, or short-lived ones?\n\nSource: TechRadar, 28 Dec 2026; BleepingComputer via freenode, 28 Dec 2026\n\n#AISecurity #AgenticAI #MistralAI #SecretsManagement #DataBreach #CyberSecurity"
+  },
+  {
+   "id": "2026-12-29-am-03",
+   "kind": "diagram",
+   "category": "ZERO-DAY",
+   "slot": "2026-12-29T12:00:00",
+   "story_key": "halopsa-halo2shell-2026-12",
+   "send_to": "whoever runs your PSA or RMM",
+   "sources": [
+    {
+     "name": "Huntress",
+     "url": "https://www.huntress.com/blog/halo2shell-halopsa",
+     "date": "2026-12-28"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+     "date": "2026-12-28"
+    }
+   ],
+   "take": "A PSA holds the keys to every client an MSP runs. I'd treat a self-hosted one like a domain controller: off the internet, patched first, API keys reviewed after a scare like this.",
+   "x_text": "HaloPSA \"Halo2Shell\": public no-login exploit chain to SYSTEM on self-hosted servers, now exploited (Huntress). No CVE yet. Halo: take self-hosted instances offline and patch to Stable 2.250.115 / Beta 2.264.9.\n\n#ZeroDay #CyberSecurity",
+   "ig_caption": "HaloPSA zero-day: from no login to full control 🛠️\n\nStep by step (Huntress, 27-28 Dec; BleepingComputer, 28 Dec):\n→ Normal: HaloPSA, the ticketing and service platform many IT providers (MSPs) run, only lets anonymous visitors do limited things; admin needs a real login\n→ Unpatched: a public exploit chain, \"Halo2Shell\", lets an anonymous request slip past that check and reach the database\n→ From there, per Huntress's analysis, it creates an admin API key and ends with code running as SYSTEM\n→ The exploit went public on 27 Dec. Halo took all hosted clients offline that night; hosted instances were patched and back by 28 Dec\n→ Huntress then saw 223 exploit requests from 3 IPs at one organisation with an unpatched self-hosted server; it found no sign code ran there. No CVE has been assigned yet\n\nMy take: A PSA holds the keys to every client an MSP runs. I'd treat a self-hosted one like a domain controller: off the internet, patched first, API keys reviewed after a scare like this.\n\nDefences: self-hosted? Take it offline until patched, as Halo recommends. Install Stable 2.250.115 or Beta 2.264.9. Check IIS logs and the API application list for keys you don't recognise. Suspect compromise? Isolate the server and rotate every secret stored in HaloPSA.\n\nSend this to whoever runs your PSA or RMM 👇\n\nIs your PSA or RMM reachable from the internet right now, and does anyone check?\n\nSource: Huntress, 28 Dec 2026; BleepingComputer, 28 Dec 2026\n\n#HaloPSA #ZeroDay #MSP #PatchNow #SupplyChain #CyberSecurity",
+   "diagram": {
+    "title": "HaloPSA Zero-Day: No Login",
+    "html": "claude-news/diagrams/2026-12-29-am-03.html",
+    "seconds": 8
+   }
+  }
+ ]
+}
