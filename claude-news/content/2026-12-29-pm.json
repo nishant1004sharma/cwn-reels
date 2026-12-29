@@ -28,19 +28,19 @@
       "card_style": "alert"
      },
      {
-      "say": "An attacker broke into its device management cloud and copied customer data.",
+      "say": "An attacker copied customer data from its device cloud.",
       "show": "Depending on the customer: names, emails, mobile numbers, device location history, and credentials, tokens, certificates and keys stored in the service.",
       "card": "Customer data copied",
       "card_style": "stat"
      },
      {
-      "say": "The way in? An old Apache Axis component with a known exploited flaw.",
+      "say": "The way in? An old component with a known exploited flaw.",
       "show": "CVE-2026-90436 in Apache Axis 1.4, on CISA's exploited list since 18 Nov (per The Hacker News). How many customers, and who: not disclosed.",
       "card": "Old component, known flaw",
       "card_style": "fact"
      },
      {
-      "say": "Rotate keys, certificates and directory passwords. Expect phishing.",
+      "say": "Rotate keys, certificates and directory passwords.",
       "show": "My take: rotate first, investigate second. Start with the directory bind account and the APNs certificate.",
       "card": "Rotate, then hunt",
       "card_style": "answer"
