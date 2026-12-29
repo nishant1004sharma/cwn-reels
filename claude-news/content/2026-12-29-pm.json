@@ -1,0 +1,143 @@
+{
+ "date": "2026-12-29",
+ "run": "pm",
+ "items": [
+  {
+   "id": "2026-12-29-pm-01",
+   "kind": "reel",
+   "category": "BREACH",
+   "slot": "2026-12-29T17:00:00",
+   "story_key": "citrix-endpoint-management-cloud-breach-2026-12",
+   "send_to": "whoever runs your MDM",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+     "date": "2026-12-29"
+    }
+   ],
+   "take": "An MDM holds the keys to every managed phone and a link into your directory. I'd rotate first and investigate second, starting with the directory bind account and the APNs certificate.",
+   "reel": {
+    "series": "Breach of the Day",
+    "hook": "Citrix: rotate every credential you stored.",
+    "segments": [
+     {
+      "say": "Citrix says: rotate every credential you stored.",
+      "show": "Citrix Endpoint Management cloud: attacker copied customer data. Citrix asks every cloud customer to rotate credentials.",
+      "card": "Rotate everything",
+      "card_style": "alert"
+     },
+     {
+      "say": "An attacker broke into its device management cloud and copied customer data.",
+      "show": "Depending on the customer: names, emails, mobile numbers, device location history, and credentials, tokens, certificates and keys stored in the service.",
+      "card": "Customer data copied",
+      "card_style": "stat"
+     },
+     {
+      "say": "The way in? An old Apache Axis component with a known exploited flaw.",
+      "show": "CVE-2026-90436 in Apache Axis 1.4, on CISA's exploited list since 18 Nov (per The Hacker News). How many customers, and who: not disclosed.",
+      "card": "Old component, known flaw",
+      "card_style": "fact"
+     },
+     {
+      "say": "Rotate keys, certificates and directory passwords. Expect phishing.",
+      "show": "My take: rotate first, investigate second. Start with the directory bind account and the APNs certificate.",
+      "card": "Rotate, then hunt",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever runs your M D M.",
+      "show": "Send this to whoever runs your MDM.",
+      "card": "↗ Send this to whoever runs your MDM"
+     }
+    ]
+   },
+   "x_text": "Citrix Endpoint Management cloud breach: attacker copied customer data incl. credentials, tokens, certificates and keys stored in the service. Way in: CVE-2026-90436 (Apache Axis). Citrix asks all cloud customers to rotate credentials.\n\n#DataBreach #CyberSecurity",
+   "ig_caption": "Citrix: rotate every credential you stored. 🔑\n\nWhat's confirmed (Citrix notice, via The Hacker News, 29 Dec):\n→ An attacker broke into Citrix Endpoint Management (CEM), the cloud service companies use to manage employee phones and laptops, and copied customer data\n→ Depending on the customer: user names, emails, mobile numbers, device details including location history, directory and gateway settings, and the credentials, tokens, certificates and keys configured in the service\n→ Citrix treats every credential and key stored for an affected customer as exposed, encrypted values included\n→ The way in, per Citrix: CVE-2026-90436 in Apache Axis 1.4, an outdated component the hosted service ran. CISA listed it as exploited on 18 Nov\n→ Not disclosed: how many organisations were hit, or who did it. On-prem XenMobile servers weren't part of the theft but need the Hotfix releases (exploits seen on unpatched ones)\n\nMy take: An MDM holds the keys to every managed phone and a link into your directory. I'd rotate first and investigate second, starting with the directory bind account and the APNs certificate.\n\nWhat Citrix asks cloud customers to do: rotate API keys and tokens (Apple VPP and DEP too), renew the APNs certificate with the same Apple ID, reset AD and Entra ID credentials set up through the service, change Wi-Fi and VPN passwords pushed by policy, review activity since 24 Dec, and warn users about targeted phishing.\n\nSend this to whoever runs your MDM 👇\n\nIf your MDM vendor told you to rotate everything tonight, how long would it actually take you?\n\nSource: The Hacker News, 29 Dec 2026 (citing Citrix's incident notice)\n\n#Citrix #DataBreach #MDM #IncidentResponse #CredentialRotation #CyberSecurity"
+  },
+  {
+   "id": "2026-12-29-pm-02",
+   "kind": "carousel",
+   "category": "AI SECURITY",
+   "slot": "2026-12-29T20:00:00",
+   "story_key": "litellm-master-key-1m-virtual-key-2026-12",
+   "send_to": "whoever runs your AI gateway",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+     "date": "2026-12-28"
+    }
+   ],
+   "take": "An AI gateway is a vault of provider keys with a spending button. I'd treat its master key like a domain admin password: off the internet, rotated, and alerted on.",
+   "cover": {
+    "hook": "One stolen AI gateway key. Then a new key with a $1,000,000 budget.",
+    "sub": "An attacker took a company's LiteLLM master key and minted its own spending key (The Hacker News, 28 Dec)."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "How they got in",
+     "body": "Through React2Shell, a known Next.js flaw, in an unnamed Turkish company's web front end. From there into its Kubernetes cluster, where the LiteLLM master key sat in the app's environment."
+    },
+    {
+     "type": "point",
+     "title": "What they did with it",
+     "body": "Minted a virtual key with a $1,000,000 budget. Per Lupovis, they validated nine live AI provider keys (Anthropic, OpenAI, Gemini, Replicate, ElevenLabs among them), then moved on to Gmail, Drive and a finance database."
+    },
+    {
+     "type": "stat",
+     "big": "7,795",
+     "label": "internet-facing hosts with \"LiteLLM\" in the page title (Shodan, 21 Dec)",
+     "note": "The Hacker News, 28 Dec"
+    },
+    {
+     "type": "point",
+     "title": "Not just one crew",
+     "body": "Broadcom tracked a separate campaign against an AI gateway honeypot: default and guessed tokens, plus attempts to pull stored provider credentials through injection flaws. That one failed."
+    },
+    {
+     "type": "actions",
+     "title": "Run LiteLLM or any AI gateway?",
+     "items": [
+      "Patch your Next.js / React front ends for React2Shell",
+      "Keep the gateway's admin API off the internet",
+      "Rotate the master key and every provider key behind it",
+      "Set spend alerts on every AI provider account"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "An AI gateway is a vault of provider keys with a spending button. I'd treat its master key like a domain admin password: off the internet, rotated, and alerted on."
+    }
+   ],
+   "question": "Who in your company would notice if your AI bill jumped overnight?",
+   "x_text": "LiteLLM master key stolen: an attacker got in via React2Shell (CVE-2025-55182), took the AI gateway's master key from Kubernetes and minted a virtual key with a $1,000,000 budget. 7,795 LiteLLM hosts are internet-facing.\n\n#AISecurity #CyberSecurity",
+   "ig_caption": "One stolen AI gateway key. Then a new key with a $1,000,000 budget. 🤖\n\nWhat's reported (The Hacker News, 28 Dec, citing Lupovis and Broadcom):\n→ An attacker broke into an unnamed Turkish company through React2Shell (CVE-2025-55182), a known Next.js flaw in its web front end\n→ Inside its Kubernetes cluster, they took the LiteLLM master key from the app's environment. LiteLLM is a gateway that holds a company's AI provider keys\n→ They minted a virtual key with a $1,000,000 budget\n→ Per Lupovis, they validated nine live AI provider keys, then moved on to Gmail, Drive, App Store Connect and a finance database\n→ Shodan showed 7,795 internet-facing hosts with \"LiteLLM\" in the page title on 21 Dec\n\nMy take: An AI gateway is a vault of provider keys with a spending button. I'd treat its master key like a domain admin password: off the internet, rotated, and alerted on.\n\nWhat to do: patch Next.js front ends for React2Shell, keep the gateway's admin API off the internet, rotate the master key and every provider key behind it, and set spend alerts on each AI provider.\n\nSend this to whoever runs your AI gateway 👇\n\nWho in your company would notice if your AI bill jumped overnight?\n\nSource: The Hacker News, 28 Dec 2026\n\n#LiteLLM #AISecurity #LLMjacking #React2Shell #APIKeys #CyberSecurity"
+  },
+  {
+   "id": "2026-12-29-pm-03",
+   "kind": "diagram",
+   "category": "ZERO-DAY",
+   "slot": "2026-12-29T21:00:00",
+   "story_key": "mailcow-sogo-file-read-2026-12b",
+   "send_to": "whoever runs your mail server",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+     "date": "2026-12-29"
+    }
+   ],
+   "take": "Webmail is a door to every inbox on the box. I'd check which mailcow release we run, not the SOGo version, and keep webmail off the open internet if nobody needs it there.",
+   "x_text": "mailcow / SOGo zero-day under attack: anyone can read files in the SOGo container without signing in, which can lead to every mailbox on the server. No CVE yet. Fixed only in mailcow 2026-12b; 2026-12 and 12a still vulnerable.\n\n#ZeroDay #CyberSecurity",
+   "ig_caption": "mailcow zero-day: one webmail bug, every mailbox 📬\n\nStep by step (The Hacker News, 29 Dec, citing mailcow's 2026-12b release):\n→ Normal: SOGo, the webmail mailcow turns on by default, makes you sign in and shows only your own mailbox\n→ Unpatched: the flaw lets anyone read files inside the SOGo container without signing in\n→ Those files lead to an internal master credential SOGo uses for the mail store, which can sign in as any mailbox on the server\n→ mailcow warned on 28 Dec after reports of attacks. No CVE yet\n→ Trap: SOGo shows 5.12.14 before and after the fix. Only mailcow 2026-12b is fixed; 2026-12 and 2026-12a are not\n\nMy take: Webmail is a door to every inbox on the box. I'd check which mailcow release we run, not the SOGo version, and keep webmail off the open internet if nobody needs it there.\n\nDefences: update to mailcow 2026-12b. Can't yet? Turn SOGo off or use the workaround in the release notes. If you set a Dovecot master password by hand, change it after updating. Running plain SOGo outside mailcow? There's no upstream fixed release yet.\n\nSend this to whoever runs your mail server 👇\n\nDoes anyone on your team know which mail server build you're actually running?\n\nSource: The Hacker News, 29 Dec 2026\n\n#mailcow #SOGo #ZeroDay #EmailSecurity #PatchNow #CyberSecurity",
+   "diagram": {
+    "title": "mailcow Zero-Day: Every Mailbox",
+    "html": "claude-news/diagrams/2026-12-29-pm-03.html",
+    "seconds": 8
+   }
+  }
+ ]
+}
