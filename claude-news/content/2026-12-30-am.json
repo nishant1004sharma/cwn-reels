@@ -34,13 +34,13 @@
       "card_style": "stat"
      },
      {
-      "say": "Google says no customer, user or training data was touched, and no tampering.",
+      "say": "No customer or training data touched, Google says.",
       "show": "No signs of model tampering, insider involvement or access to customer, user or training data, Google says. Law enforcement is involved.",
       "card": "No customer data, Google says",
       "card_style": "fact"
      },
      {
-      "say": "Guard A I test setups like production. Start with staff logins.",
+      "say": "Guard A I test setups like production.",
       "show": "My take: give your AI test environment production-grade identity controls, starting with which staff credentials can reach it.",
       "card": "Test env = crown jewel",
       "card_style": "answer"
