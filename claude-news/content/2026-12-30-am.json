@@ -1,0 +1,148 @@
+{
+ "date": "2026-12-30",
+ "run": "am",
+ "items": [
+  {
+   "id": "2026-12-30-am-01",
+   "kind": "reel",
+   "category": "AI SECURITY",
+   "slot": "2026-12-30T08:30:00",
+   "story_key": "google-gemini-4-code-stolen-test-env-2026-12",
+   "send_to": "whoever owns your AI test setups",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+     "date": "2026-12-29"
+    }
+   ],
+   "take": "If attackers go after model code, your AI test environment is a crown jewel. I'd give it the same identity controls as production, starting with which staff credentials can reach it.",
+   "reel": {
+    "series": "Breach of the Day",
+    "hook": "Google says hackers stole Gemini 4 code.",
+    "segments": [
+     {
+      "say": "Google says hackers stole Gemini 4 code. Over Christmas.",
+      "show": "Code from Gemini 4 Hydrogen and Gemini 4 Carbon was copied from a standalone cloud testing environment on 24-25 Dec (Google, via The Hacker News).",
+      "card": "Gemini 4 code stolen",
+      "card_style": "alert"
+     },
+     {
+      "say": "The way in? A flaw involving an employee credential.",
+      "show": "Google: the attacker \"exploited a vulnerability involving an employee credential\". Attacker not named. Access now blocked.",
+      "card": "One employee credential",
+      "card_style": "stat"
+     },
+     {
+      "say": "Google says no customer, user or training data was touched, and no tampering.",
+      "show": "No signs of model tampering, insider involvement or access to customer, user or training data, Google says. Law enforcement is involved.",
+      "card": "No customer data, Google says",
+      "card_style": "fact"
+     },
+     {
+      "say": "Guard A I test setups like production. Start with staff logins.",
+      "show": "My take: give your AI test environment production-grade identity controls, starting with which staff credentials can reach it.",
+      "card": "Test env = crown jewel",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever owns your A I test setups.",
+      "show": "Send this to whoever owns your AI test setups.",
+      "card": "↗ Send this to whoever owns your AI test setups"
+     }
+    ]
+   },
+   "x_text": "Google Gemini 4 breach: Google says an attacker used a flaw involving an employee credential to copy Gemini 4 Hydrogen and Carbon code from a cloud testing environment on 24-25 Dec. No customer, user or training data accessed, it says.\n\n#AISecurity #CyberSecurity",
+   "ig_caption": "Google says hackers stole Gemini 4 code. Over Christmas. 🤖\n\nWhat Google disclosed (via The Hacker News, 29 Dec):\n→ An unknown attacker broke into a standalone cloud testing environment that hosts Gemini models, on 24 and 25 December\n→ They copied code from two widely available models: Gemini 4 Hydrogen and Gemini 4 Carbon\n→ The way in, per Google: \"a vulnerability involving an employee credential\". The exact flaw wasn't disclosed\n→ Google says it found no model tampering, no insider involvement, and no access to customer, user or training data, and no sign other or unreleased models were reached\n→ Access is blocked and Google is working with law enforcement. Who did it: not named\n\nMy take: If attackers go after model code, your AI test environment is a crown jewel. I'd give it the same identity controls as production, starting with which staff credentials can reach it.\n\nWhat to check this week: who (and which service accounts) can reach your AI test and staging environments, whether those logins need phishing-resistant MFA, and whether anyone would notice a bulk download from them.\n\nSend this to whoever owns your AI test setups 👇\n\nAre your test environments locked down like production, or like test?\n\nSource: The Hacker News, 29 Dec 2026 (citing Google)\n\n#Gemini #Google #AISecurity #DataBreach #IdentitySecurity #CyberSecurity"
+  },
+  {
+   "id": "2026-12-30-am-02",
+   "kind": "carousel",
+   "category": "SUPPLY CHAIN",
+   "slot": "2026-12-30T10:00:00",
+   "story_key": "ansible-galaxy-offline-breach-2026-12",
+   "send_to": "whoever owns your Ansible pipelines",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+     "date": "2026-12-29"
+    }
+   ],
+   "take": "A package registry is part of your build, not just a website. I'd pin and verify every collection we pull, and treat any token that touched Galaxy as burned until proven otherwise.",
+   "cover": {
+    "hook": "Ansible Galaxy is offline. A researcher says attackers were inside since 7 Dec.",
+    "sub": "Red Hat took the public Ansible registry down while it investigates a breach reported by security firm Lava (BleepingComputer, 29 Dec)."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "What's confirmed",
+     "body": "Ansible Galaxy, the public registry for Ansible collections, has been offline since 26 Dec. The Ansible team rotated credentials, invalidated all Galaxy sessions and says \"investigations are continuing\"."
+    },
+    {
+     "type": "point",
+     "title": "What Lava says happened",
+     "body": "Per Lava: attackers used a zero-day in Galaxy's import worker on 7 Dec, uploaded six collections within 16 minutes, and went after admin credentials, cloud keys, the database and users' GitHub OAuth tokens."
+    },
+    {
+     "type": "stat",
+     "big": "38,215",
+     "label": "user accounts in the Galaxy database, plus 20,432 linked GitHub accounts (Lava's read of the logs)",
+     "note": "BleepingComputer, 29 Dec"
+    },
+    {
+     "type": "point",
+     "title": "What's not known yet",
+     "body": "Red Hat hasn't shared scope or impact. Lava's numbers are its own analysis, not an official count. Whether any collection you pulled was changed is the open question."
+    },
+    {
+     "type": "actions",
+     "title": "Use Ansible Galaxy?",
+     "items": [
+      "Audit every collection pulled since 7 Dec, including CI and mirrors",
+      "Verify collections against a trusted copy or manifest signature",
+      "Rotate Galaxy API tokens used to publish",
+      "Signed in with GitHub? Revoke the \"Ansible Galaxy\" OAuth app"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "A package registry is part of your build, not just a website. I'd pin and verify every collection we pull, and treat any token that touched Galaxy as burned until proven otherwise."
+    }
+   ],
+   "question": "Do you pin and verify the Ansible collections your pipelines pull, or take whatever's latest?",
+   "x_text": "Ansible Galaxy offline after breach: Red Hat took the registry down. Lava says attackers used a zero-day in Galaxy's import worker on 7 Dec and went after admin creds, cloud keys and GitHub OAuth tokens. Audit collections pulled since 7 Dec.\n\n#SupplyChain #CyberSecurity",
+   "ig_caption": "Ansible Galaxy is offline. A researcher says attackers were inside since 7 Dec. 📦\n\nWhat's reported (BleepingComputer, 29 Dec):\n→ Red Hat took Ansible Galaxy, the public registry for Ansible collections, offline while it investigates a breach\n→ Security firm Lava reported it on 26 Dec. Per Lava, attackers used a zero-day in Galaxy's import worker on 7 Dec and uploaded six collections within 16 minutes\n→ Per Lava, the code went after admin credentials, cloud and cluster credentials, the database and users' GitHub OAuth tokens\n→ Lava counts 38,215 user accounts and 20,432 linked GitHub accounts in the database. Red Hat hasn't confirmed scope or impact\n→ The Ansible team rotated credentials and invalidated all Galaxy sessions. \"Investigations are continuing\"\n\nMy take: A package registry is part of your build, not just a website. I'd pin and verify every collection we pull, and treat any token that touched Galaxy as burned until proven otherwise.\n\nWhat to do (Lava's advice): audit every collection downloaded since 7 Dec, including CI/CD, internal repos and mirrors; verify them against a trusted copy or the manifest signature; rotate Galaxy API tokens; if you signed in with GitHub, revoke the \"Ansible Galaxy\" OAuth app.\n\nSend this to whoever owns your Ansible pipelines 👇\n\nDo you pin and verify the Ansible collections your pipelines pull, or take whatever's latest?\n\nSource: BleepingComputer, 29 Dec 2026\n\n#Ansible #RedHat #SupplyChainSecurity #DevSecOps #DataBreach #CyberSecurity"
+  },
+  {
+   "id": "2026-12-30-am-03",
+   "kind": "diagram",
+   "category": "VULNERABILITY",
+   "slot": "2026-12-30T12:00:00",
+   "story_key": "CVE-2026-81735",
+   "send_to": "whoever runs your AI agents",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+     "date": "2026-12-29"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+     "date": "2026-12-29"
+    }
+   ],
+   "take": "MCP servers are remote shells with a friendly name. I'd inventory every one our developers run, kill HTTP mode unless there's a reason, and never trust npm @latest as 'patched'.",
+   "x_text": "ByteDance UI-TARS CVE-2026-81735 (CVSS 10.0) exploited: its MCP servers in HTTP mode take commands with no login. Fixed on GitHub, never shipped to npm; 1.2.4 is still vulnerable. Switch to stdio or remove them.\n\n#AISecurity #CyberSecurity",
+   "ig_caption": "An AI agent's tool server that runs commands for anyone who can reach it. Now exploited. ⚠️\n\nStep by step (The Hacker News and BleepingComputer, 29 Dec):\n→ Safe: UI-TARS, ByteDance's open-source AI agent, uses MCP tool servers to run commands and touch files, talking only to your own agent\n→ Unpatched: in HTTP mode the npm versions listen on every network interface with no login (CVE-2026-81735, CVSS 10.0)\n→ Anyone who can reach them can run shell commands as the user running the server, then reach that user's keys and tokens\n→ VulnCheck added it to its exploited list on 26 Dec after seeing attempts on its canary network\n→ The trap: ByteDance fixed it on GitHub but never shipped the fix to npm, then archived the project. npm 1.2.4 is still vulnerable. A second flaw lets a malicious web page reach a localhost-only server, also unfixed\n\nMy take: MCP servers are remote shells with a friendly name. I'd inventory every one our developers run, kill HTTP mode unless there's a reason, and never trust npm @latest as 'patched'.\n\nDefences: find these MCP servers on dev and agent hosts; switch them to stdio mode, or remove or isolate them; if you must keep HTTP, bind it to localhost explicitly; if one was reachable, look for unexpected processes and rotate SSH keys, cloud credentials and tokens.\n\nSend this to whoever runs your AI agents 👇\n\nDoes anyone on your team know which MCP servers your developers are running?\n\nSource: The Hacker News and BleepingComputer, 29 Dec 2026\n\n#MCP #AIAgents #AISecurity #UITARS #npm #CyberSecurity",
+   "diagram": {
+    "title": "UI-TARS AI Agent: Shell, No Login",
+    "html": "claude-news/diagrams/2026-12-30-am-03.html",
+    "seconds": 8
+   }
+  }
+ ]
+}
