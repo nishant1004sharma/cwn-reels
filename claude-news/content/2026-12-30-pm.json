@@ -28,7 +28,7 @@
       "card_style": "alert"
      },
      {
-      "say": "The demo let anyone in as admin. A default connector let admins run commands.",
+      "say": "The demo gave visitors admin. A default connector lets admins run commands.",
       "show": "A default ConnId CMD connector in affected Syncope versions lets an admin run commands on the server (CVE-2026-149407). Intrusion identified 8 Dec.",
       "card": "Admin + default connector = commands",
       "card_style": "fact"
