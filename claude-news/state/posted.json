@@ -2277,6 +2277,48 @@
    "voice": null,
    "title": "UI-TARS AI Agent: Shell, No Login",
    "typefully_draft_id": null
+  },
+  {
+   "story_key": "apache-asf-syncope-demo-breach-2026-12",
+   "id": "2026-12-30-pm-01",
+   "date": "2026-12-30",
+   "slot": "2026-12-30T17:00:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "A public demo handed out admin logins.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "anthropic-claude-desktop-umber-finch-fingerprinting-2026-12",
+   "id": "2026-12-30-pm-02",
+   "date": "2026-12-30",
+   "slot": "2026-12-30T20:00:00",
+   "kind": "carousel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "Claude Desktop quietly scanned some users' devices. Anthropic has pulled it.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "CVE-2026-149358",
+   "id": "2026-12-30-pm-03",
+   "date": "2026-12-30",
+   "slot": "2026-12-30T21:00:00",
+   "kind": "diagram",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "CAREL boss Zero-Day: Guessable Admin",
+   "typefully_draft_id": null
   }
  ]
 }
