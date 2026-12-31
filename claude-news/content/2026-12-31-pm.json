@@ -1,0 +1,158 @@
+{
+ "date": "2026-12-31",
+ "run": "pm",
+ "items": [
+  {
+   "id": "2026-12-31-pm-01",
+   "kind": "reel",
+   "category": "BREACH",
+   "slot": "2026-12-31T17:00:00",
+   "story_key": "wyoming-cyber-emergency-personal-data-2026-12",
+   "send_to": "whoever patches your public web servers",
+   "sources": [
+    {
+     "name": "Cowboy State Daily",
+     "url": "https://cowboystatedaily.com/2026/12/28/personal-data-breached-in-wyo-cyber-attacks-national-guard-activates/",
+     "date": "2026-12-28"
+    },
+    {
+     "name": "StateScoop",
+     "url": "https://statescoop.com/wyoming-links-weekend-cyberattack-to-ai-assisted-exploitation-of-server-vulnerabilities/",
+     "date": "2026-12-22"
+    },
+    {
+     "name": "AP / WyoFile via WRDW",
+     "url": "https://www.wrdw.com/2026/12/31/state-says-personal-data-compromised-cyberattacks-government-servers/",
+     "date": "2026-12-30"
+    }
+   ],
+   "take": "When flaws get exploited within hours, a monthly patch cycle for public web servers is a gamble. I'd list every internet-facing server, give each an owner, and patch those first.",
+   "reel": {
+    "series": "Breach of the Day",
+    "hook": "Four cyberattacks. One state emergency.",
+    "segments": [
+     {
+      "say": "Four cyberattacks in one month. A state emergency.",
+      "show": "Wyoming's governor declared a cyber state of emergency on 28 Dec after four attacks since 8 Dec (Cowboy State Daily).",
+      "card": "4 attacks · 1 emergency",
+      "card_style": "stat"
+     },
+     {
+      "say": "Wyoming says some personal information was stolen.",
+      "show": "Gov. Mark Gordon: \"Some personal information was stolen.\" The state hasn't said whose, or how much.",
+      "card": "Personal data stolen",
+      "card_style": "alert"
+     },
+     {
+      "say": "Its I T office says the attackers used A I to probe state servers.",
+      "show": "Wyoming's IT office says preliminary forensic findings indicate attackers used AI to probe state systems (StateScoop, 22 Dec).",
+      "card": "AI used to probe servers",
+      "card_style": "fact"
+     },
+     {
+      "say": "Their warning: flaws now get exploited within hours. Patch public web servers first.",
+      "show": "State IT director: vulnerabilities are being exploited \"within hours of being discovered\". My take: patch internet-facing servers first.",
+      "card": "Patch web servers first",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever patches your public web servers.",
+      "show": "Send this to whoever patches your public web servers.",
+      "card": "↗ Send this to whoever patches your public web servers"
+     }
+    ]
+   },
+   "x_text": "Wyoming declared a cyber state of emergency after four attacks since 8 Dec. Gov. Mark Gordon says some personal information was stolen; the state's IT office says attackers used AI to probe state systems. National Guard and CISA are helping.\n\n#DataBreach #CyberSecurity",
+   "ig_caption": "Four cyberattacks in one month. One state emergency. 🚨\n\nWhat's reported (Cowboy State Daily, 28 Dec; AP/WyoFile, 30 Dec; StateScoop, 22 Dec):\n→ Wyoming Gov. Mark Gordon declared a cyber state of emergency on 28 Dec, citing four events since 8 Dec\n→ 8 Dec: the state's payroll and finance vendor took systems offline. 9 Dec: CrowdStrike alerted the state to a mass exploitation event on state servers\n→ 20 and 25 Dec: attacks that exploited web server and application vulnerabilities, taking several state websites offline\n→ Gordon: \"Some personal information was stolen.\" The state hasn't said whose or how much, and says it will tell people directly\n→ Wyoming's IT office says preliminary forensics indicate the attackers used AI to probe state systems. National Guard cyber specialists and CISA staff are helping\n\nMy take: When flaws get exploited within hours, a monthly patch cycle for public web servers is a gamble. I'd list every internet-facing server, give each an owner, and patch those first.\n\nWhat to do: patch internet-facing web servers and apps first, and be wary of unexpected texts, calls or emails asking for personal details.\n\nSend this to whoever patches your public web servers 👇\n\nHow long does a critical patch take to reach your public web servers?\n\nSource: Cowboy State Daily (28 Dec 2026), AP/WyoFile (30 Dec 2026), StateScoop (22 Dec 2026)\n\n#Wyoming #DataBreach #Cyberattack #PatchManagement #AIThreats #CyberSecurity"
+  },
+  {
+   "id": "2026-12-31-pm-02",
+   "kind": "carousel",
+   "category": "AI SECURITY",
+   "slot": "2026-12-31T20:00:00",
+   "story_key": "usg-followup-pqc-named-algorithms-ai-labs-2026-12",
+   "send_to": "whoever owns your VPN and PKI",
+   "sources": [
+    {
+     "name": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/30/us-agencies-name-the-cryptographic-algorithms-most-at-risk-from-ai-lab-discoveries/",
+     "date": "2026-12-30"
+    },
+    {
+     "name": "Business Today",
+     "url": "https://businesstoday.in/technology/news/story/us-government-warns-rapid-ai-development-could-threaten-internet-encryption-576551-2026-12-31",
+     "date": "2026-12-31"
+    }
+   ],
+   "take": "This is a crypto inventory job, not a quantum panic. I'd start with VPN configs and signing keys: they're easy to find and they stay in use for years.",
+   "cover": {
+    "hook": "US agencies just named the crypto that AI lab discoveries put at risk.",
+    "sub": "Follow-up joint statement, 30 Dec: four families of public-key crypto to replace faster. Here's what's on the list."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "What changed",
+     "body": "On 2 Dec, US agencies said US frontier AI labs had disclosed findings that affect some crypto in use, without saying which. On 30 Dec, five agencies (NSA, CISA, NIST, ODNI, ONCD) named it."
+    },
+    {
+     "type": "point",
+     "title": "Mitigate immediately",
+     "body": "DSA, deprecated Diffie-Hellman groups (IKE groups 22, 23 and 24, used to set up IPsec VPNs) and pairing-based elliptic curve crypto, per SiliconANGLE's report of the statement."
+    },
+    {
+     "type": "stat",
+     "big": "4",
+     "label": "families of public-key crypto named for faster replacement",
+     "note": "Among prime-field curves, only P-384 and P-521 are left off the list"
+    },
+    {
+     "type": "point",
+     "title": "Your everyday curves too",
+     "body": "Prime-field curves other than P-384 and P-521 are named for a quick transition, including P-256 and Ed25519, used widely in HTTPS and SSH. No calendar deadlines were given."
+    },
+    {
+     "type": "actions",
+     "title": "This week",
+     "items": [
+      "Find DSA and DH groups 22-24 in VPN configs",
+      "Map where P-256 and Ed25519 sign or exchange keys",
+      "Start with high-value assets",
+      "Ask vendors for their post-quantum plan"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "This is a crypto inventory job, not a quantum panic. I'd start with VPN configs and signing keys: they're easy to find and they stay in use for years."
+    }
+   ],
+   "question": "Could you list today every system that still signs with P-256 or Ed25519?",
+   "x_text": "US follow-up statement on AI-lab crypto findings names DSA, deprecated Diffie-Hellman groups 22-24 and pairing-based ECC to mitigate immediately, plus curves other than P-384/P-521 (incl. P-256, Ed25519) for quick transition.\n\n#PostQuantum #CyberSecurity",
+   "ig_caption": "US agencies just named the crypto that AI lab discoveries put at risk. 🔐\n\nWhat's reported (SiliconANGLE, 30 Dec; Business Today, 31 Dec):\n→ A follow-up joint statement from NSA, CISA, NIST, ODNI and ONCD names four families of public-key crypto to replace faster, after mathematical findings by US frontier AI labs\n→ Mitigate immediately: DSA, deprecated Diffie-Hellman groups (IKE groups 22, 23, 24, used in IPsec VPN setup) and pairing-based elliptic curve crypto\n→ Quick transition: prime-field curves other than P-384 and P-521, which includes P-256 and Ed25519\n→ The 2 Dec statement said the AI advances do not present an immediate and widespread threat; officials say the follow-up is about helping defenders decide where to start\n→ The guidance points to NIST's post-quantum standards, with high-value assets first; no calendar deadlines were given\n\nMy take: This is a crypto inventory job, not a quantum panic. I'd start with VPN configs and signing keys: they're easy to find and they stay in use for years.\n\nThis week: find DSA and DH groups 22-24 in VPN configs, map where P-256 and Ed25519 are used, start with high-value assets, and ask vendors for their post-quantum plan.\n\nSend this to whoever owns your VPN and PKI 👇\n\nCould you list today every system that still signs with P-256 or Ed25519?\n\nSource: SiliconANGLE (30 Dec 2026), Business Today (31 Dec 2026)\n\n#PostQuantum #Cryptography #PQC #AISecurity #PKI #CyberSecurity"
+  },
+  {
+   "id": "2026-12-31-pm-03",
+   "kind": "diagram",
+   "category": "PATCH NOW",
+   "slot": "2026-12-31T21:00:00",
+   "story_key": "CVE-2026-52728",
+   "send_to": "whoever runs your GLPI helpdesk",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+     "date": "2026-12-30"
+    }
+   ],
+   "take": "Plugins get patched last because nobody owns them. I'd list every GLPI plugin with its version, and check who can edit object types, since the flaw starts there.",
+   "x_text": "GLPI genericobject plugin CVE-2026-52728 (CVSS 8.9) added to CISA KEV: PHP code injected into generated locale files, seen chained with an authorization weakness for unauthenticated RCE. Fixed in 2.14.15. US agency deadline 1 Jan.\n\n#PatchNow #CyberSecurity",
+   "diagram": {
+    "title": "GLPI Plugin Flaw: Text Becomes Code",
+    "html": "claude-news/diagrams/2026-12-31-pm-03.html",
+    "seconds": 8
+   },
+   "ig_caption": "A helpdesk plugin that can be made to treat text as code. ⚠️\n\nStep by step (The Hacker News, 30 Dec, citing CISA):\n→ Normal: a GLPI user with edit rights names a custom object type, and the genericobject plugin saves those labels into its language (locale) files\n→ Unpatched: CVE-2026-52728 (CVSS 8.9) lets someone with that edit right slip PHP code into those generated files, and the web server runs it\n→ CISA says it has been seen chained with a separate authorization weakness to get remote code execution without a login\n→ CISA added it to its exploited (KEV) list on 29 Dec, along with GLPI core flaw CVE-2020-15175. US federal agencies are told to fix both by 1 Jan 2027\n→ Who is exploiting it, and how, isn't known\n\nMy take: Plugins get patched last because nobody owns them. I'd list every GLPI plugin with its version, and check who can edit object types, since the flaw starts there.\n\nDefences:\n① Update genericobject to 2.14.15 or later (fixed July 2026)\n② Update GLPI itself: CVE-2020-15175 was fixed in 9.5.2\n③ Limit who can edit genericobject types\n\nSend this to whoever runs your GLPI helpdesk 👇\n\nWho in your team owns the plugins on your helpdesk server?\n\nSource: The Hacker News, 30 Dec 2026\n\n#GLPI #PatchNow #CISAKEV #ITSM #VulnerabilityManagement #CyberSecurity"
+  }
+ ]
+}
