@@ -34,7 +34,7 @@
      {
       "say": "Four cyberattacks in one month. A state emergency.",
       "show": "Wyoming's governor declared a cyber state of emergency on 28 Dec after four attacks since 8 Dec (Cowboy State Daily).",
-      "card": "4 attacks · 1 emergency",
+      "card": "4 attacks",
       "card_style": "stat"
      },
      {
@@ -50,7 +50,7 @@
       "card_style": "fact"
      },
      {
-      "say": "Their warning: flaws now get exploited within hours. Patch public web servers first.",
+      "say": "Flaws now get exploited within hours. Patch web servers first.",
       "show": "State IT director: vulnerabilities are being exploited \"within hours of being discovered\". My take: patch internet-facing servers first.",
       "card": "Patch web servers first",
       "card_style": "answer"
