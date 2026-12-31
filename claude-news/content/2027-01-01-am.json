@@ -1,0 +1,138 @@
+{
+ "date": "2027-01-01",
+ "run": "am",
+ "items": [
+  {
+   "id": "2027-01-01-am-01",
+   "kind": "reel",
+   "category": "BREACH",
+   "slot": "2027-01-01T08:30:00",
+   "story_key": "zerotier-legacy-central-breach-recreate-networks-2026-12",
+   "send_to": "whoever runs your ZeroTier networks",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+     "date": "2026-12-31"
+    }
+   ],
+   "take": "When a vendor says recreate your networks, do it, don't debate it. I'd start with any network that reaches production, and treat every unknown device on it as hostile until proven otherwise.",
+   "reel": {
+    "series": "Breach of the Day",
+    "hook": "ZeroTier says: rebuild your networks.",
+    "segments": [
+     {
+      "say": "ZeroTier is telling users to rebuild their networks.",
+      "show": "ZeroTier disclosed a breach and is urging users to recreate their networks and migrate every device (The Hacker News, 31 Dec).",
+      "card": "Recreate every network",
+      "card_style": "alert"
+     },
+     {
+      "say": "A suspected zero-day let attackers in for days.",
+      "show": "Attackers got in through a suspected zero-day in ZeroTier's Legacy Central platform between 18 and 22 December. Internal network, databases and limited billing data were in scope.",
+      "card": "18–22 Dec",
+      "card_style": "stat"
+     },
+     {
+      "say": "Keys that can add devices may have been exposed. No evidence they were used.",
+      "show": "Hosted controller keys could have been reached; they can change network settings and add devices. ZeroTier says it has no evidence they were accessed. Self-hosted controllers are not affected.",
+      "card": "Hosted controller keys at risk",
+      "card_style": "fact"
+     },
+     {
+      "say": "Recreate networks, reset M F A, and look for devices you don't know.",
+      "show": "Recreate hosted networks and migrate devices, reset and re-enrol MFA, audit for unknown devices, admins and settings. My take: start with networks that reach production.",
+      "card": "Recreate · Reset MFA · Audit",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever runs your ZeroTier networks.",
+      "show": "Send this to whoever runs your ZeroTier networks.",
+      "card": "↗ Send this to whoever runs your ZeroTier networks"
+     }
+    ]
+   },
+   "x_text": "ZeroTier breach: a suspected zero-day in its Legacy Central platform let attackers in from 18 to 22 Dec. Hosted controller keys may have been exposed. ZeroTier urges users to recreate networks, migrate devices and reset MFA.\n\n#DataBreach #CyberSecurity",
+   "ig_caption": "ZeroTier says: rebuild your networks. 🔁\n\nWhat's reported (The Hacker News, 31 Dec, citing ZeroTier):\n→ Attackers got in through a suspected zero-day in ZeroTier's Legacy Central platform between 18 and 22 December\n→ In scope: internal network, databases, limited billing data and potentially code repositories\n→ Hosted controller keys, which can change network settings and add devices, could have been reached. ZeroTier says it has no evidence they were accessed\n→ Not affected, per ZeroTier: self-hosted controllers, ZeroTier One software and protocol, root servers and encrypted traffic\n→ ZeroTier has rotated credentials and keys, patched the flaw and deployed new servers\n\nMy take: When a vendor says recreate your networks, do it, don't debate it. I'd start with any network that reaches production, and treat every unknown device on it as hostile until proven otherwise.\n\nWhat to do: recreate hosted networks and migrate devices, reset and re-enrol MFA, and audit for unknown devices, admins or settings.\n\nSend this to whoever runs your ZeroTier networks 👇\n\nIf a VPN or mesh vendor told you to rebuild every network today, how long would it take you?\n\nSource: The Hacker News, 31 Dec 2026\n\n#ZeroTier #DataBreach #ZeroDay #VPN #NetworkSecurity #CyberSecurity"
+  },
+  {
+   "id": "2027-01-01-am-02",
+   "kind": "carousel",
+   "category": "AI SECURITY",
+   "slot": "2027-01-01T12:00:00",
+   "story_key": "anthropic-blocked-attack-like-gemini-4-theft-2026-12",
+   "send_to": "whoever secures your AI models",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+     "date": "2026-12-31"
+    }
+   ],
+   "take": "AI labs are now crown-jewel targets, and so is any company fine-tuning its own models. I'd guard model weights and test environments like production, starting with who holds credentials to them.",
+   "cover": {
+    "hook": "Anthropic says it blocked attacks like the one that hit Google's Gemini 4.",
+    "sub": "Reported by Reuters, via The Hacker News (31 Dec). AI labs are now prime targets."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "What Anthropic says",
+     "body": "Anthropic detected and blocked attempts to breach its systems, per Reuters citing a person familiar with the matter. No source code, customer or employee data, models or weights were accessed, the report says."
+    },
+    {
+     "type": "point",
+     "title": "What hit Google",
+     "body": "Google said an unknown attacker stole Gemini 4 Hydrogen and Carbon code on 24 and 25 Dec after breaching a testing environment through a flaw involving an employee credential. It's unclear if it's the same actor."
+    },
+    {
+     "type": "stat",
+     "big": "3",
+     "label": "AI labs reporting intrusions or blocked attempts since November: Mistral, Google, Anthropic",
+     "note": "Per The Hacker News, 31 Dec 2026"
+    },
+    {
+     "type": "actions",
+     "title": "If you build or host models",
+     "items": [
+      "Treat test environments like production",
+      "Review who holds credentials to model code and weights",
+      "Revoke and replace secrets left in sandboxes",
+      "Alert on bulk downloads of model artefacts"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "AI labs are now crown-jewel targets, and so is any company fine-tuning its own models. I'd guard model weights and test environments like production, starting with who holds credentials to them."
+    }
+   ],
+   "question": "Is your test environment guarded as well as production, or is it the easy way in?",
+   "x_text": "Anthropic says it detected and blocked attempts to breach its systems, similar to the attack that stole Google's Gemini 4 code on 24-25 Dec (Reuters). No code, data or model weights accessed, per the report.\n\n#AISecurity #CyberSecurity",
+   "ig_caption": "Anthropic says it blocked attacks like the one that hit Google's Gemini 4. 🛡️\n\nWhat's reported (The Hacker News, 31 Dec, citing Reuters):\n→ Anthropic detected and blocked attempts to breach its systems, according to a person familiar with the matter\n→ No source code, customer or employee data, models or model weights were accessed, the report says\n→ CEO Dario Amodei said on X the company avoided being compromised by \"this week's attacks\"\n→ Google said an unknown attacker stole Gemini 4 Hydrogen and Carbon code on 24 and 25 Dec after breaching a testing environment through a flaw involving an employee credential\n→ It's unclear whether the same actor is behind both. Mistral reported a sandbox breach in November\n\nMy take: AI labs are now crown-jewel targets, and so is any company fine-tuning its own models. I'd guard model weights and test environments like production, starting with who holds credentials to them.\n\nIf you build or host models: treat test environments like production, review who holds credentials to model code and weights, replace secrets left in sandboxes, and alert on bulk downloads.\n\nSend this to whoever secures your AI models 👇\n\nIs your test environment guarded as well as production, or is it the easy way in?\n\nSource: The Hacker News, 31 Dec 2026 (citing Reuters)\n\n#Anthropic #AISecurity #Gemini #AIModels #ThreatIntel #CyberSecurity"
+  },
+  {
+   "id": "2027-01-01-am-03",
+   "kind": "diagram",
+   "category": "PATCH NOW",
+   "slot": "2027-01-01T10:00:00",
+   "story_key": "CVE-2026-149566",
+   "send_to": "the person who patches your vCenter",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+     "date": "2026-12-31"
+    }
+   ],
+   "take": "It needs admin rights, so people shrug. Don't. Stolen admin logins are common, and this turns one into commands on the box that runs your whole virtual estate. I'd patch, then audit vCenter admins.",
+   "x_text": "VMware vCenter CVE-2026-149566 (CVSS 7.2) is now on CISA's exploited list: an admin-level command injection in the email-sending workflow. Broadcom fixed it on 17 Dec; CISA's federal deadline is 2 Jan.\n\n#PatchNow #CyberSecurity",
+   "ig_caption": "One admin login. Then commands on vCenter. ⚠️\n\nStep by step (The Hacker News, 31 Dec, citing CISA):\n→ Safe: an admin sets up vCenter's email sending, and vCenter only sends mail\n→ Unpatched: CVE-2026-149566 (CVSS 7.2) is a command injection in that email-sending workflow\n→ An attacker who already has network access and admin rights can make vCenter run commands\n→ CISA added it to its Known Exploited Vulnerabilities list on 30 Dec; the federal deadline is 2 Jan 2027\n→ Broadcom patched it on 17 Dec, crediting Google Mandiant researchers. How it's exploited and by whom hasn't been reported\n\nMy take: It needs admin rights, so people shrug. Don't. Stolen admin logins are common, and this turns one into commands on the box that runs your whole virtual estate. I'd patch, then audit vCenter admins.\n\nDefences: apply Broadcom's 17 Dec fix; keep vCenter management reachable only from an admin network; review who holds vCenter admin and enforce MFA; look for unexpected email-setting changes.\n\nSend this to the person who patches your vCenter 👇\n\nHow many people in your organisation hold vCenter admin today? Do you know the number?\n\nSource: The Hacker News, 31 Dec 2026 (citing CISA)\n\n#VMware #vCenter #PatchNow #CISA #KEV #CyberSecurity",
+   "diagram": {
+    "title": "vCenter Flaw: Mail Setup Runs Commands",
+    "html": "claude-news/diagrams/2027-01-01-am-03.html",
+    "seconds": 8
+   }
+  }
+ ]
+}
