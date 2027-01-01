@@ -2488,6 +2488,48 @@
    "voice": null,
    "title": "SonicWall SMA1000 Flaw: No Login Needed",
    "typefully_draft_id": 13150928
+  },
+  {
+   "story_key": "cyber-winter-crowdstrike-457-ai-attacks-2027-01",
+   "id": "2027-01-02-am-01",
+   "date": "2027-01-02",
+   "slot": "2027-01-02T08:30:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "457 AI-enabled attacks. Up from 5 in July.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "michelin-cyber-incident-isolates-systems-2027-01",
+   "id": "2027-01-02-am-02",
+   "date": "2027-01-02",
+   "slot": "2027-01-02T10:00:00",
+   "kind": "carousel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "Michelin disclosed a cyber incident on New Year's Day.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "CVE-2026-132519",
+   "id": "2027-01-02-am-03",
+   "date": "2027-01-02",
+   "slot": "2027-01-02T12:00:00",
+   "kind": "diagram",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "d0wnp0ur: iPhone Kit Targets Sessions",
+   "typefully_draft_id": null
   }
  ]
 }
