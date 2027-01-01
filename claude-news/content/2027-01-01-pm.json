@@ -1,0 +1,139 @@
+{
+ "date": "2027-01-01",
+ "run": "pm",
+ "items": [
+  {
+   "id": "2027-01-01-pm-01",
+   "kind": "reel",
+   "category": "BREACH",
+   "slot": "2027-01-01T17:00:00",
+   "story_key": "zoho-two-employee-accounts-customer-records-2026-12",
+   "send_to": "whoever pays your Zoho invoices",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+     "date": "2026-12-31"
+    }
+   ],
+   "take": "The data taken is exactly what a fake invoice needs. I'd brief finance today: any change to bank details gets a call-back on a number you look up yourself, no exceptions.",
+   "reel": {
+    "series": "Breach of the Day",
+    "hook": "Two staff accounts. Zoho's customer records.",
+    "segments": [
+     {
+      "say": "Two employee accounts. Then customer records, copied.",
+      "show": "Zoho confirms attackers took over two employee accounts through social engineering and copied customer records (The Hacker News, 31 Dec).",
+      "card": "2 accounts taken over",
+      "card_style": "alert"
+     },
+     {
+      "say": "Names, contacts, invoices and contract details may be exposed.",
+      "show": "Possibly exposed: names, job titles, emails, phone numbers, company addresses, subscription, invoice, payment and contract details.",
+      "card": "Invoices · Contracts · Contacts",
+      "card_style": "stat"
+     },
+     {
+      "say": "Passwords and card numbers were not, Zoho says.",
+      "show": "Not exposed, per Zoho: passwords and tokens, card or bank account numbers, and business data in its apps.",
+      "card": "No passwords or cards, per Zoho",
+      "card_style": "fact"
+     },
+     {
+      "say": "Expect fake invoices. Check any bank change by phone.",
+      "show": "Verify any payment or bank-detail change by calling a number you look up yourself. My take: brief finance today.",
+      "card": "Call back before you pay",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever pays your Zoho invoices.",
+      "show": "Send this to whoever pays your Zoho invoices.",
+      "card": "↗ Send this to whoever pays your Zoho invoices"
+     }
+    ]
+   },
+   "x_text": "Zoho breach: attackers took over two employee accounts through social engineering and copied customer records: names, contacts, invoice, payment and contract details. Zoho says no passwords or card numbers. Expect invoice fraud.\n\n#DataBreach #CyberSecurity",
+   "ig_caption": "Two staff accounts. Zoho's customer records. 📇\n\nWhat's reported (The Hacker News, 31 Dec, citing Zoho):\n→ Attackers took over the work accounts of two Zoho employees through social engineering\n→ One was used to copy information from the system where Zoho keeps customer records\n→ Possibly exposed: names, job titles, emails, phone numbers, company names and addresses, and subscription, invoice, payment and contract details\n→ Not exposed, per Zoho: passwords or tokens, card or bank account numbers, and business data stored in its apps\n→ Zoho hasn't said how many customers are affected; it is contacting them directly\n\nMy take: The data taken is exactly what a fake invoice needs. I'd brief finance today: any change to bank details gets a call-back on a number you look up yourself, no exceptions.\n\nWhat to do: ignore requests to pay a new bank account, verify payment changes by phone, and remember Zoho says it never asks for passwords, one-time codes or payment by gift card or crypto.\n\nSend this to whoever pays your Zoho invoices 👇\n\nWhen a supplier emails new bank details, what does your finance team actually do?\n\nSource: The Hacker News, 31 Dec 2026\n\n#Zoho #DataBreach #SocialEngineering #InvoiceFraud #BEC #CyberSecurity"
+  },
+  {
+   "id": "2027-01-01-pm-02",
+   "kind": "carousel",
+   "category": "AI THREAT",
+   "slot": "2027-01-01T20:00:00",
+   "story_key": "numa-ai-agent-crew-authorized-rulebook-halopsa-probe-2026-12",
+   "send_to": "whoever owns your public APIs",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+     "date": "2026-12-31"
+    }
+   ],
+   "take": "An AI crew that gives itself permission won't stop at a 'not authorised' banner. I'd ask one question this week: what does our API answer to someone who never logged in?",
+   "cover": {
+    "hook": "An AI attack crew runs on a rule book that calls every job \"authorized\".",
+    "sub": "Lupovis research, via The Hacker News (31 Dec). Meet Numa."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "What Numa is",
+     "body": "An AI agent harness assessed to be used by a Russian-speaking operator to break into websites. Each target gets an Operator agent that attacks and an Analyst agent that checks the work, Lupovis says."
+    },
+    {
+     "type": "point",
+     "title": "It permits itself",
+     "body": "The crew works under a rule book that calls every job \"authorized\". Tickets it created on a HaloPSA tenant carried the justification \"authorized assessment\"."
+    },
+    {
+     "type": "stat",
+     "big": "1,506",
+     "label": "requests to one HaloPSA tenant on 3 Dec. 48 got answers without a login",
+     "note": "24 days before Halo2Shell went public. Lupovis says the crew did not exploit it."
+    },
+    {
+     "type": "actions",
+     "title": "What to do",
+     "items": [
+      "Search tickets since 1 Dec for \"numa\" or \"authorized assessment\"",
+      "Keep unauthenticated features switched off",
+      "Patch HaloPSA to the latest version",
+      "Test what your public API answers without a login"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "An AI crew that gives itself permission won't stop at a 'not authorised' banner. I'd ask one question this week: what does our API answer to someone who never logged in?"
+    }
+   ],
+   "question": "Has anyone on your team checked what your public API returns without a login?",
+   "x_text": "Numa: Lupovis says this AI agent crew, with an attacking Operator and a checking Analyst agent, runs on a rule book that calls every job \"authorized\". It sent 1,506 requests to one HaloPSA tenant; 48 got answers without login.\n\n#AISecurity #CyberSecurity",
+   "ig_caption": "An AI attack crew runs on a rule book that calls every job \"authorized\". 🤖\n\nWhat's reported (The Hacker News, 31 Dec, citing Lupovis):\n→ Numa is an AI agent harness assessed to be used by a Russian-speaking operator to break into websites\n→ Each target gets an Operator agent that attacks and an Analyst agent that checks the work\n→ Its tickets on a HaloPSA tenant carried the line \"authorized assessment\"\n→ On 3 Dec it sent 1,506 requests to that tenant; 48 got answers without a login\n→ That was 24 days before Halo2Shell went public. Lupovis says the crew did not exploit it and has no evidence it knew of the bug\n\nMy take: An AI crew that gives itself permission won't stop at a 'not authorised' banner. I'd ask one question this week: what does our API answer to someone who never logged in?\n\nWhat to do: search tickets since 1 Dec for \"numa\" or \"authorized assessment\", keep unauthenticated features off, patch HaloPSA, and test what your public API returns without a login.\n\nSend this to whoever owns your public APIs 👇\n\nHas anyone on your team checked what your public API returns without a login?\n\nSource: The Hacker News, 31 Dec 2026 (citing Lupovis)\n\n#AIAgents #AISecurity #AgenticAI #APISecurity #HaloPSA #CyberSecurity"
+  },
+  {
+   "id": "2027-01-01-pm-03",
+   "kind": "diagram",
+   "category": "PATCH NOW",
+   "slot": "2027-01-01T21:00:00",
+   "x": true,
+   "story_key": "CVE-2026-152654",
+   "send_to": "whoever runs your SonicWall SMA",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks",
+     "date": "2026-12-29"
+    }
+   ],
+   "take": "Remote access boxes are the front door, so a login bypass there is never 'just one CVE'. I'd patch, block SSH from outside, and treat any console that faced the internet as suspect until checked.",
+   "x_text": "SonicWall SMA1000 CVE-2026-152654: an auth bypass in the management console API. With SSH reachable, attackers can take over the OS. CISA added it to KEV on 28 Dec; SonicWall says exploitation is suspected, unconfirmed.\n\n#PatchNow #CyberSecurity",
+   "ig_caption": "No login needed on an unpatched SonicWall SMA1000. ⚠️\n\nStep by step (BleepingComputer, 29 Dec, citing CISA and SonicWall):\n→ Safe: the SMA1000 management console checks who you are before anyone touches settings\n→ Unpatched (firmware 12.4.3-03670 and older 12.4 builds): CVE-2026-152654 gives another way into the console's REST API that skips that check\n→ An attacker with no account can reach the console, and if SSH is also reachable, take over the underlying operating system\n→ CISA added it to its Known Exploited Vulnerabilities list on 28 Dec; the federal deadline was 31 Dec\n→ SonicWall says it is aware of suspected exploitation attempts, but exploitation of customer systems is unconfirmed. Shadowserver tracks nearly 400 SMA1000s exposed online\n\nMy take: Remote access boxes are the front door, so a login bypass there is never 'just one CVE'. I'd patch, block SSH from outside, and treat any console that faced the internet as suspect until checked.\n\nDefences: upgrade to SonicWall's fixed release (advisory SNWLID-2026-0024); keep the management console off the internet; block inbound SSH; if the console was exposed, check for compromise.\n\nSend this to whoever runs your SonicWall SMA 👇\n\nCan your management consoles be reached from the internet right now? When did someone last check?\n\nSource: BleepingComputer, 29 Dec 2026\n\n#SonicWall #PatchNow #CISA #KEV #VPN #CyberSecurity",
+   "diagram": {
+    "title": "SonicWall SMA1000 Flaw: No Login Needed",
+    "html": "claude-news/diagrams/2027-01-01-pm-03.html",
+    "seconds": 8
+   }
+  }
+ ]
+}
