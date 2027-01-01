@@ -2445,6 +2445,49 @@
    "voice": null,
    "title": "vCenter Flaw: Mail Setup Runs Commands",
    "typefully_draft_id": null
+  },
+  {
+   "story_key": "zoho-two-employee-accounts-customer-records-2026-12",
+   "id": "2027-01-01-pm-01",
+   "date": "2027-01-01",
+   "slot": "2027-01-01T17:00:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "Two staff accounts. Zoho's customer records.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "numa-ai-agent-crew-authorized-rulebook-halopsa-probe-2026-12",
+   "id": "2027-01-01-pm-02",
+   "date": "2027-01-01",
+   "slot": "2027-01-01T20:00:00",
+   "kind": "carousel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "An AI attack crew runs on a rule book that calls every job \"authorized\".",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "CVE-2026-152654",
+   "id": "2027-01-01-pm-03",
+   "date": "2027-01-01",
+   "slot": "2027-01-01T21:00:00",
+   "kind": "diagram",
+   "networks": [
+    "instagram",
+    "youtube",
+    "x"
+   ],
+   "voice": null,
+   "title": "SonicWall SMA1000 Flaw: No Login Needed",
+   "typefully_draft_id": 13150928
   }
  ]
 }
