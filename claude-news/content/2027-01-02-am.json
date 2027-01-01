@@ -1,0 +1,143 @@
+{
+ "date": "2027-01-02",
+ "run": "am",
+ "items": [
+  {
+   "id": "2027-01-02-am-01",
+   "kind": "reel",
+   "category": "AI THREAT",
+   "slot": "2027-01-02T08:30:00",
+   "story_key": "cyber-winter-crowdstrike-457-ai-attacks-2027-01",
+   "send_to": "whoever sets your patch deadlines",
+   "sources": [
+    {
+     "name": "CBS News (via Yahoo News)",
+     "url": "https://www.yahoo.com/news/world/articles/cyber-winter-experts-warn-ai-120000893.html",
+     "date": "2027-01-01"
+    }
+   ],
+   "take": "Faster attackers mean the patch window is the real control. I'd measure one number this month: days from patch release to fixed on our internet-facing systems.",
+   "reel": {
+    "series": "AI Attack Explained",
+    "hook": "457 AI-enabled attacks. Up from 5 in July.",
+    "segments": [
+     {
+      "say": "Four hundred fifty-seven A I enabled attacks in November. Just five in July.",
+      "show": "CrowdStrike says it documented 457 AI-enabled attacks in November, up from 5 in July (CBS News, 1 Jan).",
+      "card": "5 → 457",
+      "card_style": "stat"
+     },
+     {
+      "say": "CrowdStrike says we're already in a cyber winter.",
+      "show": "\"We're kind of already in the cyber winter here.\" Adam Meyers, CrowdStrike. \"AI has democratized hacking.\"",
+      "card": "\"Cyber winter\"",
+      "card_style": "alert"
+     },
+     {
+      "say": "Average time to break in last year: twenty-nine minutes.",
+      "show": "2025 average time to compromise a target: 29 minutes, 65% faster than the year before (CrowdStrike 2026 Global Threat Report).",
+      "card": "29 minutes",
+      "card_style": "fact"
+     },
+     {
+      "say": "So measure your patch window in days, not weeks.",
+      "show": "My take: measure days from patch release to fixed on internet-facing systems.",
+      "card": "Patch in days, not weeks",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever sets your patch deadlines.",
+      "show": "Send this to whoever sets your patch deadlines.",
+      "card": "↗ Send this to whoever sets your patch deadlines"
+     }
+    ]
+   },
+   "x_text": "CrowdStrike says it documented 457 AI-enabled attacks in November, up from 5 in July. Its Adam Meyers: \"We're kind of already in the cyber winter.\" Average time to compromise in 2025: 29 minutes.\n\n#AISecurity #CyberSecurity",
+   "ig_caption": "457 AI-enabled attacks in November. 5 in July. 📈\n\nWhat's reported (CBS News, 1 Jan):\n→ CrowdStrike says it documented 457 AI-enabled attacks in November, up from 5 in July\n→ Its head of counter adversary operations, Adam Meyers: \"We're kind of already in the cyber winter here\" and \"AI has democratized hacking\"\n→ Average time to compromise a target in 2025 was 29 minutes, 65% faster than the year before (CrowdStrike 2026 Global Threat Report)\n→ Palo Alto Networks says its incident response caseload is roughly 4x its usual baseline\n→ At least five US states have declared states of emergency over AI-driven breaches, CBS reports\n\nMy take: Faster attackers mean the patch window is the real control. I'd measure one number this month: days from patch release to fixed on our internet-facing systems.\n\nWhat to do: know which of your systems face the internet, set a patch deadline in days for them, and rehearse who decides to isolate a system at 2 a.m.\n\nSend this to whoever sets your patch deadlines 👇\n\nHow many days does it take your team to patch an internet-facing system?\n\nSource: CBS News, 1 Jan 2027\n\n#AISecurity #AIThreats #CrowdStrike #PatchManagement #ThreatIntel #CyberSecurity"
+  },
+  {
+   "id": "2027-01-02-am-02",
+   "kind": "carousel",
+   "category": "ATTACK",
+   "slot": "2027-01-02T10:00:00",
+   "story_key": "michelin-cyber-incident-isolates-systems-2027-01",
+   "send_to": "whoever owns your incident response plan",
+   "sources": [
+    {
+     "name": "Michelin press release (GlobeNewswire)",
+     "url": "https://www.globenewswire.com/news-release/2027/01/01/3429004/0/en/michelin-information-concerning-a-cybersecurity-incident.html",
+     "date": "2027-01-01"
+    }
+   ],
+   "take": "Isolating fast is the right call even when it hurts service. I'd ask my team: if we had to cut off half our systems tonight, do we know which half keeps the business running?",
+   "cover": {
+    "hook": "Michelin disclosed a cyber incident on New Year's Day.",
+    "sub": "Part of its IT is isolated. Services may be disrupted, it says."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "What Michelin said",
+     "body": "A cybersecurity incident is impacting part of its information systems. As soon as it was detected, teams isolated the affected systems and put protective measures in place."
+    },
+    {
+     "type": "point",
+     "title": "Containment has a cost",
+     "body": "Michelin warns those protective measures may disrupt certain environments and applications, which may affect its services. It aims for a gradual return to normal capacity as soon as possible."
+    },
+    {
+     "type": "stat",
+     "big": "1 Jan",
+     "label": "the day Michelin published its statement",
+     "note": "No attacker, cause or recovery date named."
+    },
+    {
+     "type": "point",
+     "title": "What we don't know",
+     "body": "The statement names no attacker and no root cause, and says nothing of ransomware or stolen data. Treat claims beyond the statement as unconfirmed until Michelin says more."
+    },
+    {
+     "type": "actions",
+     "title": "What to do",
+     "items": [
+      "Suppliers: plan for delays and manual fallbacks",
+      "Verify urgent or new-bank-detail requests by phone",
+      "Review what access partner accounts have to your systems",
+      "Rehearse who can order an isolation, and how fast"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "Isolating fast is the right call even when it hurts service. I'd ask my team: if we had to cut off half our systems tonight, do we know which half keeps the business running?"
+    }
+   ],
+   "question": "Who in your company can decide to take systems offline at 2 a.m.?",
+   "x_text": "Michelin says a cybersecurity incident is impacting part of its information systems. It isolated affected systems and warns the measures may disrupt some applications and services. No attacker or cause named.\n\n#CyberAttack #CyberSecurity",
+   "ig_caption": "Michelin disclosed a cyber incident on New Year's Day. 🛞\n\nWhat Michelin said (press release, 1 Jan):\n→ A cybersecurity incident is impacting part of its information systems\n→ As soon as it was detected, teams isolated the affected systems and put protective measures in place\n→ Those measures may disrupt certain environments and applications, which may affect its services\n→ It aims for a gradual return to normal capacity as soon as possible\n→ The statement names no attacker, no root cause and no recovery date\n\nMy take: Isolating fast is the right call even when it hurts service. I'd ask my team: if we had to cut off half our systems tonight, do we know which half keeps the business running?\n\nWhat to do: if you work with Michelin, plan for delays and verify any urgent or new-bank-detail request by phone. For everyone: review what partner accounts can reach, and rehearse who can order an isolation.\n\nSend this to whoever owns your incident response plan 👇\n\nWho in your company can decide to take systems offline at 2 a.m.?\n\nSource: Michelin press release via GlobeNewswire, 1 Jan 2027\n\n#Michelin #CyberAttack #IncidentResponse #BusinessContinuity #Manufacturing #CyberSecurity"
+  },
+  {
+   "id": "2027-01-02-am-03",
+   "kind": "diagram",
+   "category": "PATCH NOW",
+   "slot": "2027-01-02T12:00:00",
+   "story_key": "CVE-2026-132519",
+   "send_to": "whoever manages your company iPhones",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+     "date": "2027-01-01"
+    }
+   ],
+   "take": "Patching once isn't enough if phones sit on old builds for weeks. I'd pull the fleet report today and treat any iPhone below 27.3.1 as exposed to every site it visits.",
+   "x_text": "d0wnp0ur iOS exploit kit uses WebKit CVE-2026-132519 to go after Safari session cookies on iOS 27.0 to 27.2.1. Public exploit code was added within about 14 hours. Update to iOS 27.3.1 or later.\n\n#iOS #CyberSecurity",
+   "ig_caption": "A web page visit. Then your Safari session cookies. 📱\n\nStep by step (BleepingComputer, 1 Jan, citing Report URI and iVerify):\n→ Safe: an iPhone on iOS 27.3.1 or later opens the same pages and the WebKit flaw (CVE-2026-132519) is fixed. Apple patched it on 14 Dec\n→ Unpatched (iOS 27.0 to 27.2.1): a hidden script on a compromised site uses the flaw in Safari's engine\n→ The d0wnp0ur kit mainly goes after Safari session cookies to hijack logged-in accounts, and also tries browsing history, saved passwords and the clipboard\n→ Public exploit code came out on 27 Dec; the kit added it within about 14 hours. Report URI spotted it on 28 Dec\n→ iVerify assesses, with moderate confidence, Turkish-speaking, financially motivated attackers, and thinks AI tools likely helped build it. Compromises so far were confirmed only in lab testing\n\nMy take: Patching once isn't enough if phones sit on old builds for weeks. I'd pull the fleet report today and treat any iPhone below 27.3.1 as exposed to every site it visits.\n\nDefences: update to iOS/iPadOS 27.3.1 or later (older iPads: iPadOS 26.7.4 or later); find every managed iPhone below that; remember the d0wnp0ur checker only tests your version, not past compromise.\n\nSend this to whoever manages your company iPhones 👇\n\nHow long do iPhones in your company stay on an old iOS after an update ships?\n\nSource: BleepingComputer, 1 Jan 2027\n\n#iOS #iPhone #WebKit #PatchNow #MobileSecurity #CyberSecurity",
+   "diagram": {
+    "title": "d0wnp0ur: iPhone Kit Targets Sessions",
+    "html": "claude-news/diagrams/2027-01-02-am-03.html",
+    "seconds": 8
+   }
+  }
+ ]
+}
