@@ -1,0 +1,143 @@
+{
+ "date": "2027-01-02",
+ "run": "pm",
+ "items": [
+  {
+   "id": "2027-01-02-pm-01",
+   "kind": "reel",
+   "category": "BREACH",
+   "slot": "2027-01-02T17:00:00",
+   "story_key": "zapier-looker-staff-account-zap-credentials-2026-12",
+   "send_to": "whoever owns your Zapier account",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+     "date": "2027-01-01"
+    }
+   ],
+   "take": "The breach isn't the scary part; the keys pasted into Zap steps are. I'd search every Zap for hardcoded tokens today, rotate them, then ban the pattern.",
+   "reel": {
+    "series": "Breach of the Day",
+    "hook": "Four months inside Zapier's analytics tool.",
+    "segments": [
+     {
+      "say": "Four months. An attacker inside Zapier's analytics tool.",
+      "show": "30 Mar to 27 Jul 2026: an unauthorized third party reached Zapier's Looker analytics tool (Zapier, via The Hacker News, 1 Jan).",
+      "card": "4 months",
+      "card_style": "stat"
+     },
+     {
+      "say": "It used a staff account to query customer records and Zap settings.",
+      "show": "It used a Zapier team member's account and existing permissions. Names, emails, hashed passwords, some support tickets and Zap configuration data.",
+      "card": "1 staff account",
+      "card_style": "alert"
+     },
+     {
+      "say": "Keys typed straight into Zap steps? Zapier says treat them as exposed.",
+      "show": "\"You should treat any credentials entered directly into Zap steps as exposed.\" Standard App Connections were not affected, Zapier says.",
+      "card": "Treat them as exposed",
+      "card_style": "fact"
+     },
+     {
+      "say": "Rotate them, then move them into App Connections.",
+      "show": "My take: search every Zap for hardcoded tokens today, rotate them, then ban the pattern.",
+      "card": "Rotate. Then use App Connections",
+      "card_style": "answer"
+     },
+     {
+      "say": "Send this to whoever owns your Zapier account.",
+      "show": "Send this to whoever owns your Zapier account.",
+      "card": "↗ Send this to whoever owns your Zapier account"
+     }
+    ]
+   },
+   "x_text": "Zapier says an unauthorized party used a team member's account to reach its Looker analytics tool from 30 Mar to 27 Jul 2026 and query customer records and Zap configuration data. Credentials typed into Zap steps: treat as exposed.\n\n#DataBreach #CyberSecurity",
+   "ig_caption": "Four months inside Zapier's analytics tool. 🔑\n\nWhat Zapier says (via The Hacker News, 1 Jan):\n→ An unauthorized third party used a Zapier team member's account to reach Looker, its internal analytics tool, between 30 March and 27 July 2026\n→ Exposed: customer names, email addresses, hashed passwords, part of some support tickets, and Zap configuration data\n→ Credentials typed directly into Zap steps (Webhooks, Code by Zapier, URLs) are stored in that configuration data: \"treat any credentials entered directly into Zap steps as exposed\"\n→ Zapier says standard App Connections were not affected and the attacker did not log in to customer accounts\n→ How the staff account was compromised has not been disclosed; affected customers are being notified\n\nMy take: The breach isn't the scary part; the keys pasted into Zap steps are. I'd search every Zap for hardcoded tokens today, rotate them, then ban the pattern.\n\nWhat to do: run Zapier's credential cleanup tool, rotate and revoke any API key, token or password in a Zap step, move them into App Connections, check the rotated services' logs for unexpected API calls, and turn on MFA.\n\nSend this to whoever owns your Zapier account 👇\n\nHow many API keys in your company live inside automation tools nobody audits?\n\nSource: The Hacker News, 1 Jan 2027\n\n#Zapier #DataBreach #APIKeys #SecretsManagement #SaaSSecurity #CyberSecurity"
+  },
+  {
+   "id": "2027-01-02-pm-02",
+   "kind": "carousel",
+   "category": "AI SECURITY",
+   "slot": "2027-01-02T20:00:00",
+   "story_key": "anthropic-claude-chat-titles-sift-2027-01",
+   "send_to": "whoever signs off your AI vendors",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+     "date": "2027-01-01"
+    }
+   ],
+   "take": "Titles are metadata, and metadata tells the story. I'd add AI tools to our vendor review: which sub-processors see prompts, titles or location, and who tells us when that changes.",
+   "cover": {
+    "hook": "Claude chat titles went to a fraud-detection vendor for over two years.",
+    "sub": "Anthropic says it was unintentional. Full conversations were not shared."
+   },
+   "slides": [
+    {
+     "type": "point",
+     "title": "What was sent",
+     "body": "Chat, project and artifact titles, plus page addresses that can include search text or the start of a prompt. In some limited cases, mobile location data. The recipient: Sift, a fraud-prevention vendor."
+    },
+    {
+     "type": "point",
+     "title": "Where and when",
+     "body": "Claude on the web and Claude Desktop, all plans, June 2024 to December 2026, plus shorter windows in the mobile apps and Claude Code. Not the Claude API, Bedrock, Vertex AI, Foundry or Claude Code in the terminal."
+    },
+    {
+     "type": "stat",
+     "big": "2.5 yrs",
+     "label": "June 2024 to December 2026 on web and Desktop",
+     "note": "Anthropic, via The Hacker News, 1 Jan 2027"
+    },
+    {
+     "type": "point",
+     "title": "What Anthropic says",
+     "body": "\"Sift doesn't need all this data, and we shouldn't have sent it.\" Sift assured it doesn't train on the titles. Anthropic says it is auditing the data it shares with all other vendors."
+    },
+    {
+     "type": "actions",
+     "title": "What to do",
+     "items": [
+      "Update the Claude mobile app to 1.260709 or later",
+      "Refresh open web tabs and restart Claude Desktop",
+      "Titles summarise chats: keep secrets out of prompts",
+      "Ask every AI vendor which sub-processors get your metadata"
+     ]
+    },
+    {
+     "type": "point",
+     "title": "My take",
+     "body": "Titles are metadata, and metadata tells the story. I'd add AI tools to our vendor review: which sub-processors see prompts, titles or location, and who tells us when that changes."
+    }
+   ],
+   "question": "Does your vendor review ask AI tools what metadata they share with third parties?",
+   "x_text": "Anthropic says it unintentionally sent Claude chat, project and artifact titles to fraud-prevention vendor Sift, on web and Desktop from June 2024 to December 2026, plus limited mobile location data. Full conversations were not shared.\n\n#AISecurity #Privacy",
+   "ig_caption": "Claude chat titles went to a fraud-detection vendor for over two years. 🤖\n\nWhat Anthropic says (via The Hacker News, 1 Jan):\n→ It unintentionally sent chat, project and artifact titles to Sift, a fraud-prevention vendor\n→ Also page addresses that can include search text or the start of a prompt, and in some limited cases mobile location data\n→ Claude on the web and Claude Desktop, all plans, June 2024 to December 2026; shorter windows in the mobile apps and Claude Code\n→ Not affected: the Claude API, Amazon Bedrock, Google Vertex AI, Microsoft Foundry, Claude Code in the terminal\n→ \"Full conversations were not shared.\" Sift assured it doesn't train on the titles; Anthropic is auditing data shared with all other vendors\n\nMy take: Titles are metadata, and metadata tells the story. I'd add AI tools to our vendor review: which sub-processors see prompts, titles or location, and who tells us when that changes.\n\nWhat to do: update the mobile app to 1.260709 or later, refresh web tabs and restart Claude Desktop, and keep secrets out of prompts: titles summarise what you typed.\n\nSend this to whoever signs off your AI vendors 👇\n\nDoes your vendor review ask AI tools what metadata they share with third parties?\n\nSource: The Hacker News, 1 Jan 2027\n\n#Anthropic #Claude #AISecurity #DataPrivacy #ThirdPartyRisk #CyberSecurity"
+  },
+  {
+   "id": "2027-01-02-pm-03",
+   "kind": "diagram",
+   "category": "VULNERABILITY",
+   "slot": "2027-01-02T21:00:00",
+   "story_key": "foxit-admin-console-cross-tenant-entra-secrets-2026-12",
+   "send_to": "whoever runs your Microsoft Entra tenant",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+     "date": "2027-01-01"
+    }
+   ],
+   "take": "The hotfix closes the hole, not your exposure. I'd revoke the Foxit app secret first, read the 31 Dec sign-in logs, then list which other vendor apps hold secrets in our tenant.",
+   "x_text": "Foxit says attackers exploited a cross-tenant authorization flaw in Foxit Admin Console to reach customer integration settings and credentials. Hotfix is out, but it doesn't revoke secrets: revoke the Foxit Entra app secret.\n\n#EntraID #CyberSecurity",
+   "ig_caption": "One console flaw. Other customers' secrets. 🔐\n\nHow the diagram works (Foxit, via The Hacker News, 1 Jan):\n→ Normal: an admin opens Foxit Admin Console and should only see their own organisation's settings\n→ Flaw: Foxit says attackers exploited a cross-tenant authorization vulnerability and reached certain customer integration settings and credentials\n→ Those include the client secret on the Entra app Foxit uses for SSO and directory sync; Foxit says an exposed secret could allow directory access through Microsoft Graph, depending on the app's permissions\n→ Huntress reported one IP signing in with Foxit app secrets to 100 tenants, 591 sign-ins in 16 minutes, on 31 Dec\n→ Foxit released an emergency hotfix, but it does not revoke credentials already taken. It is still investigating which customers were affected\n\nMy take: The hotfix closes the hole, not your exposure. I'd revoke the Foxit app secret first, read the 31 Dec sign-in logs, then list which other vendor apps hold secrets in our tenant.\n\nDefences: revoke the Foxit SSO/directory-sync client secret and any old Foxit secrets; pause directory sync and don't add a new secret until Foxit says so; review the app's permissions and the 31 Dec Entra sign-in, audit and Graph logs; export logs before retention runs out.\n\nSend this to whoever runs your Microsoft Entra tenant 👇\n\nDo you know how many vendor apps hold secrets in your Entra tenant?\n\nSource: The Hacker News, 1 Jan 2027\n\n#Foxit #EntraID #Microsoft365 #SaaSSecurity #IdentitySecurity #CyberSecurity",
+   "diagram": {
+    "title": "Foxit Console Flaw: Other Tenants' Keys",
+    "html": "claude-news/diagrams/2027-01-02-pm-03.html",
+    "seconds": 8
+   }
+  }
+ ]
+}
