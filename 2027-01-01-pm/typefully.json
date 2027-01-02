@@ -1,0 +1,26 @@
+{
+  "run": "2027-01-01-pm",
+  "scheduled": {
+    "2027-01-01-pm-03": {
+      "draft_id": 13150928,
+      "at": "2027-01-01T21:00:00+08:00",
+      "networks": [
+        "x"
+      ]
+    }
+  },
+  "skipped": {
+    "2027-01-01-pm-01": "not marked for X",
+    "2027-01-01-pm-02": "not marked for X"
+  },
+  "errors": {},
+  "social_set": 351179,
+  "networks": [
+    "x"
+  ],
+  "quota_before": {
+    "used": 0,
+    "remaining": 10,
+    "resets_at": "2027-02-01T00:00:00+08:00"
+  }
+}

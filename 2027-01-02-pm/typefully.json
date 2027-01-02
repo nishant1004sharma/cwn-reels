@@ -1,0 +1,19 @@
+{
+  "run": "2027-01-02-pm",
+  "scheduled": {},
+  "skipped": {
+    "2027-01-02-pm-01": "not marked for X",
+    "2027-01-02-pm-02": "not marked for X",
+    "2027-01-02-pm-03": "not marked for X"
+  },
+  "errors": {},
+  "social_set": 351179,
+  "networks": [
+    "x"
+  ],
+  "quota_before": {
+    "used": 1,
+    "remaining": 9,
+    "resets_at": "2027-02-01T00:00:00+08:00"
+  }
+}
