@@ -2530,6 +2530,48 @@
    "voice": null,
    "title": "d0wnp0ur: iPhone Kit Targets Sessions",
    "typefully_draft_id": null
+  },
+  {
+   "story_key": "zapier-looker-staff-account-zap-credentials-2026-12",
+   "id": "2027-01-02-pm-01",
+   "date": "2027-01-02",
+   "slot": "2027-01-02T17:00:00",
+   "kind": "reel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": "edge-tts:en-US-AndrewMultilingualNeural",
+   "title": "Four months inside Zapier's analytics tool.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "anthropic-claude-chat-titles-sift-2027-01",
+   "id": "2027-01-02-pm-02",
+   "date": "2027-01-02",
+   "slot": "2027-01-02T20:00:00",
+   "kind": "carousel",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "Claude chat titles went to a fraud-detection vendor for over two years.",
+   "typefully_draft_id": null
+  },
+  {
+   "story_key": "foxit-admin-console-cross-tenant-entra-secrets-2026-12",
+   "id": "2027-01-02-pm-03",
+   "date": "2027-01-02",
+   "slot": "2027-01-02T21:00:00",
+   "kind": "diagram",
+   "networks": [
+    "instagram",
+    "youtube"
+   ],
+   "voice": null,
+   "title": "Foxit Console Flaw: Other Tenants' Keys",
+   "typefully_draft_id": null
   }
  ]
 }
